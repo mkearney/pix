@@ -78,6 +78,3 @@ Each line: the finding · finding type · where to start · what the chart could
 
 ## Natural world
 
-- **Larger animals burn less energy per gram.** dose-response · Kleiber 1932; White and
-  Seymour, PNAS 2003 (exponent debate: claim only the settled part) · log-log metabolic rate
-  against body mass (AnAge data).

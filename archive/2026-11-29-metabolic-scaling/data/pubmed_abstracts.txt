@@ -1,0 +1,146 @@
+1. Proc Natl Acad Sci U S A. 2003 Apr 1;100(7):4046-9. doi: 
+10.1073/pnas.0436428100. Epub 2003 Mar 13.
+
+Mammalian basal metabolic rate is proportional to body mass2/3.
+
+White CR(1), Seymour RS.
+
+Author information:
+(1)Department of Environmental Biology, University of Adelaide, Adelaide 5005, 
+Australia. craig.white@adelaide.edu.au
+
+The relationship between mammalian basal metabolic rate (BMR, ml of O(2) per h) 
+and body mass (M, g) has been the subject of regular investigation for over a 
+century. Typically, the relationship is expressed as an allometric equation of 
+the form BMR = aM(b). The scaling exponent (b) is a point of contention 
+throughout this body of literature, within which arguments for and against 
+geometric (b = 2/3) and quarter-power (b = 3/4) scaling are made and rebutted. 
+Recently, interest in the topic has been revived by published explanations for 
+quarter-power scaling based on fractal nutrient supply networks and 
+four-dimensional biology. Here, a new analysis of the allometry of mammalian BMR 
+that accounts for variation associated with body temperature, digestive state, 
+and phylogeny finds no support for a metabolic scaling exponent of 3/4. Data 
+encompassing five orders of magnitude variation in M and featuring 619 species 
+from 19 mammalian orders show that BMR proportional, variant M(2/3).
+
+DOI: 10.1073/pnas.0436428100
+PMCID: PMC153045
+PMID: 12637681 [Indexed for MEDLINE]
+
+
+2. Comp Biochem Physiol A Mol Integr Physiol. 2008 Sep;151(1):5-28. doi: 
+10.1016/j.cbpa.2008.05.008. Epub 2008 May 27.
+
+An analysis of the factors that influence the level and scaling of mammalian 
+BMR.
+
+McNab BK(1).
+
+Author information:
+(1)Department of Zoology, University of Florida, Gainesville, FL 32611, USA. 
+bkm@zoo.ufl.edu
+
+The factors influencing the basal rate of metabolism (BMR) in 639 species of 
+mammals include body mass, food habits, climate, habitat, substrate, a 
+restriction to islands or highlands, use of torpor, and type of reproduction. 
+They collectively account for 98.8% of the variation in mammalian BMR, but often 
+interact in complex ways. The factor with the greatest impact on BMR, as always, 
+is body mass (accounting for 96.8% of its variation), the extent of its impact 
+reflecting the 10(6.17)-fold range of mass in measured species. The attempt to 
+derive mathematically the power relationship of BMR in mammals is complicated by 
+the necessity to include all of the factors that influence BMR that are 
+themselves correlated with body mass. BMR also correlates with taxonomic 
+affiliation because many taxa are distinguished by their ecological and 
+behavioral characteristics. Phylogeny, reflecting previous commitments, may 
+influence BMR either through a restriction on the realized range of behaviors or 
+by opening new behavioral and ecological opportunities. A new opportunity 
+resulted from the evolution by eutherians of a type of reproduction that 
+permitted species feeding on high quality resources to have high BMRs. These 
+rates facilitated high rates of gas, nutrient, and waste exchange between a 
+pregnant eutherian and her placental offspring. This pattern led to high rates 
+of reproduction in some eutherians, a response denied all monotremes and 
+marsupials, thereby permitting eutherians to occupy cold-temperate and polar 
+environments and to dominate other mammals in all environments to which 
+ecologically equivalent eutherians had access.
+
+DOI: 10.1016/j.cbpa.2008.05.008
+PMID: 18617429 [Indexed for MEDLINE]
+
+
+3. Nature. 2010 Apr 1;464(7289):753-6. doi: 10.1038/nature08920.
+
+Curvature in metabolic scaling.
+
+Kolokotrones T(1), Van Savage, Deeds EJ, Fontana W.
+
+Author information:
+(1)Harvard Medical School, Boston, Massachusetts 02115, USA.
+
+Comment in
+    Nature. 2010 Apr 1;464(7289):691-3. doi: 10.1038/464691a.
+
+For more than three-quarters of a century it has been assumed that basal 
+metabolic rate increases as body mass raised to some power p. However, there is 
+no broad consensus regarding the value of p: whereas many studies have asserted 
+that p is 3/4 (refs 1-4; 'Kleiber's law'), some have argued that it is 2/3 (refs 
+5-7), and others have found that it varies depending on factors like environment 
+and taxonomy. Here we show that the relationship between mass and metabolic rate 
+has convex curvature on a logarithmic scale, and is therefore not a pure power 
+law, even after accounting for body temperature. This finding has several 
+consequences. First, it provides an explanation for the puzzling variability in 
+estimates of p, settling a long-standing debate. Second, it constitutes a 
+stringent test for theories of metabolic scaling. A widely debated model based 
+on vascular system architecture fails this test, and we suggest modifications 
+that could bring it into compliance with the observed curvature. Third, it 
+raises the intriguing question of whether the scaling relation limits body size.
+
+DOI: 10.1038/nature08920
+PMID: 20360740 [Indexed for MEDLINE]
+
+
+4. Nucleic Acids Res. 2018 Jan 4;46(D1):D1083-D1090. doi: 10.1093/nar/gkx1042.
+
+Human Ageing Genomic Resources: new and updated databases.
+
+Tacutu R(1)(2), Thornton D(1), Johnson E(1), Budovsky A(3)(4), Barardo D(5)(6), 
+Craig T(1), Diana E(1), Lehmann G(3), Toren D(3), Wang J(1), Fraifeld VE(3), de 
+Magalhães JP(1).
+
+Author information:
+(1)Integrative Genomics of Ageing Group, Institute of Ageing and Chronic 
+Disease, University of Liverpool, Liverpool L7 8TX, UK.
+(2)Computational Biology of Aging Group, Institute of Biochemistry, Romanian 
+Academy, Bucharest 060031, Romania.
+(3)The Shraga Segal Department of Microbiology, Immunology and Genetics, Center 
+for Multidisciplinary Research on Aging, Ben-Gurion University of the Negev, 
+Beer-Sheva 84105, Israel.
+(4)Judea Regional Research & Development Center, Carmel 90404, Israel.
+(5)Department of Biochemistry, Yong Loo Lin School of Medicine, National 
+University of Singapore, Singapore City 117597, Singapore.
+(6)Science Division, Yale-NUS College, Singapore City 138527, Singapore.
+
+In spite of a growing body of research and data, human ageing remains a poorly 
+understood process. Over 10 years ago we developed the Human Ageing Genomic 
+Resources (HAGR), a collection of databases and tools for studying the biology 
+and genetics of ageing. Here, we present HAGR's main functionalities, 
+highlighting new additions and improvements. HAGR consists of six core 
+databases: (i) the GenAge database of ageing-related genes, in turn composed of 
+a dataset of >300 human ageing-related genes and a dataset with >2000 genes 
+associated with ageing or longevity in model organisms; (ii) the AnAge database 
+of animal ageing and longevity, featuring >4000 species; (iii) the GenDR 
+database with >200 genes associated with the life-extending effects of dietary 
+restriction; (iv) the LongevityMap database of human genetic association studies 
+of longevity with >500 entries; (v) the DrugAge database with >400 ageing or 
+longevity-associated drugs or compounds; (vi) the CellAge database with >200 
+genes associated with cell senescence. All our databases are manually curated by 
+experts and regularly updated to ensure a high quality data. Cross-links across 
+our databases and to external resources help researchers locate and integrate 
+relevant information. HAGR is freely available online 
+(http://genomics.senescence.info/).
+
+© The Author(s) 2017. Published by Oxford University Press on behalf of Nucleic 
+Acids Research.
+
+DOI: 10.1093/nar/gkx1042
+PMCID: PMC5753192
+PMID: 29121237 [Indexed for MEDLINE]

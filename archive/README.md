@@ -1,9 +1,10 @@
 # pix archive
 
-11 settled findings, newest first. Each folder holds the post, the chart, the evidence notes, the code and the data.
+12 settled findings, newest first. Each folder holds the post, the chart, the evidence notes, the code and the data.
 
 | Date | | Finding |
 |---|---|---|
+| 2026-11-29 | <a href="2026-11-29-metabolic-scaling/post.md"><img src="2026-11-29-metabolic-scaling/chart.png" width="180"></a> | **[Bigger mammals burn less energy per gram](2026-11-29-metabolic-scaling/post.md)**<br><sub>Biology · AnAge database (de Magalhães et al., Nucleic Acids Research, 2024); White & Seymour, PNAS, 2003</sub><br>Across 422 mammal species, basal metabolic rate rose with body mass to the power 0.71. A kilogram of Etruscan shrew burns 41 times the energy of a kilogram of elephant. |
 | 2026-11-28 | <a href="2026-11-28-glp1-weight-trials/post.md"><img src="2026-11-28-glp1-weight-trials/chart.png" width="180"></a> | **[Obesity drug users lost 15% to 21% in trials](2026-11-28-glp1-weight-trials/post.md)**<br><sub>Health · Wilding et al., NEJM, 2021 (STEP 1); Jastreboff et al., NEJM, 2022 (SURMOUNT-1)</sub><br>In trials of 68 to 72 weeks, people on weekly semaglutide lost 14.9% of their weight against 2.4% on placebo; on tirzepatide, 15.0% to 20.9% against 3.1%. |
 | 2026-11-27 | <a href="2026-11-27-solar-learning-curve/post.md"><img src="2026-11-27-solar-learning-curve/chart.png" width="180"></a> | **[Solar panel prices fell 24% per doubling of capacity](2026-11-27-solar-learning-curve/post.md)**<br><sub>Technology · Rubin et al., Energy Policy, 2015; data from Our World in Data (Nemet; Farmer & Lafond; IRENA)</sub><br>Each doubling of the world's installed solar capacity came with a 24% fall in module prices. Since 1975 a watt of panel went from $132 to 12 cents, in 2025 dollars. |
 | 2026-11-26 | <a href="2026-11-26-bmi-mortality-age/post.md"><img src="2026-11-26-bmi-mortality-age/chart.png" width="180"></a> | **[BMI's link to death weakens with age](2026-11-26-bmi-mortality-age/post.md)**<br><sub>Health · Global BMI Mortality Collaboration, Lancet, 2016</sub><br>In never-smokers, each 5 units of BMI above 25 went with a 52% higher death rate when BMI was measured at 35 to 49, but 21% when measured at 70 to 89. |
