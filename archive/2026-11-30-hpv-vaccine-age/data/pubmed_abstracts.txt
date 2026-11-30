@@ -1,0 +1,313 @@
+PubMed abstracts via E-utilities efetch, downloaded 2026-11-30 (PMIDs 34741816, 32997908, 38247547, 33876216, 38749552).
+
+1. Lancet. 2021 Dec 4;398(10316):2084-2092. doi: 10.1016/S0140-6736(21)02178-4. 
+Epub 2021 Nov 3.
+
+The effects of the national HPV vaccination programme in England, UK, on 
+cervical cancer and grade 3 cervical intraepithelial neoplasia incidence: a 
+register-based observational study.
+
+Falcaro M(1), Castañon A(1), Ndlela B(2), Checchi M(3), Soldan K(3), 
+Lopez-Bernal J(4), Elliss-Brookes L(5), Sasieni P(6).
+
+Author information:
+(1)Cancer Prevention Group, School of Cancer and Pharmaceutical Sciences, King's 
+College London, London, UK.
+(2)National Cancer Registration and Analysis Service, Public Health England, 
+Manchester, UK.
+(3)Blood Safety, Hepatitis, Sexually Transmitted Infections and HIV Service, 
+National Infection Service, Public Health England, London, UK.
+(4)Immunisations and Countermeasures Division, Public Health England, London, 
+UK.
+(5)National Cancer Registration and Analysis Service, Public Health England, 
+London, UK.
+(6)Cancer Prevention Group, School of Cancer and Pharmaceutical Sciences, King's 
+College London, London, UK; Innovation Hub, Guy's Cancer Centre, Guy's Hospital, 
+London, UK. Electronic address: peter.sasieni@kcl.ac.uk.
+
+Comment in
+    Lancet. 2021 Dec 4;398(10316):2053-2055. doi: 10.1016/S0140-6736(21)02396-5.
+    Lancet. 2022 May 21;399(10339):1939-1940. doi: 
+10.1016/S0140-6736(22)00106-4.
+    Lancet. 2022 May 21;399(10339):1939. doi: 10.1016/S0140-6736(22)00110-6.
+    Lancet Oncol. 2023 Sep;24(9):955. doi: 10.1016/S1470-2045(23)00380-7.
+
+BACKGROUND: Human papillomavirus (HPV) immunisation with a bivalent vaccine 
+(Cervarix) was introduced in England, UK, in Sept 1, 2008: routine vaccination 
+was offered to girls aged 12-13 years with a catch-up programme for females aged 
+14-18 years in 2008-10. We quantified the early effect of this immunisation 
+programme on cervical cancer and cervical carcinoma in situ, namely grade 3 
+cervical intraepithelial neoplasia (CIN3), registrations.
+METHODS: In this observational study, we used an extension of the 
+age-period-cohort Poisson model to estimate the relative risk of cervical cancer 
+in three vaccinated cohorts compared with earlier cohorts that were not eligible 
+for HPV vaccination. Data from a population-based cancer registry were extracted 
+on Jan 26, 2021, and were assessed for diagnoses of cervical cancer and CIN3 
+from Jan 1, 2006 to June 30, 2019 in women aged 20-64 years and who were a 
+resident in England. We used three vaccinated cohorts to account for differences 
+in the school year in which the vaccine was offered and its national coverage. 
+Adjustment for confounding was made using information on changes in cervical 
+screening policy and historical events that affected cervical cancer incidence. 
+Results were compared across models with different adjustments for confounders.
+FINDINGS: We used data from a total of 13·7 million-years of follow-up of women 
+aged 20 years to younger than 30 years. The estimated relative reduction in 
+cervical cancer rates by age at vaccine offer were 34% (95% CI 25-41) for age 
+16-18 years (school year 12-13), 62% (52-71) for age 14-16 years (school year 
+10-11), and 87% (72-94) for age 12-13 years (school year 8), compared with the 
+reference unvaccinated cohort. The corresponding risk reductions for CIN3 were 
+39% (95% CI 36-41) for those offered at age 16-18 years, 75% (72-77) for age 
+14-16 years, and 97% (96-98) for age 12-13 years. These results remained similar 
+across models. We estimated that by June 30, 2019 there had been 448 (339-556) 
+fewer than expected cervical cancers and 17 235 (15 919-18 552) fewer than 
+expected cases of CIN3 in vaccinated cohorts in England.
+INTERPRETATION: We observed a substantial reduction in cervical cancer and 
+incidence of CIN3 in young women after the introduction of the HPV immunisation 
+programme in England, especially in individuals who were offered the vaccine at 
+age 12-13 years. The HPV immunisation programme has successfully almost 
+eliminated cervical cancer in women born since Sept 1, 1995.
+FUNDING: Cancer Research UK.
+
+Crown Copyright © 2021 Published by Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S0140-6736(21)02178-4
+PMID: 34741816 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of interests We declare no competing 
+interests.
+
+
+2. N Engl J Med. 2020 Oct 1;383(14):1340-1348. doi: 10.1056/NEJMoa1917338.
+
+HPV Vaccination and the Risk of Invasive Cervical Cancer.
+
+Lei J(1), Ploner A(1), Elfström KM(1), Wang J(1), Roth A(1), Fang F(1), 
+Sundström K(1), Dillner J(1), Sparén P(1).
+
+Author information:
+(1)From the Departments of Medical Epidemiology and Biostatistics (J.L., A.P., 
+P.S.) and Laboratory Medicine (K.M.E., J.W., K.S., J.D.) and the Institute of 
+Environmental Medicine (F.F.), Karolinska Institutet, the Regional Cancer Center 
+Stockholm Gotland (K.M.E.), and the Karolinska University Laboratory, Karolinska 
+University Hospital (J.D.), Stockholm, the Department of Communicable Disease 
+Control and Health Protection, Public Health Agency of Sweden, Solna (A.R.), and 
+the Department of Translational Medicine, Lund University, Lund (A.R.) - all in 
+Sweden.
+
+Comment in
+    Int J Radiat Oncol Biol Phys. 2022 Mar 15;112(4):841-848. doi: 
+10.1016/j.ijrobp.2021.12.006.
+
+BACKGROUND: The efficacy and effectiveness of the quadrivalent human 
+papillomavirus (HPV) vaccine in preventing high-grade cervical lesions have been 
+shown. However, data to inform the relationship between quadrivalent HPV 
+vaccination and the subsequent risk of invasive cervical cancer are lacking.
+METHODS: We used nationwide Swedish demographic and health registers to follow 
+an open population of 1,672,983 girls and women who were 10 to 30 years of age 
+from 2006 through 2017. We assessed the association between HPV vaccination and 
+the risk of invasive cervical cancer, controlling for age at follow-up, calendar 
+year, county of residence, and parental characteristics, including education, 
+household income, mother's country of birth, and maternal disease history.
+RESULTS: During the study period, we evaluated girls and women for cervical 
+cancer until their 31st birthday. Cervical cancer was diagnosed in 19 women who 
+had received the quadrivalent HPV vaccine and in 538 women who had not received 
+the vaccine. The cumulative incidence of cervical cancer was 47 cases per 
+100,000 persons among women who had been vaccinated and 94 cases per 100,000 
+persons among those who had not been vaccinated. After adjustment for age at 
+follow-up, the incidence rate ratio for the comparison of the vaccinated 
+population with the unvaccinated population was 0.51 (95% confidence interval 
+[CI], 0.32 to 0.82). After additional adjustment for other covariates, the 
+incidence rate ratio was 0.37 (95% CI, 0.21 to 0.57). After adjustment for all 
+covariates, the incidence rate ratio was 0.12 (95% CI, 0.00 to 0.34) among women 
+who had been vaccinated before the age of 17 years and 0.47 (95% CI, 0.27 to 
+0.75) among women who had been vaccinated at the age of 17 to 30 years.
+CONCLUSIONS: Among Swedish girls and women 10 to 30 years old, quadrivalent HPV 
+vaccination was associated with a substantially reduced risk of invasive 
+cervical cancer at the population level. (Funded by the Swedish Foundation for 
+Strategic Research and others.).
+
+Copyright © 2020 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa1917338
+PMID: 32997908 [Indexed for MEDLINE]
+
+
+3. J Natl Cancer Inst. 2024 Jun 7;116(6):857-865. doi: 10.1093/jnci/djad263.
+
+Invasive cervical cancer incidence following bivalent human papillomavirus 
+vaccination: a population-based observational study of age at immunization, 
+dose, and deprivation.
+
+Palmer TJ(1)(2), Kavanagh K(1)(3), Cuschieri K(4), Cameron R(1), Graham C(5), 
+Wilson A(6), Roy K(1).
+
+Author information:
+(1)Public Health Scotland, Glasgow, UK.
+(2)MRC Centre for Reproductive Health, University of Edinburgh, Edinburgh, UK.
+(3)Department of Mathematics and Statistics, University of Strathclyde, Glasgow, 
+UK.
+(4)Scottish HPV Reference Laboratory, Royal Infirmary of Edinburgh, Edinburgh, 
+UK.
+(5)Edinburgh Clinical Research Facility, University of Edinburgh, Western 
+General Hospital, Crewe Rd S, Edinburgh, UK.
+(6)Scottish Cervical Screening Programme, National Services Division Gyle 
+Square, Edinburgh, UK.
+
+Comment in
+    J Natl Cancer Inst. 2024 Jun 7;116(6):775-778. doi: 10.1093/jnci/djae042.
+
+BACKGROUND: High-risk human papillomavirus causes cervical cancer. Vaccines have 
+been developed that significantly reduce the incidence of preinvasive and 
+invasive disease. This population-based observational study used linked 
+screening, immunization, and cancer registry data from Scotland to assess the 
+influence of age, number of doses, and deprivation on the incidence of invasive 
+disease following administration of the bivalent vaccine.
+METHODS: Data for women born between January 1, 1988, and June 5, 1996, were 
+extracted from the Scottish cervical cancer screening system in July 2020 and 
+linked to cancer registry, immunization, and deprivation data. Incidence of 
+invasive cervical cancer per 100 000 person-years and vaccine effectiveness were 
+correlated with vaccination status, age at vaccination, and deprivation; Kaplan 
+Meier curves were calculated.
+RESULTS: No cases of invasive cancer were recorded in women immunized at 12 or 
+13 years of age irrespective of the number of doses. Women vaccinated at 14 to 
+22 years of age and given 3 doses of the bivalent vaccine showed a significant 
+reduction in incidence compared with all unvaccinated women (3.2/100 000 [95% 
+confidence interval (CI) = 2.1 to 4.6] vs 8.4 [95% CI = 7.2 to 9.6]). Unadjusted 
+incidence was significantly higher in women from most deprived (Scottish Index 
+of Multiple Deprivation 1) than least deprived (Scottish Index of Multiple 
+Deprivation 5) areas (10.1/100 000 [95% CI = 7.8 to 12.8] vs 3.9 [95% CI = 2.6 
+to 5.7]). Women from the most deprived areas showed a significant reduction in 
+incidence following 3 doses of vaccine (13.1/100 000 [95% CI = 9.95 to 16.9] vs 
+2.29 [95% CI = 0.62 to 5.86]).
+CONCLUSION: Our findings confirm that the bivalent vaccine prevents the 
+development of invasive cervical cancer and that even 1 or 2 doses 1 month apart 
+confer benefit if given at 12-13 years of age. At older ages, 3 doses are 
+required for statistically significant vaccine effectiveness. Women from more 
+deprived areas benefit more from vaccination than those from less deprived 
+areas.
+
+© The Author(s) 2024. Published by Oxford University Press. All rights reserved. 
+For permissions, please email: journals.permissions@oup.com.
+
+DOI: 10.1093/jnci/djad263
+PMID: 38247547 [Indexed for MEDLINE]
+1. J Natl Cancer Inst. 2021 Oct 1;113(10):1329-1335. doi: 10.1093/jnci/djab080.
+
+Real-World Effectiveness of Human Papillomavirus Vaccination Against Cervical 
+Cancer.
+
+Kjaer SK(1)(2), Dehlendorff C(3), Belmonte F(3), Baandrup L(1).
+
+Author information:
+(1)Unit of Virus, Lifestyle and Genes, Danish Cancer Society Research Center, 
+Copenhagen, Denmark.
+(2)Department of Gynaecology, Rigshospitalet, University of Copenhagen, 
+Copenhagen, Denmark.
+(3)Statistics and Data Analysis, Danish Cancer Society Research Center, 
+Copenhagen, Denmark.
+
+Comment in
+    J Natl Cancer Inst. 2021 Oct 1;113(10):1270-1271. doi: 10.1093/jnci/djab081.
+
+BACKGROUND: The primary goal of human papillomavirus (HPV) vaccination is to 
+reduce morbidity and mortality from HPV-associated disease, especially cervical 
+cancer. We determined the real-world effectiveness of HPV vaccination against 
+cervical cancer.
+METHODS: The study included women aged 17-30 years living in Denmark October 
+2006-December 2019. From nationwide registries, information on HPV vaccination 
+and cervical cancer diagnoses were retrieved. Incidence rate ratios (IRRs) with 
+95% confidence intervals (CIs) for cervical cancer according to vaccination 
+status were estimated using Poisson regression with HPV vaccination treated as a 
+time-varying variable and stratified by age at vaccination. We adjusted for 
+attained age, education, and ethnicity. To address the effect of prevalent 
+disease, different buffer periods were used, with 1-year buffer period as 
+primary analysis.
+RESULTS: The cohort comprised 867 689 women. At baseline, 36.3% were vaccinated 
+at age 16 years and younger, and during follow-up, 19.3% and 2.3% were 
+vaccinated at ages 17-19 years and 20-30 years, respectively. For women 
+vaccinated at ages 16 years and younger or 17-19 years, the IRRs of cervical 
+cancer were 0.14 (95% CI = 0.04 to 0.53) and 0.32 (95% CI = 0.08 to 1.28), 
+respectively, compared with unvaccinated women. In women aged 20-30 years at 
+vaccination, the incidence rate was higher than among unvaccinated women 
+(IRR = 1.19, 95% CI = 0.80 to 1.79) but slightly decreased with increasing 
+buffer period (IRR = 0.85, 95% CI = 0.55 to 1.32, with 4-year buffer period).
+CONCLUSION: HPV vaccine effectiveness against cervical cancer at the population 
+level is high among girls vaccinated younger than age 20 years. The lack of 
+immediate effect in women vaccinated at age 20-30 years points to the importance 
+of early age at vaccination.
+
+© The Author(s) 2021. Published by Oxford University Press. All rights reserved. 
+For permissions, please email: journals.permissions@oup.com.
+
+DOI: 10.1093/jnci/djab080
+PMCID: PMC8486335
+PMID: 33876216 [Indexed for MEDLINE]
+
+
+3. BMJ. 2024 May 15;385:e077341. doi: 10.1136/bmj-2023-077341.
+
+Effect of the HPV vaccination programme on incidence of cervical cancer and 
+grade 3 cervical intraepithelial neoplasia by socioeconomic deprivation in 
+England: population based observational study.
+
+Falcaro M(1), Soldan K(2), Ndlela B(3), Sasieni P(4).
+
+Author information:
+(1)Centre for Cancer Screening, Prevention and Early Diagnosis, Wolfson 
+Institute of Population Health, Queen Mary University of London, London EC1M 
+6BQ, UK.
+(2)Blood Safety, Hepatitis, Sexually Transmitted Infections and HIV Division, UK 
+Health Security Agency (UKHSA), London, UK.
+(3)National Disease Registration Service (NDRS), NHS England, London, UK.
+(4)Centre for Cancer Screening, Prevention and Early Diagnosis, Wolfson 
+Institute of Population Health, Queen Mary University of London, London EC1M 
+6BQ, UK p.sasieni@qmul.ac.uk.
+
+OBJECTIVES: To replicate previous analyses on the effectiveness of the English 
+human papillomavirus (HPV) vaccination programme on incidence of cervical cancer 
+and grade 3 cervical intraepithelial neoplasia (CIN3) using 12 additional months 
+of follow-up, and to investigate effectiveness across levels of socioeconomic 
+deprivation.
+DESIGN: Observational study.
+SETTING: England, UK.
+PARTICIPANTS: Women aged 20-64 years resident in England between January 2006 
+and June 2020 including 29 968 with a diagnosis of cervical cancer and 335 228 
+with a diagnosis of CIN3. In England, HPV vaccination was introduced nationally 
+in 2008 and was offered routinely to girls aged 12-13 years, with catch-up 
+campaigns during 2008-10 targeting older teenagers aged <19 years.
+MAIN OUTCOME MEASURES: Incidence of invasive cervical cancer and CIN3.
+RESULTS: In England, 29 968 women aged 20-64 years received a diagnosis of 
+cervical cancer and 335 228 a diagnosis of CIN3 between 1 January 2006 and 30 
+June 2020. In the birth cohort of women offered vaccination routinely at age 
+12-13 years, adjusted age standardised incidence rates of cervical cancer and 
+CIN3 in the additional 12 months of follow-up (1 July 2019 to 30 June 2020) 
+were, respectively, 83.9% (95% confidence interval (CI) 63.8% to 92.8%) and 
+94.3% (92.6% to 95.7%) lower than in the reference cohort of women who were 
+never offered HPV vaccination. By mid-2020, HPV vaccination had prevented an 
+estimated 687 (95% CI 556 to 819) cervical cancers and 23 192 (22 163 to 24 220) 
+CIN3s. The highest rates remained among women living in the most deprived areas, 
+but the HPV vaccination programme had a large effect in all five levels of 
+deprivation. In women offered catch-up vaccination, CIN3 rates decreased more in 
+those from the least deprived areas than from the most deprived areas 
+(reductions of 40.6% v 29.6% and 72.8% v 67.7% for women offered vaccination at 
+age 16-18 and 14-16, respectively). The strong downward gradient in cervical 
+cancer incidence from high to low deprivation in the reference unvaccinated 
+group was no longer present among those offered the vaccine.
+CONCLUSIONS: The high effectiveness of the national HPV vaccination programme 
+previously seen in England continued during the additional 12 months of 
+follow-up. HPV vaccination was associated with a substantially reduced incidence 
+of cervical cancer and CIN3 across all five deprivation groups, especially in 
+women offered routine vaccination.
+
+© Author(s) (or their employer(s)) 2019. Re-use permitted under CC BY. No 
+commercial re-use. See rights and permissions. Published by BMJ.
+
+DOI: 10.1136/bmj-2023-077341
+PMCID: PMC11094700
+PMID: 38749552 [Indexed for MEDLINE]
+
+Conflict of interest statement: Competing interests: All authors have completed 
+the ICMJE uniform disclosure form at www.icmje.org/disclosure-of-interest/ and 
+declare support from Cancer Research UK for the submitted work; no financial 
+relationships with any organisations that might have an interest in the 
+submitted work in the previous three years; no other relationships or activities 
+that could appear to have influenced the submitted work.

@@ -1,16 +1,16 @@
-<sub>**pix** · one settled finding, drawn clearly, every day · No. 22 · 2026-11-29 · Biology · [archive →](archive/)</sub>
+<sub>**pix** · one settled finding, drawn clearly, every day · No. 23 · 2026-11-30 · Health · [archive →](archive/)</sub>
 
-# Bigger mammals burn less energy per gram
+# HPV vaccine cuts cervical cancer most when given young
 
-![Log-log scatter of basal metabolic rate against body mass for 422 mammal species, from a 2.4 gram Etruscan shrew to a 3.7 tonne Asian elephant, with a fitted line of slope 0.71 below a dashed line for proportional scaling. Below, watts per kilogram falling with body mass for mammals and for 171 bird species, from 26.3 watts per kilogram in the Etruscan shrew to 0.6 in the elephant.](archive/2026-11-29-metabolic-scaling/chart.png)
+![Bar chart of reductions in cervical cancer in England by age the HPV vaccine was offered: 87% at 12 to 13, 62% at 14 to 16 and 34% at 16 to 18, with grade 3 precancer reduced 97%, 75% and 39%. Below, reductions in Sweden and Denmark: 88% and 86% for girls vaccinated by 16, 53% for Swedish women vaccinated at 17 to 30, and no clear reduction for Danish women vaccinated at 20 to 30.](archive/2026-11-30-hpv-vaccine-age/chart.png)
 
-Bigger mammals burn more energy in total but less for each gram of body. Across 422 species, from a 2.4 gram Etruscan shrew to a 3.7 tonne Asian elephant, basal metabolic rate rose with body mass to the power 0.71, more slowly than mass itself. Between those two species, a kilogram of shrew burns 41 times as much energy as a kilogram of elephant. Birds show the same decline, with an exponent of 0.65. Whether the exact exponent is 2/3, 3/4 or a curve is still argued over.
+The HPV vaccine cuts cervical cancer most when given young. In England, women offered the vaccine at school at 12 to 13 had cervical cancer rates in their early twenties 87% lower than earlier unvaccinated cohorts. Those offered it at 14 to 16 had rates 62% lower, and at 16 to 18, 34% lower, partly because fewer in those catch-up groups took it. Registries in Sweden and Denmark, comparing vaccinated with unvaccinated women, show the same gradient. The accepted reason is that older recipients are more likely to be infected already.
 
-**Source:** de Magalhães JP, Abidi Z, dos Santos GA, et al. Human Ageing Genomic Resources: updates on key databases in ageing research. *Nucleic Acids Res* 52, D900–D908 (2024). [doi:10.1093/nar/gkad927](https://doi.org/10.1093/nar/gkad927). AnAge Build 15 (2023).<br>
-**Evidence:** A long-established scaling relationship, refitted here to AnAge's compiled basal metabolic rates. Consistent with analyses of 619 and 639 mammal species (White and Seymour, *PNAS* 2003; McNab, *Comp Biochem Physiol* 2008), Kolokotrones et al. (*Nature* 2010), who find the same rise with slight curvature, and Genoud et al. (*Biol Rev* 2018).
+**Source:** Falcaro M, Castañon A, Ndlela B, et al. The effects of the national HPV vaccination programme in England, UK, on cervical cancer and grade 3 cervical intraepithelial neoplasia incidence: a register-based observational study. *Lancet* 398, 2084–2092 (2021). [doi:10.1016/S0140-6736(21)02178-4](https://doi.org/10.1016/S0140-6736(21)02178-4)<br>
+**Evidence:** National cancer registry, 13.7 million woman-years, comparing cohorts offered the vaccine with earlier unvaccinated cohorts. The same age gradient appears in Sweden (Lei et al., *NEJM* 2020) and Denmark (Kjaer et al., *JNCI* 2021), Scotland recorded no cancers in women vaccinated at 12 to 13 (Palmer et al., *JNCI* 2024), and England's 2024 update confirmed the result. Randomised trials established that the vaccine prevents precancer.
 
-[Data](archive/2026-11-29-metabolic-scaling/data/) · [Code](archive/2026-11-29-metabolic-scaling/analysis.py) · [Evidence notes](archive/2026-11-29-metabolic-scaling/evidence.md) · [SVG](archive/2026-11-29-metabolic-scaling/chart.svg)
+[Data](archive/2026-11-30-hpv-vaccine-age/data/) · [Code](archive/2026-11-30-hpv-vaccine-age/analysis.py) · [Evidence notes](archive/2026-11-30-hpv-vaccine-age/evidence.md) · [SVG](archive/2026-11-30-hpv-vaccine-age/chart.svg)
 
 ---
 
-<sub>Previously: [Obesity drug users lost 15% to 21% in trials](archive/2026-11-28-glp1-weight-trials/post.md) · [Solar panel prices fell 24% per doubling of capacity](archive/2026-11-27-solar-learning-curve/post.md) · [BMI's link to death weakens with age](archive/2026-11-26-bmi-mortality-age/post.md) · [full archive](archive/) · [how this works](CLAUDE.md)</sub>
+<sub>Previously: [Bigger mammals burn less energy per gram](archive/2026-11-29-metabolic-scaling/post.md) · [Obesity drug users lost 15% to 21% in trials](archive/2026-11-28-glp1-weight-trials/post.md) · [Solar panel prices fell 24% per doubling of capacity](archive/2026-11-27-solar-learning-curve/post.md) · [full archive](archive/) · [how this works](CLAUDE.md)</sub>

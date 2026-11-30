@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="1180.8pt" viewBox="0 0 864 1180.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T13:12:53.577560</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1180.8 
+L 864 1180.8 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f3eee4"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 15.12 1161.792 
+L 34.56 1161.792 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 19.008 1165.68 
+L 19.008 1146.24 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 15.12 19.008 
+L 34.56 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 19.008 15.12 
+L 19.008 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_5">
+   <path d="M 848.88 1161.792 
+L 829.44 1161.792 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_6">
+   <path d="M 844.992 1165.68 
+L 844.992 1146.24 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_7">
+   <path d="M 848.88 19.008 
+L 829.44 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_8">
+   <path d="M 844.992 15.12 
+L 844.992 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 246.24 672.2136 
+L 660.96 672.2136 
+L 660.96 436.0536 
+L 246.24 436.0536 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_9">
+      <path d="M 246.24 672.2136 
+L 246.24 436.0536 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_10">
+      <defs>
+       <path id="m2ddd3aeb64" d="M 0 0 
+L 0 3 
+" style="stroke: #8c877d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="246.24" y="672.2136" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="246.24" y="690.9511" transform="rotate(-0 246.24 690.9511)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_11">
+      <path d="M 340.494545 672.2136 
+L 340.494545 436.0536 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="340.494545" y="672.2136" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="340.494545" y="690.9511" transform="rotate(-0 340.494545 690.9511)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_13">
+      <path d="M 434.749091 672.2136 
+L 434.749091 436.0536 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="434.749091" y="672.2136" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="434.749091" y="690.9511" transform="rotate(-0 434.749091 690.9511)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_15">
+      <path d="M 529.003636 672.2136 
+L 529.003636 436.0536 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="529.003636" y="672.2136" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="529.003636" y="690.9511" transform="rotate(-0 529.003636 690.9511)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_17">
+      <path d="M 623.258182 672.2136 
+L 623.258182 436.0536 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="623.258182" y="672.2136" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="623.258182" y="690.9511" transform="rotate(-0 623.258182 690.9511)">100%</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="453.6" y="706.766725" transform="rotate(-0 453.6 706.766725)">Reduction in rate vs unvaccinated earlier cohorts (95% CI)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 246.24 498.804686 
+L 574.245818 498.804686 
+L 574.245818 478.5624 
+L 246.24 478.5624 
+z
+" clip-path="url(#p20b6486f63)" style="fill: #e4572e"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 246.24 521.745943 
+L 611.947636 521.745943 
+L 611.947636 501.503657 
+L 246.24 501.503657 
+z
+" clip-path="url(#p20b6486f63)" style="fill: #bdb4a4"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 246.24 566.278971 
+L 479.991273 566.278971 
+L 479.991273 546.036686 
+L 246.24 546.036686 
+z
+" clip-path="url(#p20b6486f63)" style="fill: #e4572e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 246.24 589.220229 
+L 529.003636 589.220229 
+L 529.003636 568.977943 
+L 246.24 568.977943 
+z
+" clip-path="url(#p20b6486f63)" style="fill: #bdb4a4"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 246.24 633.753257 
+L 374.426182 633.753257 
+L 374.426182 613.510971 
+L 246.24 613.510971 
+z
+" clip-path="url(#p20b6486f63)" style="fill: #e4572e"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 246.24 656.694514 
+L 393.277091 656.694514 
+L 393.277091 636.452229 
+L 246.24 636.452229 
+z
+" clip-path="url(#p20b6486f63)" style="fill: #bdb4a4"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 246.24 672.2136 
+L 660.96 672.2136 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 517.693091 488.683543 
+L 600.637091 488.683543 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke: #17171a; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="606.292364" y="492.808543" transform="rotate(-0 606.292364 492.808543)">87%</text>
+   </g>
+   <g id="line2d_20">
+    <path d="M 608.177455 511.6248 
+L 615.717818 511.6248 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke: #17171a; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="621.373091" y="515.1873" transform="rotate(-0 621.373091 515.1873)">97%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="504.155636" transform="rotate(-0 237.9456 504.155636)">Offered at 12–13</text>
+   </g>
+   <g id="line2d_21">
+    <path d="M 442.289455 556.157829 
+L 513.922909 556.157829 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke: #17171a; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="519.578182" y="560.282829" transform="rotate(-0 519.578182 560.282829)">62%</text>
+   </g>
+   <g id="line2d_22">
+    <path d="M 517.693091 579.099086 
+L 536.544 579.099086 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke: #17171a; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="542.199273" y="582.661586" transform="rotate(-0 542.199273 582.661586)">75%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="571.629922" transform="rotate(-0 237.9456 571.629922)">Offered at 14–16</text>
+   </g>
+   <g id="line2d_23">
+    <path d="M 340.494545 623.632114 
+L 400.817455 623.632114 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke: #17171a; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="406.472727" y="627.757114" transform="rotate(-0 406.472727 627.757114)">34%</text>
+   </g>
+   <g id="line2d_24">
+    <path d="M 381.966545 646.573371 
+L 400.817455 646.573371 
+" clip-path="url(#p20b6486f63)" style="fill: none; stroke: #17171a; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="406.472727" y="650.135871" transform="rotate(-0 406.472727 650.135871)">39%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="639.104208" transform="rotate(-0 237.9456 639.104208)">Offered at 16–18</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 600; font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #e4572e" x="253.780364" y="456.02861" transform="rotate(-0 253.780364 456.02861)">Cervical cancer</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="359.345455" y="456.02861" transform="rotate(-0 359.345455 456.02861)">Grade 3 precancer (CIN3)</text>
+   </g>
+  </g>
+  <g id="axes_2"/>
+  <g id="axes_3">
+   <g id="patch_10">
+    <path d="M 246.24 1050.0696 
+L 660.96 1050.0696 
+L 660.96 813.9096 
+L 246.24 813.9096 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_25">
+      <path d="M 276.96 1050.0696 
+L 276.96 813.9096 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="276.96" y="1050.0696" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="276.96" y="1068.8071" transform="rotate(-0 276.96 1068.8071)">-50%</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_27">
+      <path d="M 340.96 1050.0696 
+L 340.96 813.9096 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="340.96" y="1050.0696" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="340.96" y="1068.8071" transform="rotate(-0 340.96 1068.8071)">-25%</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_29">
+      <path d="M 404.96 1050.0696 
+L 404.96 813.9096 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="404.96" y="1050.0696" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="404.96" y="1068.8071" transform="rotate(-0 404.96 1068.8071)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_31">
+      <path d="M 468.96 1050.0696 
+L 468.96 813.9096 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="468.96" y="1050.0696" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="468.96" y="1068.8071" transform="rotate(-0 468.96 1068.8071)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_33">
+      <path d="M 532.96 1050.0696 
+L 532.96 813.9096 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="532.96" y="1050.0696" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="532.96" y="1068.8071" transform="rotate(-0 532.96 1068.8071)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_35">
+      <path d="M 596.96 1050.0696 
+L 596.96 813.9096 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="596.96" y="1050.0696" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="596.96" y="1068.8071" transform="rotate(-0 596.96 1068.8071)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_37">
+      <path d="M 660.96 1050.0696 
+L 660.96 813.9096 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#m2ddd3aeb64" x="660.96" y="1050.0696" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="660.96" y="1068.8071" transform="rotate(-0 660.96 1068.8071)">100%</text>
+     </g>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="453.6" y="1084.622725" transform="rotate(-0 453.6 1084.622725)">Reduction in cervical cancer rate, vaccinated vs unvaccinated women (1 − rate ratio, 95% CI)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_39">
+    <path d="M 404.96 1050.0696 
+L 404.96 813.9096 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke: #17171a; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 246.24 1050.0696 
+L 660.96 1050.0696 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 573.92 839.440411 
+L 660.96 839.440411 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke: #e4572e; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="668.64" y="843.002911" transform="rotate(-0 668.64 843.002911)">88%  (66 to 100)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="843.259991" transform="rotate(-0 237.9456 843.259991)">Sweden, vaccinated under 17</text>
+   </g>
+   <g id="line2d_41">
+    <path d="M 468.96 881.991762 
+L 591.84 881.991762 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke: #4a4741; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="668.64" y="885.554262" transform="rotate(-0 668.64 885.554262)">53%  (25 to 73)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="885.811342" transform="rotate(-0 237.9456 885.811342)">Sweden, vaccinated 17–30</text>
+   </g>
+   <g id="line2d_42">
+    <path d="M 525.28 941.563654 
+L 650.72 941.563654 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke: #e4572e; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="668.64" y="945.126154" transform="rotate(-0 668.64 945.126154)">86%  (47 to 96)</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="945.383234" transform="rotate(-0 237.9456 945.383234)">Denmark, vaccinated 16 or under</text>
+   </g>
+   <g id="line2d_43">
+    <path d="M 333.28 984.115005 
+L 640.48 984.115005 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke: #4a4741; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="668.64" y="987.677505" transform="rotate(-0 668.64 987.677505)">68%  (-28 to 92)</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="987.934585" transform="rotate(-0 237.9456 987.934585)">Denmark, vaccinated 17–19</text>
+   </g>
+   <g id="line2d_44">
+    <path d="M 251.36 1026.666357 
+L 456.16 1026.666357 
+" clip-path="url(#p7a3e189305)" style="fill: none; stroke: #4a4741; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 262.160625 1026.666357 
+Q 255.201182 1026.666357 249.58338 1026.666357 
+" style="fill: none; stroke: #4a4741; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 253.98338 1028.866357 
+L 249.58338 1026.666357 
+L 253.98338 1024.466357 
+z
+" style="fill: #4a4741; stroke: #4a4741; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="668.64" y="1030.228857" transform="rotate(-0 668.64 1030.228857)">-19%  (-79 to 20)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="1030.485937" transform="rotate(-0 237.9456 1030.485937)">Denmark, vaccinated 20–30</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mb6c0dde267" d="M -4.1833 4.1833 
+L 4.1833 4.1833 
+L 4.1833 -4.1833 
+L -4.1833 -4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p7a3e189305)">
+     <use xlink:href="#mb6c0dde267" x="630.24" y="839.440411" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m2576100076" d="M -4.1833 4.1833 
+L 4.1833 4.1833 
+L 4.1833 -4.1833 
+L -4.1833 -4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p7a3e189305)">
+     <use xlink:href="#m2576100076" x="540.64" y="881.991762" style="fill: #bdb4a4; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p7a3e189305)">
+     <use xlink:href="#mb6c0dde267" x="625.12" y="941.563654" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p7a3e189305)">
+     <use xlink:href="#m2576100076" x="579.04" y="984.115005" style="fill: #bdb4a4; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p7a3e189305)">
+     <use xlink:href="#m2576100076" x="356.32" y="1026.666357" style="fill: #bdb4a4; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4"/>
+  <g id="line2d_45">
+   <path d="M 56.16 55.4976 
+L 807.84 55.4976 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_46">
+   <path d="M 56.16 285.8376 
+L 807.84 285.8376 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_47">
+   <path d="M 56.16 353.3976 
+L 807.84 353.3976 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_48">
+   <path d="M 56.16 1105.2288 
+L 807.84 1105.2288 
+" style="fill: none; stroke: #17171a; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 500; font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="56.16" y="44.8704" transform="rotate(-0 56.16 44.8704)">PIX</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #8c877d" x="90.72" y="44.8704" transform="rotate(-0 90.72 44.8704)">No. 023</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="807.84" y="44.8704" transform="rotate(-0 807.84 44.8704)">MON 30 NOV 2026</text>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="99.3225" transform="rotate(-0 56.16 99.3225)">HEALTH · HPV VACCINATION</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #17171a" x="53.568" y="155.34" transform="rotate(-0 53.568 155.34)">HPV vaccine cuts cervical cancer</text>
+  </g>
+  <g id="text_41">
+   <text style="font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #17171a" x="53.568" y="206.34" transform="rotate(-0 53.568 206.34)">most </text>
+  </g>
+  <g id="text_42">
+   <text style="font-style: italic; font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #e4572e" x="146.00925" y="206.34" transform="rotate(-0 146.00925 206.34)">when given young</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 235.295933)">In England, cervical cancer rates were 87% lower in young women offered the vaccine at 12 to 13,</text>
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 259.728032)">62% lower at 14 to 16 and 34% lower at 16 to 18. Sweden and Denmark show the same gradient.</text>
+  </g>
+  <g id="text_44">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="306.7901" transform="rotate(-0 56.16 306.7901)">STUDY</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 325.622844)">National cancer registries, cohorts</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 344.529817)">offered the vaccine vs earlier ones</text>
+  </g>
+  <g id="text_46">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="259.1136" y="306.7901" transform="rotate(-0 259.1136 306.7901)">SAMPLE</text>
+  </g>
+  <g id="text_47">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(259.1136 325.622844)">England: 13.7 million woman-</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(259.1136 343.347746)">years, women aged 20–29</text>
+  </g>
+  <g id="text_48">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="462.0672" y="306.7901" transform="rotate(-0 462.0672 306.7901)">SOURCE</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(462.0672 326.563743)">Falcaro et al.</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(462.0672 343.547903)">Lancet, 2021</text>
+  </g>
+  <g id="text_50">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="589.8528" y="306.7901" transform="rotate(-0 589.8528 306.7901)">CONSISTENT WITH</text>
+  </g>
+  <g id="text_51">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(589.8528 326.033)">Lei et al. 2020 (Sweden) · Kjaer</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(589.8528 344.175442)">et al. 2021 (Denmark) · Palmer 2024</text>
+  </g>
+  <g id="text_52">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="380.6136" transform="rotate(-0 73.44 380.6136)">01</text>
+  </g>
+  <g id="text_53">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="380.6136" transform="rotate(-0 101.088 380.6136)">England: reduction by age when the vaccine was offered</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="396.4536" transform="rotate(-0 101.088 396.4536)">Women aged 20 to 29, 2006 to mid-2019. Offer at 12–13 was routine; older ages were catch-up, with lower uptake.</text>
+  </g>
+  <g id="text_55">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="758.4696" transform="rotate(-0 73.44 758.4696)">02</text>
+  </g>
+  <g id="text_56">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="758.4696" transform="rotate(-0 101.088 758.4696)">Sweden and Denmark: the same gradient in national registries</text>
+  </g>
+  <g id="text_57">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="774.3096" transform="rotate(-0 101.088 774.3096)">Vaccinated vs unvaccinated women, adjusted. Quadrivalent vaccine in Sweden. Arrow: interval runs below −60%.</text>
+  </g>
+  <g id="text_58">
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1125.2352)">DATA  Falcaro et al., Lancet 398:2084 (2021); Lei et al., NEJM 383:1340 (2020); Kjaer et al., JNCI 113:1329 (2021).</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1142.123325)">      Values transcribed from the abstracts. Rate ratios converted to % reductions here (1 − IRR).</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1158.41895)">NOTE  Observational registry studies. Older ages at vaccination also mean more chance of infection before it.</text>
+  </g>
+  <g id="text_59">
+   <text style="font-weight: 500; font-size: 9px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #17171a" x="807.84" y="1123.9002" transform="rotate(-0 807.84 1123.9002)">PIX · 023</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p20b6486f63">
+   <rect x="246.24" y="436.0536" width="414.72" height="236.16"/>
+  </clipPath>
+  <clipPath id="p7a3e189305">
+   <rect x="246.24" y="813.9096" width="414.72" height="236.16"/>
+  </clipPath>
+ </defs>
+</svg>

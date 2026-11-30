@@ -9,9 +9,6 @@ Each line: the finding · finding type · where to start · what the chart could
 
 ## Health & medicine
 
-- **HPV vaccination protects most when given young.** moderator · Falcaro et al., Lancet 2021
-  (England); Lei et al., NEJM 2020 (Sweden); Palmer et al., JNCI 2024 (Scotland) ·
-  reduction in cervical cancer by age at vaccination, with intervals.
 - **Mortality risk levels off below 10,000 daily steps, earlier in older adults.** dose-response,
   association wording · Paluch et al., Lancet Public Health 2022; Ding et al., Lancet Public
   Health 2025 · hazard ratio against daily steps with a band, split by age if the data allow.

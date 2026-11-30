@@ -1,0 +1,12 @@
+study,country,outcome,age_group,measure,value,lo,hi,location
+Falcaro 2021,England,cervical cancer,12-13,relative reduction %,87,72,94,"Lancet 398:2084, abstract (Findings)"
+Falcaro 2021,England,cervical cancer,14-16,relative reduction %,62,52,71,"Lancet 398:2084, abstract (Findings)"
+Falcaro 2021,England,cervical cancer,16-18,relative reduction %,34,25,41,"Lancet 398:2084, abstract (Findings)"
+Falcaro 2021,England,CIN3,12-13,relative reduction %,97,96,98,"Lancet 398:2084, abstract (Findings)"
+Falcaro 2021,England,CIN3,14-16,relative reduction %,75,72,77,"Lancet 398:2084, abstract (Findings)"
+Falcaro 2021,England,CIN3,16-18,relative reduction %,39,36,41,"Lancet 398:2084, abstract (Findings)"
+Lei 2020,Sweden,cervical cancer,under 17,incidence rate ratio,0.12,0.00,0.34,"NEJM 383:1340, abstract (Results), fully adjusted"
+Lei 2020,Sweden,cervical cancer,17-30,incidence rate ratio,0.47,0.27,0.75,"NEJM 383:1340, abstract (Results), fully adjusted"
+Kjaer 2021,Denmark,cervical cancer,16 or under,incidence rate ratio,0.14,0.04,0.53,"JNCI 113:1329, abstract (Results)"
+Kjaer 2021,Denmark,cervical cancer,17-19,incidence rate ratio,0.32,0.08,1.28,"JNCI 113:1329, abstract (Results)"
+Kjaer 2021,Denmark,cervical cancer,20-30,incidence rate ratio,1.19,0.80,1.79,"JNCI 113:1329, abstract (Results), primary analysis"

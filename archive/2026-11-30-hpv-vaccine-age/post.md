@@ -1,0 +1,22 @@
+---
+date: 2026-11-30
+title: HPV vaccine cuts cervical cancer most when given young
+slug: hpv-vaccine-age
+topic: Health
+finding: moderator
+source: Falcaro et al., Lancet, 2021
+doi: 10.1016/S0140-6736(21)02178-4
+chart: chart.png
+summary: In England, cervical cancer rates were 87% lower in women offered the HPV vaccine at 12 to 13, 62% lower at 14 to 16 and 34% lower at 16 to 18.
+---
+
+# HPV vaccine cuts cervical cancer most when given young
+
+![Bar chart of reductions in cervical cancer in England by age the HPV vaccine was offered: 87% at 12 to 13, 62% at 14 to 16 and 34% at 16 to 18, with grade 3 precancer reduced 97%, 75% and 39%. Below, reductions in Sweden and Denmark: 88% and 86% for girls vaccinated by 16, 53% for Swedish women vaccinated at 17 to 30, and no clear reduction for Danish women vaccinated at 20 to 30.](chart.png)
+
+The HPV vaccine cuts cervical cancer most when given young. In England, women offered the vaccine at school at 12 to 13 had cervical cancer rates in their early twenties 87% lower than earlier unvaccinated cohorts. Those offered it at 14 to 16 had rates 62% lower, and at 16 to 18, 34% lower, partly because fewer in those catch-up groups took it. Registries in Sweden and Denmark, comparing vaccinated with unvaccinated women, show the same gradient. The accepted reason is that older recipients are more likely to be infected already.
+
+**Source:** Falcaro M, Castañon A, Ndlela B, et al. The effects of the national HPV vaccination programme in England, UK, on cervical cancer and grade 3 cervical intraepithelial neoplasia incidence: a register-based observational study. *Lancet* 398, 2084–2092 (2021). [doi:10.1016/S0140-6736(21)02178-4](https://doi.org/10.1016/S0140-6736(21)02178-4)<br>
+**Evidence:** National cancer registry, 13.7 million woman-years, comparing cohorts offered the vaccine with earlier unvaccinated cohorts. The same age gradient appears in Sweden (Lei et al., *NEJM* 2020) and Denmark (Kjaer et al., *JNCI* 2021), Scotland recorded no cancers in women vaccinated at 12 to 13 (Palmer et al., *JNCI* 2024), and England's 2024 update confirmed the result. Randomised trials established that the vaccine prevents precancer.
+
+[Data](data/) · [Code](analysis.py) · [Evidence notes](evidence.md) · [SVG](chart.svg)
