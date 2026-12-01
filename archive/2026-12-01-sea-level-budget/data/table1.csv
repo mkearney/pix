@@ -1,0 +1,9 @@
+term,value,lo,hi,location
+Glaciers,0.70,0.52,0.89,"Table 1, 1900-2018 (mm/yr, 90% CI)"
+Greenland Ice Sheet,0.44,0.35,0.53,"Table 1, 1900-2018"
+Antarctic Ice Sheet,0.08,0.00,0.17,"Table 1, 1900-2018"
+TWS,-0.21,-0.34,-0.08,"Table 1, 1900-2018"
+Barystatic,1.00,0.71,1.31,"Table 1, 1900-2018"
+Thermosteric,0.52,0.34,0.69,"Table 1, 1900-2018"
+Summed contributions,1.52,1.20,1.85,"Table 1, 1900-2018"
+Observed GMSL,1.56,1.24,1.89,"Table 1, 1900-2018"

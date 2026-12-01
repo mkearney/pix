@@ -1,16 +1,16 @@
-<sub>**pix** · one settled finding, drawn clearly, every day · No. 23 · 2026-11-30 · Health · [archive →](archive/)</sub>
+<sub>**pix** · one settled finding, drawn clearly, every day · No. 24 · 2026-12-01 · Earth science · [archive →](archive/)</sub>
 
-# HPV vaccine cuts cervical cancer most when given young
+# Melting ice and warming oceans explain sea-level rise
 
-![Bar chart of reductions in cervical cancer in England by age the HPV vaccine was offered: 87% at 12 to 13, 62% at 14 to 16 and 34% at 16 to 18, with grade 3 precancer reduced 97%, 75% and 39%. Below, reductions in Sweden and Denmark: 88% and 86% for girls vaccinated by 16, 53% for Swedish women vaccinated at 17 to 30, and no clear reduction for Danish women vaccinated at 20 to 30.](archive/2026-11-30-hpv-vaccine-age/chart.png)
+![Line chart of global sea level since 1900, measured by tide gauges and rebuilt by adding up its causes, both rising about 21 centimetres by 2018 with overlapping uncertainty bands. Below, bars of each cause in millimetres a year, 1900 to 2018: glaciers 0.70, thermal expansion 0.52, Greenland 0.44, Antarctica 0.08 and water stored on land minus 0.21, summing to 1.52 against 1.56 observed, with 90% confidence intervals.](archive/2026-12-01-sea-level-budget/chart.png)
 
-The HPV vaccine cuts cervical cancer most when given young. In England, women offered the vaccine at school at 12 to 13 had cervical cancer rates in their early twenties 87% lower than earlier unvaccinated cohorts. Those offered it at 14 to 16 had rates 62% lower, and at 16 to 18, 34% lower, partly because fewer in those catch-up groups took it. Registries in Sweden and Denmark, comparing vaccinated with unvaccinated women, show the same gradient. The accepted reason is that older recipients are more likely to be infected already.
+Global sea level has risen about 21 cm since 1900 because land ice is melting and ocean water expands as it warms. Adding up the independently estimated causes gives 1.52 mm a year from 1900 to 2018, against 1.56 mm measured by tide gauges. Glaciers contributed most; thermal expansion and the Greenland ice sheet each added roughly two-thirds as much. Melting land ice raised the sea 2.3 times as much as thermal expansion. Water stored on land, mainly behind dams and partly offset by groundwater pumping, lowered it slightly.
 
-**Source:** Falcaro M, Castañon A, Ndlela B, et al. The effects of the national HPV vaccination programme in England, UK, on cervical cancer and grade 3 cervical intraepithelial neoplasia incidence: a register-based observational study. *Lancet* 398, 2084–2092 (2021). [doi:10.1016/S0140-6736(21)02178-4](https://doi.org/10.1016/S0140-6736(21)02178-4)<br>
-**Evidence:** National cancer registry, 13.7 million woman-years, comparing cohorts offered the vaccine with earlier unvaccinated cohorts. The same age gradient appears in Sweden (Lei et al., *NEJM* 2020) and Denmark (Kjaer et al., *JNCI* 2021), Scotland recorded no cancers in women vaccinated at 12 to 13 (Palmer et al., *JNCI* 2024), and England's 2024 update confirmed the result. Randomised trials established that the vaccine prevents precancer.
+**Source:** Frederikse T, Landerer F, Caron L, et al. The causes of sea-level rise since 1900. *Nature* 584, 393–397 (2020). [doi:10.1038/s41586-020-2591-3](https://doi.org/10.1038/s41586-020-2591-3)<br>
+**Evidence:** A sea-level budget comparing tide-gauge sea level with independently estimated contributions. Figures are the paper's Table 1 trends; the medians were reproduced to within 0.01 mm a year from its released 5,000-member ensemble. Consistent with the IPCC's 2021 assessment and the WCRP sea-level budget (*Earth System Science Data* 2018).
 
-[Data](archive/2026-11-30-hpv-vaccine-age/data/) · [Code](archive/2026-11-30-hpv-vaccine-age/analysis.py) · [Evidence notes](archive/2026-11-30-hpv-vaccine-age/evidence.md) · [SVG](archive/2026-11-30-hpv-vaccine-age/chart.svg)
+[Data](archive/2026-12-01-sea-level-budget/data/) · [Code](archive/2026-12-01-sea-level-budget/analysis.py) · [Evidence notes](archive/2026-12-01-sea-level-budget/evidence.md) · [SVG](archive/2026-12-01-sea-level-budget/chart.svg)
 
 ---
 
-<sub>Previously: [Bigger mammals burn less energy per gram](archive/2026-11-29-metabolic-scaling/post.md) · [Obesity drug users lost 15% to 21% in trials](archive/2026-11-28-glp1-weight-trials/post.md) · [Solar panel prices fell 24% per doubling of capacity](archive/2026-11-27-solar-learning-curve/post.md) · [full archive](archive/) · [how this works](CLAUDE.md)</sub>
+<sub>Previously: [HPV vaccine cuts cervical cancer most when given young](archive/2026-11-30-hpv-vaccine-age/post.md) · [Bigger mammals burn less energy per gram](archive/2026-11-29-metabolic-scaling/post.md) · [Obesity drug users lost 15% to 21% in trials](archive/2026-11-28-glp1-weight-trials/post.md) · [full archive](archive/) · [how this works](CLAUDE.md)</sub>
