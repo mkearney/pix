@@ -1,16 +1,16 @@
-<sub>**pix** · one settled finding, drawn clearly, every day · No. 24 · 2026-12-01 · Earth science · [archive →](archive/)</sub>
+<sub>**pix** · one settled finding, drawn clearly, every day · No. 25 · 2026-12-02 · Food & farming · [archive →](archive/)</sub>
 
-# Melting ice and warming oceans explain sea-level rise
+# US folic acid fortification cut neural tube defects 35%
 
-![Line chart of global sea level since 1900, measured by tide gauges and rebuilt by adding up its causes, both rising about 21 centimetres by 2018 with overlapping uncertainty bands. Below, bars of each cause in millimetres a year, 1900 to 2018: glaciers 0.70, thermal expansion 0.52, Greenland 0.44, Antarctica 0.08 and water stored on land minus 0.21, summing to 1.52 against 1.56 observed, with 90% confidence intervals.](archive/2026-12-01-sea-level-budget/chart.png)
+![Bar chart of spina bifida and anencephaly per 10,000 US live births: 10.7 in 1995 to 1996, before folic acid was required in enriched grain in 1998, and between 6.4 and 7.6 in every period from 1999 to 2011. Below, reductions in neural tube defects: 35% in the US, 46% (40 to 51%) in Canada after fortification, and 69% (42 to 83%) in randomised trials of folic acid supplements, many in women with a previous affected pregnancy.](archive/2026-12-02-folic-acid-fortification/chart.png)
 
-Global sea level has risen about 21 cm since 1900 because land ice is melting and ocean water expands as it warms. Adding up the independently estimated causes gives 1.52 mm a year from 1900 to 2018, against 1.56 mm measured by tide gauges. Glaciers contributed most; thermal expansion and the Greenland ice sheet each added roughly two-thirds as much. Melting land ice raised the sea 2.3 times as much as thermal expansion. Water stored on land, mainly behind dams and partly offset by groundwater pumping, lowered it slightly.
+In 1998 the United States required folic acid in enriched flour and other grain products. In the 8 surveillance programmes that also count stillbirths and terminations, spina bifida and anencephaly fell from 10.7 to 7.0 per 10,000 live births, 35% fewer, or about 1,300 affected pregnancies averted a year. Across all 19 programmes the fall was 28%. Canada saw a 46% fall after its own fortification. In randomised trials of folic acid supplements, many in women with a previous affected pregnancy, neural tube defects fell 69%.
 
-**Source:** Frederikse T, Landerer F, Caron L, et al. The causes of sea-level rise since 1900. *Nature* 584, 393–397 (2020). [doi:10.1038/s41586-020-2591-3](https://doi.org/10.1038/s41586-020-2591-3)<br>
-**Evidence:** A sea-level budget comparing tide-gauge sea level with independently estimated contributions. Figures are the paper's Table 1 trends; the medians were reproduced to within 0.01 mm a year from its released 5,000-member ensemble. Consistent with the IPCC's 2021 assessment and the WCRP sea-level budget (*Earth System Science Data* 2018).
+**Source:** Williams J, Mai CT, Mulinare J, et al. Updated estimates of neural tube defects prevented by mandatory folic acid fortification, United States, 1995–2011. *MMWR* 64(1), 1–5 (2015). PMID 25590678. [Full text (PMC4584791)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4584791/)<br>
+**Evidence:** A before-and-after natural experiment in US birth defects surveillance programmes; the 35% fall and 1,326 (95% CI 1,122 to 1,531) averted pregnancies a year were recomputed from the published table. Replicated in Canada (De Wals et al., *NEJM* 2007), consistent with a global meta-analysis (Atta et al., *AJPH* 2016), and supported by randomised trials (De-Regil et al., Cochrane 2015).
 
-[Data](archive/2026-12-01-sea-level-budget/data/) · [Code](archive/2026-12-01-sea-level-budget/analysis.py) · [Evidence notes](archive/2026-12-01-sea-level-budget/evidence.md) · [SVG](archive/2026-12-01-sea-level-budget/chart.svg)
+[Data](archive/2026-12-02-folic-acid-fortification/data/) · [Code](archive/2026-12-02-folic-acid-fortification/analysis.py) · [Evidence notes](archive/2026-12-02-folic-acid-fortification/evidence.md) · [SVG](archive/2026-12-02-folic-acid-fortification/chart.svg)
 
 ---
 
-<sub>Previously: [HPV vaccine cuts cervical cancer most when given young](archive/2026-11-30-hpv-vaccine-age/post.md) · [Bigger mammals burn less energy per gram](archive/2026-11-29-metabolic-scaling/post.md) · [Obesity drug users lost 15% to 21% in trials](archive/2026-11-28-glp1-weight-trials/post.md) · [full archive](archive/) · [how this works](CLAUDE.md)</sub>
+<sub>Previously: [Melting ice and warming oceans explain sea-level rise](archive/2026-12-01-sea-level-budget/post.md) · [HPV vaccine cuts cervical cancer most when given young](archive/2026-11-30-hpv-vaccine-age/post.md) · [Bigger mammals burn less energy per gram](archive/2026-11-29-metabolic-scaling/post.md) · [full archive](archive/) · [how this works](CLAUDE.md)</sub>
