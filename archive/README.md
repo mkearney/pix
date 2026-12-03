@@ -1,9 +1,10 @@
 # pix archive
 
-15 settled findings, newest first. Each folder holds the post, the chart, the evidence notes, the code and the data.
+16 settled findings, newest first. Each folder holds the post, the chart, the evidence notes, the code and the data.
 
 | Date | | Finding |
 |---|---|---|
+| 2026-12-03 | <a href="2026-12-03-alcohol-breast-cancer/post.md"><img src="2026-12-03-alcohol-breast-cancer/chart.png" width="180"></a> | **[Breast cancer risk rises about 7% per daily drink](2026-12-03-alcohol-breast-cancer/post.md)**<br><sub>Health · Collaborative Group on Hormonal Factors in Breast Cancer, British Journal of Cancer, 2002</sub><br>Each 10 g of alcohol a day went with a 7.1% higher risk of breast cancer. The estimated chance of it by age 80 rose from 8.8 in 100 non-drinkers to 11.6 at four drinks a day. |
 | 2026-12-02 | <a href="2026-12-02-folic-acid-fortification/post.md"><img src="2026-12-02-folic-acid-fortification/chart.png" width="180"></a> | **[US folic acid fortification cut neural tube defects 35%](2026-12-02-folic-acid-fortification/post.md)**<br><sub>Food & farming · Williams et al., MMWR, 2015</sub><br>After the US required folic acid in enriched grain in 1998, spina bifida and anencephaly fell from 10.7 to 7.0 per 10,000 births, about 1,300 fewer affected pregnancies a year. |
 | 2026-12-01 | <a href="2026-12-01-sea-level-budget/post.md"><img src="2026-12-01-sea-level-budget/chart.png" width="180"></a> | **[Melting ice and warming oceans explain sea-level rise](2026-12-01-sea-level-budget/post.md)**<br><sub>Earth science · Frederikse et al., Nature, 2020</sub><br>Since 1900, melting land ice, warming water and water stored on land add up to 1.52 mm of sea-level rise a year, against 1.56 mm measured. |
 | 2026-11-30 | <a href="2026-11-30-hpv-vaccine-age/post.md"><img src="2026-11-30-hpv-vaccine-age/chart.png" width="180"></a> | **[HPV vaccine cuts cervical cancer most when given young](2026-11-30-hpv-vaccine-age/post.md)**<br><sub>Health · Falcaro et al., Lancet, 2021</sub><br>In England, cervical cancer rates were 87% lower in women offered the HPV vaccine at 12 to 13, 62% lower at 14 to 16 and 34% lower at 16 to 18. |

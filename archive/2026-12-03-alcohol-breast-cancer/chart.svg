@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="1180.8pt" viewBox="0 0 864 1180.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T13:15:32.548529</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1180.8 
+L 864 1180.8 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f3eee4"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 15.12 1161.792 
+L 34.56 1161.792 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 19.008 1165.68 
+L 19.008 1146.24 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 15.12 19.008 
+L 34.56 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 19.008 15.12 
+L 19.008 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_5">
+   <path d="M 848.88 1161.792 
+L 829.44 1161.792 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_6">
+   <path d="M 844.992 1165.68 
+L 844.992 1146.24 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_7">
+   <path d="M 848.88 19.008 
+L 829.44 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_8">
+   <path d="M 844.992 15.12 
+L 844.992 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 73.44 707.6376 
+L 660.96 707.6376 
+L 660.96 436.0536 
+L 73.44 436.0536 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="mecb4b2a4dd" d="M 0 0 
+L 0 3 
+" style="stroke: #8c877d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="107.012571" y="707.6376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="107.012571" y="726.3751" transform="rotate(-0 107.012571 726.3751)">None</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="190.944" y="707.6376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="190.944" y="726.3751" transform="rotate(-0 190.944 726.3751)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="274.875429" y="707.6376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="274.875429" y="726.3751" transform="rotate(-0 274.875429 726.3751)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="358.806857" y="707.6376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="358.806857" y="726.3751" transform="rotate(-0 358.806857 726.3751)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="442.738286" y="707.6376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="442.738286" y="726.3751" transform="rotate(-0 442.738286 726.3751)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="526.669714" y="707.6376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="526.669714" y="726.3751" transform="rotate(-0 526.669714 726.3751)">5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="610.601143" y="707.6376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="610.601143" y="726.3751" transform="rotate(-0 610.601143 726.3751)">6</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="367.2" y="742.190725" transform="rotate(-0 367.2 742.190725)">Drinks a day (one drink = 10 g of alcohol)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_16"/>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="689.87435" transform="rotate(-0 67.44 689.87435)">8</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17"/>
+     <g id="text_10">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="652.15435" transform="rotate(-0 67.44 652.15435)">9</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_18"/>
+     <g id="text_11">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="614.43435" transform="rotate(-0 67.44 614.43435)">10</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_19"/>
+     <g id="text_12">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="576.71435" transform="rotate(-0 67.44 576.71435)">11</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_20"/>
+     <g id="text_13">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="538.99435" transform="rotate(-0 67.44 538.99435)">12</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_21"/>
+     <g id="text_14">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="501.27435" transform="rotate(-0 67.44 501.27435)">13</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_22"/>
+     <g id="text_15">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="463.55435" transform="rotate(-0 67.44 463.55435)">14</text>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9.5px; font-family: 'Inter'; fill: #8c877d" transform="translate(38.253867 633.167358) rotate(-90)">Women per 100 with breast</text>
+     <text style="font-size: 9.5px; font-family: 'Inter'; fill: #8c877d" transform="translate(49.748496 611.1281) rotate(-90)">cancer by age 80</text>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_1">
+    <defs>
+     <path id="mc8c2306d78" d="M 107.012571 -525.9704 
+L 107.012571 -525.9704 
+L 115.405714 -527.752377 
+L 123.798857 -529.54392 
+L 132.192 -531.345082 
+L 140.585143 -533.155912 
+L 148.978286 -534.976464 
+L 157.371429 -536.806789 
+L 165.764571 -538.646941 
+L 174.157714 -540.496971 
+L 182.550857 -542.356933 
+L 190.944 -544.22688 
+L 199.337143 -546.106866 
+L 207.730286 -547.996944 
+L 216.123429 -549.897169 
+L 224.516571 -551.807595 
+L 232.909714 -553.728278 
+L 241.302857 -555.659271 
+L 249.696 -557.600631 
+L 258.089143 -559.552412 
+L 266.482286 -561.514672 
+L 274.875429 -563.487466 
+L 283.268571 -565.470851 
+L 291.661714 -567.464884 
+L 300.054857 -569.469621 
+L 308.448 -571.485121 
+L 316.841143 -573.511441 
+L 325.234286 -575.548639 
+L 333.627429 -577.596773 
+L 342.020571 -579.655903 
+L 350.413714 -581.726087 
+L 358.806857 -583.807385 
+L 367.2 -585.899856 
+L 375.593143 -588.003561 
+L 383.986286 -590.118558 
+L 392.379429 -592.244911 
+L 400.772571 -594.382678 
+L 409.165714 -596.531922 
+L 417.558857 -598.692704 
+L 425.952 -600.865086 
+L 434.345143 -603.04913 
+L 442.738286 -605.244899 
+L 451.131429 -607.452456 
+L 459.524571 -609.671864 
+L 467.917714 -611.903187 
+L 476.310857 -614.146489 
+L 484.704 -616.401833 
+L 493.097143 -618.669286 
+L 501.490286 -620.948911 
+L 509.883429 -623.240774 
+L 518.276571 -625.54494 
+L 526.669714 -627.861477 
+L 535.062857 -630.190449 
+L 543.456 -632.531925 
+L 551.849143 -634.885971 
+L 560.242286 -637.252654 
+L 568.635429 -639.632042 
+L 577.028571 -642.024204 
+L 585.421714 -644.429209 
+L 593.814857 -646.847124 
+L 602.208 -649.27802 
+L 610.601143 -651.721966 
+L 610.601143 -741.594281 
+L 610.601143 -741.594281 
+L 602.208 -737.045449 
+L 593.814857 -732.534405 
+L 585.421714 -728.060837 
+L 577.028571 -723.624433 
+L 568.635429 -719.224884 
+L 560.242286 -714.861885 
+L 551.849143 -710.53513 
+L 543.456 -706.24432 
+L 535.062857 -701.989156 
+L 526.669714 -697.769341 
+L 518.276571 -693.584583 
+L 509.883429 -689.434589 
+L 501.490286 -685.319071 
+L 493.097143 -681.237742 
+L 484.704 -677.190319 
+L 476.310857 -673.17652 
+L 467.917714 -669.196065 
+L 459.524571 -665.248678 
+L 451.131429 -661.334084 
+L 442.738286 -657.452009 
+L 434.345143 -653.602185 
+L 425.952 -649.784344 
+L 417.558857 -645.998219 
+L 409.165714 -642.243547 
+L 400.772571 -638.520066 
+L 392.379429 -634.827519 
+L 383.986286 -631.165647 
+L 375.593143 -627.534196 
+L 367.2 -623.932913 
+L 358.806857 -620.361548 
+L 350.413714 -616.819851 
+L 342.020571 -613.307577 
+L 333.627429 -609.824482 
+L 325.234286 -606.370321 
+L 316.841143 -602.944857 
+L 308.448 -599.547849 
+L 300.054857 -596.179061 
+L 291.661714 -592.83826 
+L 283.268571 -589.525212 
+L 274.875429 -586.239688 
+L 266.482286 -582.981457 
+L 258.089143 -579.750295 
+L 249.696 -576.545975 
+L 241.302857 -573.368274 
+L 232.909714 -570.216973 
+L 224.516571 -567.091851 
+L 216.123429 -563.99269 
+L 207.730286 -560.919276 
+L 199.337143 -557.871394 
+L 190.944 -554.848832 
+L 182.550857 -551.85138 
+L 174.157714 -548.878829 
+L 165.764571 -545.930973 
+L 157.371429 -543.007605 
+L 148.978286 -540.108524 
+L 140.585143 -537.233527 
+L 132.192 -534.382413 
+L 123.798857 -531.554985 
+L 115.405714 -528.751046 
+L 107.012571 -525.9704 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p2f30db2f2d)">
+     <use xlink:href="#mc8c2306d78" x="0" y="1180.8" style="fill: #e4572e; fill-opacity: 0.16"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 442.738286 591.76176 
+L 442.738286 505.4584 
+" clip-path="url(#p2f30db2f2d)" style="fill: none; stroke: #4a4741; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 585.421714 545.29072 
+L 585.421714 452.34864 
+" clip-path="url(#p2f30db2f2d)" style="fill: none; stroke: #4a4741; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m125f42d455" d="M -0 4.795832 
+L 4.795832 0 
+L 0 -4.795832 
+L -4.795832 -0 
+z
+" style="stroke: #4a4741; stroke-width: 1.2"/>
+    </defs>
+    <g clip-path="url(#p2f30db2f2d)">
+     <use xlink:href="#m125f42d455" x="442.738286" y="548.61008" style="fill: #f3eee4; stroke: #4a4741; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p2f30db2f2d)">
+     <use xlink:href="#m125f42d455" x="585.421714" y="502.13904" style="fill: #f3eee4; stroke: #4a4741; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 73.44 707.6376 
+L 660.96 707.6376 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 107.012571 654.8296 
+L 115.405714 652.544932 
+L 123.798857 650.244538 
+L 132.192 647.928312 
+L 140.585143 645.596143 
+L 148.978286 643.247922 
+L 157.371429 640.883539 
+L 165.764571 638.502881 
+L 174.157714 636.105839 
+L 182.550857 633.692297 
+L 190.944 631.262144 
+L 199.337143 628.815264 
+L 207.730286 626.351543 
+L 216.123429 623.870864 
+L 224.516571 621.373111 
+L 232.909714 618.858167 
+L 241.302857 616.325912 
+L 249.696 613.776228 
+L 258.089143 611.208996 
+L 266.482286 608.624093 
+L 274.875429 606.021399 
+L 283.268571 603.40079 
+L 291.661714 600.762145 
+L 300.054857 598.105338 
+L 308.448 595.430245 
+L 316.841143 592.736739 
+L 325.234286 590.024694 
+L 333.627429 587.293983 
+L 342.020571 584.544477 
+L 350.413714 581.776046 
+L 358.806857 578.98856 
+L 367.2 576.181889 
+L 375.593143 573.3559 
+L 383.986286 570.510459 
+L 392.379429 567.645434 
+L 400.772571 564.76069 
+L 409.165714 561.85609 
+L 417.558857 558.931498 
+L 425.952 555.986777 
+L 434.345143 553.021788 
+L 442.738286 550.036391 
+L 451.131429 547.030445 
+L 459.524571 544.003811 
+L 467.917714 540.956344 
+L 476.310857 537.887903 
+L 484.704 534.798341 
+L 493.097143 531.687515 
+L 501.490286 528.555277 
+L 509.883429 525.401481 
+L 518.276571 522.225977 
+L 526.669714 519.028617 
+L 535.062857 515.809249 
+L 543.456 512.567724 
+L 551.849143 509.303887 
+L 560.242286 506.017586 
+L 568.635429 502.708666 
+L 577.028571 499.376971 
+L 585.421714 496.022344 
+L 593.814857 492.644628 
+L 602.208 489.243664 
+L 610.601143 485.819291 
+" clip-path="url(#p2f30db2f2d)" style="fill: none; stroke: #e4572e; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #17171a" x="107.012571" y="635.9622" transform="rotate(-0 107.012571 635.9622)">8.8</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #e4572e" x="190.944" y="612.394744" transform="rotate(-0 190.944 612.394744)">9.4</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #e4572e" x="274.875429" y="587.153999" transform="rotate(-0 274.875429 587.153999)">10.1</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #e4572e" x="358.806857" y="560.12116" transform="rotate(-0 358.806857 560.12116)">10.8</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #e4572e" x="430.987886" y="535.695391" transform="rotate(-0 430.987886 535.695391)">11.6</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #e4572e" x="526.669714" y="500.161217" transform="rotate(-0 526.669714 500.161217)">12.4</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="622.351543" y="489.944291" transform="rotate(-0 622.351543 489.944291)">13.3</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 555.432326 663.926189 
+Q 572.669725 603.684366 589.907123 543.442543 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(480.507429 677.056096)">Measured groups: 35–44 g and</text>
+    <text style="font-size: 9.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(480.507429 688.550725)">45 g or more a day (95% CI)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #e4572e" transform="translate(241.302857 505.309491)">Fitted trend, +7.1% per drink</text>
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #e4572e" transform="translate(241.302857 517.4091)">band: 95% CI 5.5–8.7%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="117.084343" y="688.461411" transform="rotate(-0 117.084343 688.461411)">Non-drinkers</text>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m1a503e8fce" d="M 0 3.316625 
+C 0.879579 3.316625 1.723251 2.967164 2.345208 2.345208 
+C 2.967164 1.723251 3.316625 0.879579 3.316625 0 
+C 3.316625 -0.879579 2.967164 -1.723251 2.345208 -2.345208 
+C 1.723251 -2.967164 0.879579 -3.316625 0 -3.316625 
+C -0.879579 -3.316625 -1.723251 -2.967164 -2.345208 -2.345208 
+C -2.967164 -1.723251 -3.316625 -0.879579 -3.316625 0 
+C -3.316625 0.879579 -2.967164 1.723251 -2.345208 2.345208 
+C -1.723251 2.967164 -0.879579 3.316625 0 3.316625 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p2f30db2f2d)">
+     <use xlink:href="#m1a503e8fce" x="107.012571" y="654.8296" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+     <use xlink:href="#m1a503e8fce" x="190.944" y="631.262144" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+     <use xlink:href="#m1a503e8fce" x="274.875429" y="606.021399" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+     <use xlink:href="#m1a503e8fce" x="358.806857" y="578.98856" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+     <use xlink:href="#m1a503e8fce" x="442.738286" y="550.036391" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+     <use xlink:href="#m1a503e8fce" x="526.669714" y="519.028617" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+     <use xlink:href="#m1a503e8fce" x="610.601143" y="485.819291" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 332.64 1002.8376 
+L 635.04 1002.8376 
+L 635.04 849.3336 
+L 332.64 849.3336 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_26">
+      <path d="M 332.64 1002.8376 
+L 332.64 849.3336 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="332.64" y="1002.8376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="332.64" y="1021.5751" transform="rotate(-0 332.64 1021.5751)">0</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_28">
+      <path d="M 408.24 1002.8376 
+L 408.24 849.3336 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="408.24" y="1002.8376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="408.24" y="1021.5751" transform="rotate(-0 408.24 1021.5751)">+5%</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_30">
+      <path d="M 483.84 1002.8376 
+L 483.84 849.3336 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="483.84" y="1002.8376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="483.84" y="1021.5751" transform="rotate(-0 483.84 1021.5751)">+10%</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_32">
+      <path d="M 559.44 1002.8376 
+L 559.44 849.3336 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="559.44" y="1002.8376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="559.44" y="1021.5751" transform="rotate(-0 559.44 1021.5751)">+15%</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_34">
+      <path d="M 635.04 1002.8376 
+L 635.04 849.3336 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#mecb4b2a4dd" x="635.04" y="1002.8376" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="635.04" y="1021.5751" transform="rotate(-0 635.04 1021.5751)">+20%</text>
+     </g>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="483.84" y="1037.390725" transform="rotate(-0 483.84 1037.390725)">Higher relative risk of breast cancer per 10 g of alcohol a day (95% CI)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_36">
+    <path d="M 415.8 878.1156 
+L 464.184 878.1156 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke: #e4572e; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 468.72 926.0856 
+L 544.32 926.0856 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke: #2b4592; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 453.6 974.0556 
+L 529.2 974.0556 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke: #2b4592; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 332.64 1002.8376 
+L 332.64 849.3336 
+" clip-path="url(#p9613fac16e)" style="fill: none; stroke: #17171a; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 332.64 1002.8376 
+L 635.04 1002.8376 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m4409b712dc" d="M -4.1833 4.1833 
+L 4.1833 4.1833 
+L 4.1833 -4.1833 
+L -4.1833 -4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p9613fac16e)">
+     <use xlink:href="#m4409b712dc" x="439.992" y="878.1156" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="471.744" y="882.2406" transform="rotate(-0 471.744 882.2406)">+7.1%  (5.5–8.7)</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(198.762703 873.048786)">Collaborative Group 2002</text>
+    <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(204.257156 889.080461)">53 studies, 58,515 cases</text>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="mcb33e319d8" d="M -4.1833 4.1833 
+L 4.1833 4.1833 
+L 4.1833 -4.1833 
+L -4.1833 -4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p9613fac16e)">
+     <use xlink:href="#mcb33e319d8" x="514.08" y="926.0856" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #2b4592" x="551.88" y="930.2106" transform="rotate(-0 551.88 930.2106)">+12%  (9–14)</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(193.018875 920.998278)">Million Women Study 2009</text>
+    <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(214.578328 937.909328)">1.28 million UK women</text>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p9613fac16e)">
+     <use xlink:href="#mcb33e319d8" x="483.84" y="974.0556" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #2b4592" x="536.76" y="978.1806" transform="rotate(-0 536.76 978.1806)">+10%  (8–13)</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(176.145047 968.968278)">Sun et al. 2020, meta-analysis</text>
+    <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(226.569656 985.933469)">of 22 cohort studies</text>
+   </g>
+  </g>
+  <g id="axes_3"/>
+  <g id="line2d_40">
+   <path d="M 56.16 55.4976 
+L 807.84 55.4976 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_41">
+   <path d="M 56.16 285.8376 
+L 807.84 285.8376 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_42">
+   <path d="M 56.16 353.3976 
+L 807.84 353.3976 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_43">
+   <path d="M 56.16 1105.2288 
+L 807.84 1105.2288 
+" style="fill: none; stroke: #17171a; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 500; font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="56.16" y="44.8704" transform="rotate(-0 56.16 44.8704)">PIX</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #8c877d" x="90.72" y="44.8704" transform="rotate(-0 90.72 44.8704)">No. 026</text>
+  </g>
+  <g id="text_41">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="807.84" y="44.8704" transform="rotate(-0 807.84 44.8704)">THU 03 DEC 2026</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="99.3225" transform="rotate(-0 56.16 99.3225)">HEALTH · ALCOHOL AND BREAST CANCER</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #17171a" x="53.568" y="155.34" transform="rotate(-0 53.568 155.34)">Breast cancer risk rises about</text>
+  </g>
+  <g id="text_44">
+   <text style="font-style: italic; font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #e4572e" x="53.568" y="206.34" transform="rotate(-0 53.568 206.34)">7% per daily drink</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 235.295933)">In 53 studies, each 10 g of alcohol a day went with a 7.1% higher relative risk of breast cancer. At rich-country</text>
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 259.797642)">rates around 1990, the estimated chance of it by age 80 rose from 8.8 in 100 non-drinkers to 11.6 at four drinks a day.</text>
+  </g>
+  <g id="text_46">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="306.7901" transform="rotate(-0 56.16 306.7901)">STUDY</text>
+  </g>
+  <g id="text_47">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 326.743391)">Pooled individual data from</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 344.475676)">53 case-control and cohort studies</text>
+  </g>
+  <g id="text_48">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="251.5968" y="306.7901" transform="rotate(-0 251.5968 306.7901)">SAMPLE</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(251.5968 325.835305)">58,515 women with breast cancer,</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(251.5968 343.450286)">95,067 without, mostly rich countries</text>
+  </g>
+  <g id="text_50">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="469.584" y="306.7901" transform="rotate(-0 469.584 306.7901)">SOURCE</text>
+  </g>
+  <g id="text_51">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(469.584 325.684368)">Collaborative Group</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(469.584 343.547903)">Br J Cancer, 2002</text>
+  </g>
+  <g id="text_52">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="597.3696" y="306.7901" transform="rotate(-0 597.3696 306.7901)">CONSISTENT WITH</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(597.3696 325.66386)">Million Women Study 2009 · Sun</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(597.3696 343.819426)">2020 (22 cohorts) · IARC Group 1</text>
+  </g>
+  <g id="text_54">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="380.6136" transform="rotate(-0 73.44 380.6136)">01</text>
+  </g>
+  <g id="text_55">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="380.6136" transform="rotate(-0 101.088 380.6136)">Chance of breast cancer by age 80, by alcohol drunk each day</text>
+  </g>
+  <g id="text_56">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="396.4536" transform="rotate(-0 101.088 396.4536)">Paper's estimates for rich countries around 1990. Band and measured groups placed on this scale here.</text>
+  </g>
+  <g id="text_57">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="793.8936" transform="rotate(-0 73.44 793.8936)">02</text>
+  </g>
+  <g id="text_58">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="793.8936" transform="rotate(-0 101.088 793.8936)">Later studies found similar or larger rises per drink</text>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="809.7336" transform="rotate(-0 101.088 809.7336)">Each line is a separate analysis. Percent rise in relative risk per 10 g of alcohol a day, with 95% CI.</text>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1125.2352)">DATA  Collaborative Group on Hormonal Factors in Breast Cancer, Br J Cancer 87:1234 (2002); Allen et al., JNCI 101:296</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1141.8752)">      (2009); Sun et al., Alcohol Alcohol 55:246 (2020). Values transcribed from the text; 8.8 to 13.3 reproduced from 7.1%.</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1158.41895)">NOTE  Observational studies of self-reported drinking. A UK unit is 8 g and a US standard drink 14 g of alcohol.</text>
+  </g>
+  <g id="text_61">
+   <text style="font-weight: 500; font-size: 9px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #17171a" x="807.84" y="1123.9002" transform="rotate(-0 807.84 1123.9002)">PIX · 026</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2f30db2f2d">
+   <rect x="73.44" y="436.0536" width="587.52" height="271.584"/>
+  </clipPath>
+  <clipPath id="p9613fac16e">
+   <rect x="332.64" y="849.3336" width="302.4" height="153.504"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -25,9 +25,6 @@ Each line: the finding · finding type · where to start · what the chart could
 - **Exercise lowers blood pressure, and isometric training lowers it most.** comparison ·
   Edwards et al., BJSM 2023 (network meta-analysis); Naci et al., BJSM 2019 · forest plot by
   exercise type.
-- **Alcohol raises breast cancer risk with every drink.** dose-response · Collaborative Group
-  on Hormonal Factors in Breast Cancer, Br J Cancer 2002; IARC Monographs · relative risk by
-  daily grams of alcohol.
 
 ## Children, learning & the mind
 

@@ -1,0 +1,408 @@
+1. Br J Cancer. 2002 Nov 18;87(11):1234-45. doi: 10.1038/sj.bjc.6600596.
+
+Alcohol, tobacco and breast cancer--collaborative reanalysis of individual data 
+from 53 epidemiological studies, including 58,515 women with breast cancer and 
+95,067 women without the disease.
+
+Hamajima N(1), Hirose K, Tajima K, Rohan T, Calle EE, Heath CW Jr, Coates RJ, 
+Liff JM, Talamini R, Chantarakul N, Koetsawang S, Rachawat D, Morabia A, Schuman 
+L, Stewart W, Szklo M, Bain C, Schofield F, Siskind V, Band P, Coldman AJ, 
+Gallagher RP, Hislop TG, Yang P, Kolonel LM, Nomura AM, Hu J, Johnson KC, Mao Y, 
+De Sanjosé S, Lee N, Marchbanks P, Ory HW, Peterson HB, Wilson HG, Wingo PA, 
+Ebeling K, Kunde D, Nishan P, Hopper JL, Colditz G, Gajalanski V, Martin N, 
+Pardthaisong T, Silpisornkosol S, Theetranont C, Boosiri B, Chutivongse S, 
+Jimakorn P, Virutamasen P, Wongsrichanalai C, Ewertz M, Adami HO, Bergkvist L, 
+Magnusson C, Persson I, Chang-Claude J, Paul C, Skegg DC, Spears GF, Boyle P, 
+Evstifeeva T, Daling JR, Hutchinson WB, Malone K, Noonan EA, Stanford JL, Thomas 
+DB, Weiss NS, White E, Andrieu N, Brêmond A, Clavel F, Gairard B, Lansac J, 
+Piana L, Renaud R, Izquierdo A, Viladiu P, Cuevas HR, Ontiveros P, Palet A, 
+Salazar SB, Aristizabel N, Cuadros A, Tryggvadottir L, Tulinius H, Bachelot A, 
+Lê MG, Peto J, Franceschi S, Lubin F, Modan B, Ron E, Wax Y, Friedman GD, Hiatt 
+RA, Levi F, Bishop T, Kosmelj K, Primic-Zakelj M, Ravnihar B, Stare J, Beeson 
+WL, Fraser G, Bullbrook RD, Cuzick J, Duffy SW, Fentiman IS, Hayward JL, Wang 
+DY, McMichael AJ, McPherson K, Hanson RL, Leske MC, Mahoney MC, Nasca PC, Varma 
+AO, Weinstein AL, Moller TR, Olsson H, Ranstam J, Goldbohm RA, van den Brandt 
+PA, Apelo RA, Baens J, de la Cruz JR, Javier B, Lacaya LB, Ngelangel CA, La 
+Vecchia C, Negri E, Marubini E, Ferraroni M, Gerber M, Richardson S, Segala C, 
+Gatei D, Kenya P, Kungu A, Mati JG, Brinton LA, Hoover R, Schairer C, Spirtas R, 
+Lee HP, Rookus MA, van Leeuwen FE, Schoenberg JA, McCredie M, Gammon MD, Clarke 
+EA, Jones L, Neil A, Vessey M, Yeates D, Appleby P, Banks E, Beral V, Bull D, 
+Crossley B, Goodill A, Green J, Hermon C, Key T, Langston N, Lewis C, Reeves G, 
+Collins R, Doll R, Peto R, Mabuchi K, Preston D, Hannaford P, Kay C, 
+Rosero-Bixby L, Gao YT, Jin F, Yuan JM, Wei HY, Yun T, Zhiheng C, Berry G, 
+Cooper Booth J, Jelihovsky T, MacLennan R, Shearman R, Wang QS, Baines CJ, 
+Miller AB, Wall C, Lund E, Stalsberg H, Shu XO, Zheng W, Katsouyanni K, 
+Trichopoulou A, Trichopoulos D, Dabancens A, Martinez L, Molina R, Salas O, 
+Alexander FE, Anderson K, Folsom AR, Hulka BS, Bernstein L, Enger S, Haile RW, 
+Paganini-Hill A, Pike MC, Ross RK, Ursin G, Yu MC, Longnecker MP, Newcomb P, 
+Bergkvist L, Kalache A, Farley TM, Holck S, Meirik O; Collaborative Group on 
+Hormonal Factors in Breast Cancer.
+
+Author information:
+(1)Cancer Research UK Epidemiology Unit, Gibson Building, Radcliffe Infirmary, 
+Woodstock Road, Oxford OX2 6HE, UK.
+
+Comment in
+    Br J Cancer. 2003 May 6;88(9):1500. doi: 10.1038/sj.bjc.6600933.
+    Br J Cancer. 2003 Sep 1;89(5):955. doi: 10.1038/sj.bjc.6601182.
+
+Comment on
+    Br J Cancer. 2002 Nov 18;87(11):1195-6. doi: 10.1038/sj.bjc.6600633.
+
+Alcohol and tobacco consumption are closely correlated and published results on 
+their association with breast cancer have not always allowed adequately for 
+confounding between these exposures. Over 80% of the relevant information 
+worldwide on alcohol and tobacco consumption and breast cancer were collated, 
+checked and analysed centrally. Analyses included 58,515 women with invasive 
+breast cancer and 95,067 controls from 53 studies. Relative risks of breast 
+cancer were estimated, after stratifying by study, age, parity and, where 
+appropriate, women's age when their first child was born and consumption of 
+alcohol and tobacco. The average consumption of alcohol reported by controls 
+from developed countries was 6.0 g per day, i.e. about half a unit/drink of 
+alcohol per day, and was greater in ever-smokers than never-smokers, (8.4 g per 
+day and 5.0 g per day, respectively). Compared with women who reported drinking 
+no alcohol, the relative risk of breast cancer was 1.32 (1.19-1.45, P<0.00001) 
+for an intake of 35-44 g per day alcohol, and 1.46 (1.33-1.61, P<0.00001) for 
+>/=45 g per day alcohol. The relative risk of breast cancer increased by 7.1% 
+(95% CI 5.5-8.7%; P<0.00001) for each additional 10 g per day intake of alcohol, 
+i.e. for each extra unit or drink of alcohol consumed on a daily basis. This 
+increase was the same in ever-smokers and never-smokers (7.1% per 10 g per day, 
+P<0.00001, in each group). By contrast, the relationship between smoking and 
+breast cancer was substantially confounded by the effect of alcohol. When 
+analyses were restricted to 22 255 women with breast cancer and 40 832 controls 
+who reported drinking no alcohol, smoking was not associated with breast cancer 
+(compared to never-smokers, relative risk for ever-smokers=1.03, 95% CI 
+0.98-1.07, and for current smokers=0.99, 0.92-1.05). The results for alcohol and 
+for tobacco did not vary substantially across studies, study designs, or 
+according to 15 personal characteristics of the women; nor were the findings 
+materially confounded by any of these factors. If the observed relationship for 
+alcohol is causal, these results suggest that about 4% of the breast cancers in 
+developed countries are attributable to alcohol. In developing countries, where 
+alcohol consumption among controls averaged only 0.4 g per day, alcohol would 
+have a negligible effect on the incidence of breast cancer. In conclusion, 
+smoking has little or no independent effect on the risk of developing breast 
+cancer; the effect of alcohol on breast cancer needs to be interpreted in the 
+context of its beneficial effects, in moderation, on cardiovascular disease and 
+its harmful effects on cirrhosis and cancers of the mouth, larynx, oesophagus 
+and liver.
+
+DOI: 10.1038/sj.bjc.6600596
+PMCID: PMC2562507
+PMID: 12439712 [Indexed for MEDLINE]
+
+
+2. J Natl Cancer Inst. 2009 Mar 4;101(5):296-305. doi: 10.1093/jnci/djn514. Epub 
+2009 Feb 24.
+
+Moderate alcohol intake and cancer incidence in women.
+
+Allen NE(1), Beral V, Casabonne D, Kan SW, Reeves GK, Brown A, Green J; Million 
+Women Study Collaborators.
+
+Collaborators: Austoker J, Banks E, Beral V, Church J, English R, Green J, 
+Patnick J, Peto R, Reeves G, Vessey M, Wallis M, Abbott S, Baker K, Balkwill A, 
+Bellenger S, Benson V, Black J, Brown A, Bull D, Casabonne D, Chadwick A, 
+Crossley B, Ewart D, Ewart S, Fletcher L, Gathani T, Gerrard L, Goodill A, Green 
+I, Gray W, Hooley J, Kan SW, Keene C, Langston N, Liu B, Nehushtan S, Pank L, 
+Pirie K, Roddam A, Sherman E, Simmonds M, Spencer E, Stevens R, Strange H, 
+Sweetland S, Taylor A, Timadjer A, Tipper S, Trickett L, Watson J, Williams S.
+
+Author information:
+(1)Cancer Epidemiology Unit, University of Oxford, Richard Doll Building, Oxford 
+OX3 7LF, UK. naomi.allen@ceu.ox.ac.uk
+
+Comment in
+    J Natl Cancer Inst. 2009 Mar 4;101(5):282-3. doi: 10.1093/jnci/djp006.
+    J Natl Cancer Inst. 2009 Aug 5;101(15):1093. doi: 10.1093/jnci/djp166.
+    Curr Oncol Rep. 2009 Nov;11(6):417-20. doi: 10.1007/s11912-009-0068-5.
+
+BACKGROUND: With the exception of breast cancer, little is known about the 
+effect of moderate intakes of alcohol, or of particular types of alcohol, on 
+cancer risk in women.
+METHODS: A total of 1,280,296 middle-aged women in the United Kingdom enrolled 
+in the Million Women Study were routinely followed for incident cancer. Cox 
+regression models were used to calculate adjusted relative risks and 95% 
+confidence intervals (CIs) for 21 site-specific cancers according to amount and 
+type of alcoholic beverage consumed. All statistical tests were two-sided.
+RESULTS: A quarter of the cohort reported drinking no alcohol; 98% of drinkers 
+consumed fewer than 21 drinks per week, with drinkers consuming an average of 10 
+g alcohol (1 drink) per day. During an average 7.2 years of follow-up per woman 
+68,775 invasive cancers occurred. Increasing alcohol consumption was associated 
+with increased risks of cancers of the oral cavity and pharynx (increase per 10 
+g/d = 29%, 95% CI = 14% to 45%, Ptrend < .001), esophagus (22%, 95% CI = 8% to 
+38%, Ptrend = .002), larynx (44%, 95% CI = 10% to 88%, Ptrend = .008), rectum 
+(10%, 95% CI = 2% to 18%, Ptrend = .02), liver (24%, 95% CI = 2% to 51%, Ptrend 
+= .03), breast (12%, 95% CI = 9% to 14%, Ptrend < .001), and total cancer (6%, 
+95% CI = 4% to 7%, Ptrend < .001). The trends were similar in women who drank 
+wine exclusively and other consumers of alcohol. For cancers of the upper 
+aerodigestive tract, the alcohol-associated risk was confined to current 
+smokers, with little or no effect of alcohol among never and past smokers 
+(P(heterogeneity) < .001). Increasing levels of alcohol consumption were 
+associated with a decreased risk of thyroid cancer (Ptrend = .005), non-Hodgkin 
+lymphoma (Ptrend = .001), and renal cell carcinoma (Ptrend = .03).
+CONCLUSIONS: Low to moderate alcohol consumption in women increases the risk of 
+certain cancers. For every additional drink regularly consumed per day, the 
+increase in incidence up to age 75 years per 1000 for women in developed 
+countries is estimated to be about 11 for breast cancer, 1 for cancers of the 
+oral cavity and pharynx, 1 for cancer of the rectum, and 0.7 each for cancers of 
+the esophagus, larynx and liver, giving a total excess of about 15 cancers per 
+1000 women up to age 75.
+
+DOI: 10.1093/jnci/djn514
+PMID: 19244173 [Indexed for MEDLINE]
+
+
+3. Alcohol Alcohol. 2020 Apr 16;55(3):246-253. doi: 10.1093/alcalc/agaa012.
+
+Alcohol Consumption by Beverage Type and Risk of Breast Cancer: A Dose-Response 
+Meta-Analysis of Prospective Cohort Studies.
+
+Sun Q(1)(2), Xie W(3), Wang Y(1)(2), Chong F(1)(2), Song M(1)(2), Li T(1)(2), Xu 
+L(4), Song C(1)(2).
+
+Author information:
+(1)Department of Epidemiology and Statistics, College of Public Health, 
+Zhengzhou University, 100 Science Avenue, Zhengzhou 450001, Henan, China.
+(2)Henan Key Laboratory of Tumor Epidemiology, Zhengzhou University, 40 Daxue 
+Road, Zhengzhou 450052, China.
+(3)Department of Oral and Maxillofacial Surgery, the First Affiliated Hospital, 
+Zhengzhou University, Zhengzhou 450052, Henan, China.
+(4)Department of Teaching and Research, Henan Tumor Hospital, No. 127, Dongming 
+Road, Zhengzhou 450003, Henan, China.
+
+AIMS: Alcohol intake has been shown to increase the risk of breast cancer. 
+However, the dose-response analysis of different alcoholic beverages (spirits, 
+wine and beer) is not clear. Our meta-analysis aims to provide a dose-response 
+estimation between different alcohols and breast cancer risk.
+METHODS: Search of PubMed and Web of Science and manual searches were conducted 
+up to 1 December 2018, and summary relative risks (RRs) and attributable risk 
+percentage (ARP) for alcohol intake on the development of breast cancer were 
+calculated. Dose-response meta-analysis modeled relationships between drinking 
+type and breast cancer risk. Sources of heterogeneity were explored, and 
+sensitivity analyses were conducted to test the robustness of findings.
+RESULTS: In total, 22 cohort studies and 45,350 breast cancer cases were 
+included. Current drinkers for ER+ had an increased risk compared with never 
+drinkers. In dose-response analysis, there was a statistically significant 
+linear trend with breast cancer risk increasing gradually by total alcohol and 
+wine dose: when adding 10 g per day, the risk increased by 10.5% (RR = 1.10, 
+95%CI = 1.08-1.13) in total alcohol and 8.9% (RR = 1.08, 95%CI = 1.04-1.14) in 
+wine. For postmenopausal women, the risk increases by 11.1% (RR = 1.11, 
+95%CI = 1.09-1.13) with every 10 g of total alcohol increase. Furthermore, the 
+breast cancer alcohol-attributed percentage is higher in Europe than in North 
+America and Asia.
+CONCLUSIONS: The effect of drinking on the incidence of breast cancer is mainly 
+manifested in ER+ breast cancer. Quantitative analysis showed total drinking had 
+a significant risk for breast cancer, especially for postmenopausal women. 
+However, for different alcohols, just wine intake has the similar results.
+
+© The Author(s) 2020. Medical Council on Alcohol and Oxford University Press. 
+All rights reserved.
+
+DOI: 10.1093/alcalc/agaa012
+PMID: 32090238 [Indexed for MEDLINE]
+
+
+4. Breast. 2026 Apr;86:104719. doi: 10.1016/j.breast.2026.104719. Epub 2026 Feb
+5.
+
+Association between alcohol consumption and breast cancer incidence and 
+prognosis: A systematic review and meta-analysis.
+
+Arecco L(1), Cacilhas PM(2), Bobato Lara Gismondi C(3), Bruzzone M(4), Gentile 
+G(5), Gerosa R(6), Blondeaux E(4), Agostinetto E(7), Dauccia C(8), Lobo-Martins 
+S(7), Grochot R(9), Saini KS(10), Azim HA Jr(11), Debiasi M(12), De Caluwé A(7), 
+Buisseret L(7), Del Mastro L(13), Lambertini M(13), de Azambuja E(7).
+
+Author information:
+(1)Université Libre de Bruxelles (ULB), Hôpital Universitaire de Bruxelles 
+(H.U.B), Institut Jules Bordet, Bruxelles, Belgium; Department of Internal 
+Medicine and Medical Specialties (DIMI), School of Medicine, University of 
+Genova, Genova, Italy. Electronic address: arecco.luca@hubruxelles.be.
+(2)Université Paris-Saclay, UVSQ, Gustave Roussy, Inserm, CESP, F-94800, 
+Villejuif, France.
+(3)Hospital Israelita Albert Einstein, São Paulo, SP, Brazil.
+(4)U.O. Epidemiologia Clinica, IRCCS Azienda Ospedaliera Metropolitana, Genova, 
+Italy.
+(5)Université Libre de Bruxelles (ULB), Hôpital Universitaire de Bruxelles 
+(H.U.B), Institut Jules Bordet, Bruxelles, Belgium; Department of Radiological, 
+Oncological and Pathological Sciences, Policlinico Umberto I, Sapienza 
+University of Rome, Rome, Italy.
+(6)Université Libre de Bruxelles (ULB), Hôpital Universitaire de Bruxelles 
+(H.U.B), Institut Jules Bordet, Bruxelles, Belgium; Department of Biomedical 
+Sciences, Humanitas University, Pieve Emanuele, Milan, Italy.
+(7)Université Libre de Bruxelles (ULB), Hôpital Universitaire de Bruxelles 
+(H.U.B), Institut Jules Bordet, Bruxelles, Belgium.
+(8)Université Libre de Bruxelles (ULB), Hôpital Universitaire de Bruxelles 
+(H.U.B), Institut Jules Bordet, Bruxelles, Belgium; Department of Internal 
+Medicine and Medical Therapy, University of Pavia, Pavia, Italy.
+(9)Sarah Cannon Research Institute (SCRI), London, UK.
+(10)Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust, 
+Cambridge, UK.
+(11)Cairo Cure Oncology Center, Cairo, Egypt.
+(12)Breast Unit, Champalimaud Clinical Centre, Champalimaud Foundation, Lisbon, 
+Portugal.
+(13)Department of Internal Medicine and Medical Specialties (DIMI), School of 
+Medicine, University of Genova, Genova, Italy; Department of Medical Oncology, 
+U.O.C. Clinica di Oncologia Medica, IRCCS Azienda Ospedaliera Metropolitana, 
+Genova, Italy.
+
+BACKGROUND: While alcohol consumption appears to influence the incidence of 
+breast cancer (BC), its association with prognosis after a BC diagnosis remains 
+less established. This meta-analysis aimed to explore the association between 
+alcohol consumption on both BC incidence and outcomes.
+METHODS: A systematic literature search was conducted up to May 1st, 2025 
+(CRD42025593784). Retrospective and prospective studies reporting BC incidence, 
+recurrences, and survival outcomes in women with history of alcohol consumption 
+were included. Analyses according to alcohol intake levels (light, intermediate, 
+heavy consumption) were performed. Main outcomes were BC incidence, BC 
+recurrences, BC-specific survival (BCSS), and overall survival (OS). Pooled 
+relative risk (RR) and hazard ratio (HR) with 95% confidence interval (CI) were 
+calculated.
+RESULTS: Out of 5208 screened records, 37 studies including 2,565,920 women were 
+included. Among 17 studies reporting on BC incidence, any alcohol consumption 
+was associated with an increased BC incidence (RR 1.17, 95%CI 1.09-1.26; 
+p < 0.001). BC incidence increased proportionally with higher levels of alcohol 
+consumption: light RR 1.13 (95%CI 1.05-1.23; p = 0.002), intermediate RR 1.28 
+(95%CI 1.18-1.39; p < 0.001)​, and heavy consumption RR 1.52 (95%CI 1.38-1.67; 
+p < 0.001). Among 20 studies assessing BC outcomes, no associations were found 
+between alcohol consumption and BC recurrences (RR 1.02, 95%CI 0.93-1.11) nor 
+BCSS (HR 0.93, 95%CI 0.87-1.00), while light and intermediate alcohol 
+consumption were associated with slightly improved OS: HR 0.85 (95%CI 0.78-0.92; 
+p < 0.001) and HR 0.84 (95%CI 0.75-0.94; p = 0.002), respectively.
+CONCLUSIONS: Among over 2.5 million women, alcohol consumption was associated 
+with a dose-dependent increased risk of BC, while alcohol consumption did not 
+appear to worsen prognosis in patients with prior BC diagnosis.
+
+Copyright © 2026 The Author(s). Published by Elsevier Ltd.. All rights reserved.
+
+DOI: 10.1016/j.breast.2026.104719
+PMCID: PMC12925132
+PMID: 41689896 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of competing interest The authors 
+declare the following financial interests/personal relationships which may be 
+considered as potential competing interests: Luca Arecco reports travel grants 
+from AstraZeneca and institutional research funding from Gilead Sciences. Eva 
+Blondeaux reports speaker fees from Eli Lilly and research grants from Gilead 
+Sciences.Elisa Agostinetto reports advisory role and/or honoraria from Eli 
+Lilly, AstraZeneca, Bayer, Abscint, Gilead, Novartis; research grant to her 
+institution from Gilead BeLux; meeting/travel grants from Novartis, Roche, Eli 
+Lilly, Daiichi Sankyo, AstraZeneca, Abscint, Menarini, Gilead (all outside the 
+submitted work). Soraia Lobo-Martins reports honoraria and/or advisory board 
+fees from Roche, Novartis, Pfizer, Bristol Myers Squibb (BMS), AstraZeneca, MSD, 
+and Gilead Sciences; conference support from Roche, Novartis, Daiichi Sankyo, 
+AstraZeneca, BMS, Pierre Fabre, MSD, Lilly, Pfizer, Sanofi, Amgen, and Gilead 
+Sciences; and fellowship participation in research funded institutionally by 
+AstraZeneca, Novartis, and F. Hoffmann-La Roche Ltd at Institut Jules Bordet. 
+Riccardo Gerosa Meeting/travel grants from Novartis and Daiichi Sankyo. Kamal S. 
+Saini reports consulting fees from the European Commission and stock/ownership 
+interests in Fortrea Inc. and Quantum Health Analytics (UK) Ltd, all outside the 
+submitted work. Hatem A. Azim Jr. reports speaker fees from AstraZeneca and 
+Roche and consultancy for PEP Therapy and Linkinvax. Marcio Debiasi reports 
+speaker and/or consultancy fees from Roche, Lilly, Novartis, AstraZeneca, and 
+Daiichi Sankyo; conference support from Roche, Gilead, Lilly, AstraZeneca, and 
+Daiichi Sankyo; and an institutional research grant from MSD. Alex De Caluwé 
+reports an institutional grant from AstraZeneca. Laurence Buisseret reports 
+research funding to her institution from AstraZeneca, travel grants from Gilead, 
+AstraZeneca, and Roche, and advisory roles for Domain Therapeutics, iTeos 
+Therapeutics, AstraZeneca, and Roche. Lucia Del Mastro reports research grants 
+from Eli Lilly, Novartis, Roche, Daiichi Sankyo, Seagen, AstraZeneca, Gilead, 
+and Pierre Fabre; consulting fees from Eli Lilly, Gilead, and Daiichi Sankyo; 
+speaker honoraria from multiple companies including Roche, Novartis, Pfizer, Eli 
+Lilly, AstraZeneca, MSD, Seagen, Gilead, Pierre Fabre, Eisai, Exact Sciences, 
+Ipsen, GSK, and Agendia-Stemline; travel grants from Roche, Pfizer, Eisai, 
+Daiichi Sankyo, and AstraZeneca; and advisory roles for Novartis, Roche, Eli 
+Lilly, Pfizer, Daiichi Sankyo, Exact Sciences, Gilead, Pierre Fabre, Eisai, 
+AstraZeneca, Agendia, GSK, and Seagen. Matteo Lambertini reports advisory roles 
+for Roche, Lilly, Novartis, AstraZeneca, Pfizer, Seagen, Gilead, MSD, Pierre 
+Fabre, Exact Sciences, Menarini, and Nordic Pharma; speaker honoraria from 
+Roche, Lilly, Novartis, Pfizer, Sandoz, Libbs, Daiichi Sankyo, Takeda, Knight, 
+Ipsen, AstraZeneca, and Menarini; travel grants from Gilead, Roche, and Daiichi 
+Sankyo; research funding to his institution from Gilead; and non-financial 
+interests as a member of the National Council of the Italian Association of 
+Medical Oncology. Evandro de Azambuja reports honoraria and/or advisory board 
+participation from Roche/GNE, Novartis, Seagen, Zodiac, Libbs, Pierre Fabre, 
+Lilly, AstraZeneca, MSD, and Gilead Sciences; travel grants from AstraZeneca and 
+Gilead; institutional research grants from Roche/GNE, AstraZeneca, GSK/Novartis, 
+Gilead Sciences, and Seagen/Pfizer; and non-financial roles as ESMO Director of 
+Membership (2023–2025) and BSMO President (2023–2026). All remaining authors 
+declare no competing interests. If there are other authors, they declare that 
+they have no known competing financial interests or personal relationships that 
+could have appeared to influence the work reported in this paper.
+
+
+5. Br J Cancer. 2015 Feb 3;112(3):580-93. doi: 10.1038/bjc.2014.579. Epub 2014
+Nov  25.
+
+Alcohol consumption and site-specific cancer risk: a comprehensive dose-response 
+meta-analysis.
+
+Bagnardi V(1), Rota M(2), Botteri E(3), Tramacere I(4), Islami F(5), Fedirko 
+V(6), Scotti L(7), Jenab M(8), Turati F(9), Pasquali E(3), Pelucchi C(10), 
+Galeone C(10), Bellocco R(11), Negri E(10), Corrao G(7), Boffetta P(12), La 
+Vecchia C(13).
+
+Author information:
+(1)1] Department of Statistics and Quantitative Methods, University of 
+Milan-Bicocca, Via Bicocca degli Arcimboldi 8, 20126 Milan, Italy [2] Division 
+of Epidemiology and Biostatistics, European Institute of Oncology, Via Ripamonti 
+435, 20141 Milan, Italy.
+(2)1] Department of Health Sciences, Centre of Biostatistics for Clinical 
+Epidemiology, University of Milan-Bicocca, Via Cadore 48, 20900 Monza, Italy [2] 
+Department of Epidemiology, IRCCS Mario Negri Institute for Pharmacological 
+Research, Via La Masa 19, 20156 Milan, Italy.
+(3)Division of Epidemiology and Biostatistics, European Institute of Oncology, 
+Via Ripamonti 435, 20141 Milan, Italy.
+(4)Neurology, Besta Neurological Institute, Via Celoria 11, 20133 Milan, Italy.
+(5)1] The Tisch Cancer Institute and Institute for Translational Epidemiology, 
+Icahn School of Medicine at Mount Sinai, One Gustave L. Levy Place, New York, NY 
+10029-6574, USA [2] Digestive Disease Research Center, Shariati Hospital, Tehran 
+University of Medical Science, Kargar Shomali Ave, 14117-13135 Tehran, I.R. Iran 
+[3] Surveillance and Health Services Research, American Cancer Society, 250 
+Williams Street, Atlanta, GA 30303, USA.
+(6)Department of Epidemiology, Rollins School of Public Health, Winship Cancer 
+Institute, Emory University, 1518 Clifton Road, N.E., Atlanta, GA 30322, USA.
+(7)Department of Statistics and Quantitative Methods, University of 
+Milan-Bicocca, Via Bicocca degli Arcimboldi 8, 20126 Milan, Italy.
+(8)Nutritional Epidemiology Group, International Agency for Research on Cancer, 
+150 Cours Albert-Thomas, 69008 Lyon, France.
+(9)1] Department of Epidemiology, IRCCS Mario Negri Institute for 
+Pharmacological Research, Via La Masa 19, 20156 Milan, Italy [2] Unit of Medical 
+Statistics, Biometry and Bioinformatics, Fondazione IRCCS Istituto Nazionale 
+Tumori, Via Vanzetti, 5 - 20133 Milan, Italy.
+(10)Department of Epidemiology, IRCCS Mario Negri Institute for Pharmacological 
+Research, Via La Masa 19, 20156 Milan, Italy.
+(11)1] Department of Statistics and Quantitative Methods, University of 
+Milan-Bicocca, Via Bicocca degli Arcimboldi 8, 20126 Milan, Italy [2] Department 
+of Medical Epidemiology and Biostatistics, Karolinska Institute, Box 281, 
+Stockholm 171 77, Sweden.
+(12)The Tisch Cancer Institute and Institute for Translational Epidemiology, 
+Icahn School of Medicine at Mount Sinai, One Gustave L. Levy Place, New York, NY 
+10029-6574, USA.
+(13)Department of Clinical Sciences and Community Health, University of Milan, 
+Via Vanzetti, 5 - 20133 Milan, Italy.
+
+BACKGROUND: Alcohol is a risk factor for cancer of the oral cavity, pharynx, 
+oesophagus, colorectum, liver, larynx and female breast, whereas its impact on 
+other cancers remains controversial.
+METHODS: We investigated the effect of alcohol on 23 cancer types through a 
+meta-analytic approach. We used dose-response meta-regression models and 
+investigated potential sources of heterogeneity.
+RESULTS: A total of 572 studies, including 486 538 cancer cases, were 
+identified. Relative risks (RRs) for heavy drinkers compared with nondrinkers 
+and occasional drinkers were 5.13 for oral and pharyngeal cancer, 4.95 for 
+oesophageal squamous cell carcinoma, 1.44 for colorectal, 2.65 for laryngeal and 
+1.61 for breast cancer; for those neoplasms there was a clear dose-risk 
+relationship. Heavy drinkers also had a significantly higher risk of cancer of 
+the stomach (RR 1.21), liver (2.07), gallbladder (2.64), pancreas (1.19) and 
+lung (1.15). There was indication of a positive association between alcohol 
+consumption and risk of melanoma and prostate cancer. Alcohol consumption and 
+risk of Hodgkin's and Non-Hodgkin's lymphomas were inversely associated.
+CONCLUSIONS: Alcohol increases risk of cancer of oral cavity and pharynx, 
+oesophagus, colorectum, liver, larynx and female breast. There is accumulating 
+evidence that alcohol drinking is associated with some other cancers such as 
+pancreas and prostate cancer and melanoma.
+
+DOI: 10.1038/bjc.2014.579
+PMCID: PMC4453639
+PMID: 25422909 [Indexed for MEDLINE]

@@ -1,0 +1,6 @@
+study,design,measure,exposure,value,lo,hi,location
+CGHFBC 2002,pooled individual data 53 studies,increase in RR per 10 g/day (%),trend,7.1,5.5,8.7,"Abstract and Results, Br J Cancer 87:1234"
+CGHFBC 2002,pooled individual data 53 studies,relative risk vs non-drinkers,35-44 g/day,1.32,1.19,1.45,"Abstract"
+CGHFBC 2002,pooled individual data 53 studies,relative risk vs non-drinkers,>=45 g/day (mean 57),1.46,1.33,1.61,"Abstract; mean 57 g/day from Results"
+Allen 2009,Million Women Study cohort 1.28 million women,increase in RR per 10 g/day (%),trend,12,9,14,"Abstract, JNCI 101:296"
+Sun 2020,meta-analysis 22 cohort studies,increase in RR per 10 g/day (%),trend,10,8,13,"Abstract (RR 1.10, 95% CI 1.08-1.13), Alcohol Alcohol 55:246"
