@@ -1,0 +1,25 @@
+IPCC AR6 WGIII Chapter 6 (Energy systems), Section 6.4.2, solar energy. Source PDF: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter06.pdf (retrieved 2026-12-04). Left column of the two-column page, extracted with pdftotext -layout:
+
+                                                                                
+    The most important ways to minimise PV’s impact on the environment        
+    lie in recycling materials at end of life and making smart land-use         
+    decisions (medium confidence). A comprehensive assessment of PV’s         
+    environmental impacts requires lifecycle analysis (LCA) of resource         
+    depletion, land-use, ecotoxicity, eutrophication, acidification, ozone,     
+    and particulates, among other things (Mahmud et al. 2018). LCA              
+    studies show that solar PVs produce far less CO2 per unit of electricity    
+    than fossil generation, but PV CO2 emissions vary due to the carbon         
+    intensity of manufacturing energy and offset electricity (Grant and         
+   Hicks 2020). Concerns about systemic impacts, such as reducing the          
+    Earth’s albedo by covering surfaces with dark panels, have shown          
+    to be trivial compared to the mitigation benefits (Nemet 2009)              
+    (Box 6.7). Even though GHG LCA estimates span a considerable                
+    range of 9–250 gCO2 kWh–1 (de Wild-Scholten 2013; Kommalapati
+    et al. 2017), recent studies that reflect higher efficiencies and           
+    manufacturing improvements find lower lifecycle emissions,                  
+    including a range of 18–60 gCO2 kWh–1 (Wetzel and Borchers              
+    2015) and central estimates of 80 gCO2 kWh–1 (Hou et al. 2016),           
+    50 gCO2 kWh–1 (Nugent and Sovacool 2014), and 20 gCO2 kWh–1             
+
+
+    632

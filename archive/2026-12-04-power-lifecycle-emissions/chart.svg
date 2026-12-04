@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="1195.2pt" viewBox="0 0 864 1195.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T13:14:39.338705</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1195.2 
+L 864 1195.2 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f3eee4"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 15.12 1176.192 
+L 34.56 1176.192 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 19.008 1180.08 
+L 19.008 1160.64 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 15.12 19.008 
+L 34.56 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 19.008 15.12 
+L 19.008 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_5">
+   <path d="M 848.88 1176.192 
+L 829.44 1176.192 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_6">
+   <path d="M 844.992 1180.08 
+L 844.992 1160.64 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_7">
+   <path d="M 848.88 19.008 
+L 829.44 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_8">
+   <path d="M 844.992 15.12 
+L 844.992 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 246.24 737.2584 
+L 660.96 737.2584 
+L 660.96 438.4584 
+L 246.24 438.4584 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_9">
+      <path d="M 257.485151 737.2584 
+L 257.485151 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_10">
+      <defs>
+       <path id="ma065c692a1" d="M 0 0 
+L 0 3 
+" style="stroke: #8c877d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma065c692a1" x="257.485151" y="737.2584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="257.485151" y="755.9959" transform="rotate(-0 257.485151 755.9959)">1</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_11">
+      <path d="M 312.848888 737.2584 
+L 312.848888 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#ma065c692a1" x="312.848888" y="737.2584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="312.848888" y="755.9959" transform="rotate(-0 312.848888 755.9959)">3</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_13">
+      <path d="M 373.522188 737.2584 
+L 373.522188 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#ma065c692a1" x="373.522188" y="737.2584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="373.522188" y="755.9959" transform="rotate(-0 373.522188 755.9959)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_15">
+      <path d="M 428.885925 737.2584 
+L 428.885925 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#ma065c692a1" x="428.885925" y="737.2584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="428.885925" y="755.9959" transform="rotate(-0 428.885925 755.9959)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_17">
+      <path d="M 489.559226 737.2584 
+L 489.559226 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#ma065c692a1" x="489.559226" y="737.2584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="489.559226" y="755.9959" transform="rotate(-0 489.559226 755.9959)">100</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_19">
+      <path d="M 544.922963 737.2584 
+L 544.922963 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#ma065c692a1" x="544.922963" y="737.2584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="544.922963" y="755.9959" transform="rotate(-0 544.922963 755.9959)">300</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_21">
+      <path d="M 605.596263 737.2584 
+L 605.596263 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#ma065c692a1" x="605.596263" y="737.2584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="605.596263" y="755.9959" transform="rotate(-0 605.596263 755.9959)">1,000</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_23">
+      <path d="M 660.96 737.2584 
+L 660.96 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#ma065c692a1" x="660.96" y="737.2584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="660.96" y="755.9959" transform="rotate(-0 660.96 755.9959)">3,000</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="453.6" y="771.811525" transform="rotate(-0 453.6 771.811525)">Grams of CO2-equivalent per kilowatt-hour, whole life cycle (log scale)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_25">
+    <path d="M 595.595478 737.2584 
+L 595.595478 438.4584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke-dasharray: 2.1,1.4; stroke-dashoffset: 0; stroke: #17171a; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 590.422299 461.443015 
+L 600.843548 461.443015 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #17171a; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 560.664849 490.173785 
+L 583.887283 490.173785 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #4a4741; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 403.143253 518.904554 
+L 519.180291 518.904554 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #d19a2a; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 421.674466 547.635323 
+L 463.816554 547.635323 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #d19a2a; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 347.779517 576.366092 
+L 477.680177 576.366092 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #bdb4a4; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 367.080122 605.096862 
+L 466.275297 605.096862 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #d19a2a; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 257.485151 633.827631 
+L 645.329977 633.827631 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #2b4592; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 323.417596 662.5584 
+L 494.36231 662.5584 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #e4572e; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 362.277037 691.289169 
+L 436.654232 691.289169 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #5f8a6e; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 355.547824 720.019938 
+L 460.33971 720.019938 
+" clip-path="url(#pa0f90fb28d)" style="fill: none; stroke: #5f8a6e; stroke-opacity: 0.45; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 246.24 737.2584 
+L 660.96 737.2584 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m963c82f8b1" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m963c82f8b1" x="595.595478" y="461.443015" style="fill: #17171a; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="669.2544" y="465.568015" transform="rotate(-0 669.2544 465.568015)">820</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="465.262595" transform="rotate(-0 237.9456 465.262595)">Coal</text>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m30b1ea773b" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m30b1ea773b" x="569.647534" y="490.173785" style="fill: #4a4741; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="669.2544" y="494.298785" transform="rotate(-0 669.2544 494.298785)">490</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="493.993365" transform="rotate(-0 237.9456 493.993365)">Gas, combined cycle</text>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m6631d57607" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m6631d57607" x="452.571403" y="518.904554" style="fill: #d19a2a; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="669.2544" y="523.029554" transform="rotate(-0 669.2544 523.029554)">48</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="522.724134" transform="rotate(-0 237.9456 522.724134)">Solar PV, utility</text>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m6631d57607" x="444.627812" y="547.635323" style="fill: #d19a2a; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="669.2544" y="551.760323" transform="rotate(-0 669.2544 551.760323)">41</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="551.454903" transform="rotate(-0 237.9456 551.454903)">Solar PV, rooftop</text>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="m3885f4e9fd" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m3885f4e9fd" x="440.798559" y="576.366092" style="fill: #bdb4a4; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="669.2544" y="580.491092" transform="rotate(-0 669.2544 580.491092)">38</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="580.185672" transform="rotate(-0 237.9456 580.185672)">Geothermal</text>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m6631d57607" x="423.576361" y="605.096862" style="fill: #d19a2a; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="669.2544" y="609.221862" transform="rotate(-0 669.2544 609.221862)">27</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="608.916442" transform="rotate(-0 237.9456 608.916442)">Solar thermal (CSP)</text>
+   </g>
+   <g id="PathCollection_7">
+    <defs>
+     <path id="m66416909a6" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m66416909a6" x="417.640774" y="633.827631" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="669.2544" y="637.952631" transform="rotate(-0 669.2544 637.952631)">24</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="637.647211" transform="rotate(-0 237.9456 637.647211)">Hydropower</text>
+   </g>
+   <g id="PathCollection_8">
+    <defs>
+     <path id="m61c03cc29d" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m61c03cc29d" x="382.710145" y="662.5584" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="669.2544" y="666.6834" transform="rotate(-0 669.2544 666.6834)">12</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="666.37798" transform="rotate(-0 237.9456 666.37798)">Nuclear</text>
+   </g>
+   <g id="PathCollection_9">
+    <defs>
+     <path id="m098b4244b3" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m098b4244b3" x="382.710145" y="691.289169" style="fill: #5f8a6e; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="669.2544" y="695.414169" transform="rotate(-0 669.2544 695.414169)">12</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="695.108749" transform="rotate(-0 237.9456 695.108749)">Wind, offshore</text>
+   </g>
+   <g id="PathCollection_10">
+    <g clip-path="url(#pa0f90fb28d)">
+     <use xlink:href="#m098b4244b3" x="378.325273" y="720.019938" style="fill: #5f8a6e; stroke: #f3eee4; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 11px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="669.2544" y="724.144938" transform="rotate(-0 669.2544 724.144938)">11</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="723.839519" transform="rotate(-0 237.9456 723.839519)">Wind, onshore</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="669.2544" y="440.476511" transform="rotate(-0 669.2544 440.476511)">Median</text>
+   </g>
+   <g id="text_31">
+    <g id="patch_4">
+     <path d="M 511.528102 668.843053 
+L 646.679977 668.843053 
+L 646.679977 641.096862 
+L 511.528102 641.096862 
+z
+" style="fill: #f3eee4"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #4a4741" transform="translate(512.878102 651.171456)">Up to 2,200: tropical reservoirs</text>
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #4a4741" transform="translate(566.963883 663.641818)">releasing methane</text>
+   </g>
+  </g>
+  <g id="axes_2"/>
+  <g id="axes_3">
+   <g id="patch_5">
+    <path d="M 246.24 1036.0584 
+L 660.96 1036.0584 
+L 660.96 868.7304 
+L 246.24 868.7304 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_9">
+     <g id="line2d_36">
+      <path d="M 246.24 1036.0584 
+L 246.24 868.7304 
+" clip-path="url(#p6b9ed02431)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#ma065c692a1" x="246.24" y="1036.0584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="246.24" y="1054.7959" transform="rotate(-0 246.24 1054.7959)">0</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_38">
+      <path d="M 329.184 1036.0584 
+L 329.184 868.7304 
+" clip-path="url(#p6b9ed02431)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#ma065c692a1" x="329.184" y="1036.0584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="329.184" y="1054.7959" transform="rotate(-0 329.184 1054.7959)">200</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_40">
+      <path d="M 412.128 1036.0584 
+L 412.128 868.7304 
+" clip-path="url(#p6b9ed02431)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#ma065c692a1" x="412.128" y="1036.0584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="412.128" y="1054.7959" transform="rotate(-0 412.128 1054.7959)">400</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_42">
+      <path d="M 495.072 1036.0584 
+L 495.072 868.7304 
+" clip-path="url(#p6b9ed02431)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#ma065c692a1" x="495.072" y="1036.0584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="495.072" y="1054.7959" transform="rotate(-0 495.072 1054.7959)">600</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_44">
+      <path d="M 578.016 1036.0584 
+L 578.016 868.7304 
+" clip-path="url(#p6b9ed02431)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#ma065c692a1" x="578.016" y="1036.0584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="578.016" y="1054.7959" transform="rotate(-0 578.016 1054.7959)">800</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_46">
+      <path d="M 660.96 1036.0584 
+L 660.96 868.7304 
+" clip-path="url(#p6b9ed02431)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#ma065c692a1" x="660.96" y="1036.0584" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="660.96" y="1054.7959" transform="rotate(-0 660.96 1054.7959)">1000</text>
+     </g>
+    </g>
+    <g id="text_38">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="453.6" y="1070.611525" transform="rotate(-0 453.6 1070.611525)">Grams of CO2-equivalent per kilowatt-hour (typical values for each part)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_6">
+    <path d="M 246.24 897.691015 
+L 561.4272 897.691015 
+L 561.4272 878.383938 
+L 246.24 878.383938 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #17171a; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 561.4272 897.691015 
+L 565.408512 897.691015 
+L 565.408512 878.383938 
+L 561.4272 878.383938 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #d19a2a; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 565.408512 897.691015 
+L 584.900352 897.691015 
+L 584.900352 878.383938 
+L 565.408512 878.383938 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 246.24 929.869477 
+L 399.6864 929.869477 
+L 399.6864 910.5624 
+L 246.24 910.5624 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #17171a; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 399.6864 929.869477 
+L 400.349952 929.869477 
+L 400.349952 910.5624 
+L 399.6864 910.5624 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #d19a2a; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 400.349952 929.869477 
+L 438.089472 929.869477 
+L 438.089472 910.5624 
+L 400.349952 910.5624 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 246.24 962.047938 
+L 273.61152 962.047938 
+L 273.61152 942.740862 
+L 246.24 942.740862 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #d19a2a; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 246.24 994.2264 
+L 253.70496 994.2264 
+L 253.70496 974.919323 
+L 246.24 974.919323 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #d19a2a; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 246.24 1026.404862 
+L 252.4608 1026.404862 
+L 252.4608 1007.097785 
+L 246.24 1007.097785 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #d19a2a; stroke: #f3eee4; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 246.24 1036.0584 
+L 660.96 1036.0584 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="589.876992" y="891.787477" transform="rotate(-0 589.876992 891.787477)">760 + 9.6 + 47</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="891.857057" transform="rotate(-0 237.9456 891.857057)">Coal</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="443.066112" y="923.965938" transform="rotate(-0 443.066112 923.965938)">370 + 1.6 + 91</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="924.035519" transform="rotate(-0 237.9456 924.035519)">Gas, combined cycle</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="278.58816" y="956.1444" transform="rotate(-0 278.58816 956.1444)">66</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="956.21398" transform="rotate(-0 237.9456 956.21398)">Solar PV, utility</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="258.6816" y="988.322862" transform="rotate(-0 258.6816 988.322862)">18</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="988.392442" transform="rotate(-0 237.9456 988.392442)">Nuclear</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="257.43744" y="1020.501323" transform="rotate(-0 257.43744 1020.501323)">15</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="237.9456" y="1020.570903" transform="rotate(-0 237.9456 1020.570903)">Wind, onshore</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 478.4832 957.542954 
+L 485.94816 957.542954 
+L 485.94816 947.245846 
+L 478.4832 947.245846 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #17171a; stroke: #17171a; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="490.09536" y="955.850211" transform="rotate(-0 490.09536 955.850211)">Burning fuel at the plant</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 478.4832 975.241108 
+L 485.94816 975.241108 
+L 485.94816 964.944 
+L 478.4832 964.944 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #d19a2a; stroke: #d19a2a; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="490.09536" y="973.548364" transform="rotate(-0 490.09536 973.548364)">Building plants and other supplies</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 478.4832 992.939262 
+L 485.94816 992.939262 
+L 485.94816 982.642154 
+L 478.4832 982.642154 
+z
+" clip-path="url(#p6b9ed02431)" style="fill: #2b4592; stroke: #2b4592; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="490.09536" y="991.246518" transform="rotate(-0 490.09536 991.246518)">Methane leaks and emissions</text>
+   </g>
+  </g>
+  <g id="axes_4"/>
+  <g id="line2d_48">
+   <path d="M 56.16 56.1744 
+L 807.84 56.1744 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_49">
+   <path d="M 56.16 287.2344 
+L 807.84 287.2344 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_50">
+   <path d="M 56.16 354.7944 
+L 807.84 354.7944 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_51">
+   <path d="M 56.16 1118.7072 
+L 807.84 1118.7072 
+" style="fill: none; stroke: #17171a; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="text_52">
+   <text style="font-weight: 500; font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="56.16" y="45.4176" transform="rotate(-0 56.16 45.4176)">PIX</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #8c877d" x="90.72" y="45.4176" transform="rotate(-0 90.72 45.4176)">No. 027</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="807.84" y="45.4176" transform="rotate(-0 807.84 45.4176)">FRI 04 DEC 2026</text>
+  </g>
+  <g id="text_55">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="100.4025" transform="rotate(-0 56.16 100.4025)">CLIMATE &amp; ENERGY · ELECTRICITY</text>
+  </g>
+  <g id="text_56">
+   <text style="font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #17171a" x="53.568" y="156.42" transform="rotate(-0 53.568 156.42)">Wind and nuclear emit</text>
+  </g>
+  <g id="text_57">
+   <text style="font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #17171a" x="53.568" y="207.42" transform="rotate(-0 53.568 207.42)">under </text>
+  </g>
+  <g id="text_58">
+   <text style="font-style: italic; font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #e4572e" x="164.763" y="207.42" transform="rotate(-0 164.763 207.42)">2% of coal's CO2</text>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 236.375933)">Counting the whole life cycle, from mining and building to running the plant, a kilowatt-hour from coal emits a median</text>
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 260.877642)">820 g of CO2-equivalent and one from gas 490 g. Solar power emits 41 to 48 g, nuclear 12 g and onshore wind 11 g.</text>
+  </g>
+  <g id="text_60">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="308.1869" transform="rotate(-0 56.16 308.1869)">STUDY</text>
+  </g>
+  <g id="text_61">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 327.1148)">Consensus review of life-cycle</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 344.867593)">assessments, per kilowatt-hour</text>
+  </g>
+  <g id="text_62">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="251.5968" y="308.1869" transform="rotate(-0 251.5968 308.1869)">SAMPLE</text>
+  </g>
+  <g id="text_63">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(251.5968 327.1148)">Published life-cycle studies;</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(251.5968 344.901226)">modelled fossil supply chains</text>
+  </g>
+  <g id="text_64">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="469.584" y="308.1869" transform="rotate(-0 469.584 308.1869)">SOURCE</text>
+  </g>
+  <g id="text_65">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(469.584 328.026988)">IPCC AR5 WGIII</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(469.584 344.944703)">Annex III, 2014</text>
+  </g>
+  <g id="text_66">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="597.3696" y="308.1869" transform="rotate(-0 597.3696 308.1869)">CONSISTENT WITH</text>
+  </g>
+  <g id="text_67">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(597.3696 327.1148)">UNECE 2021 life-cycle assessment</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(597.3696 345.018531)">NREL reviews, J Ind Ecol 2012</text>
+  </g>
+  <g id="text_68">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="383.0184" transform="rotate(-0 73.44 383.0184)">01</text>
+  </g>
+  <g id="text_69">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="383.0184" transform="rotate(-0 101.088 383.0184)">Life-cycle emissions per kilowatt-hour, by source</text>
+  </g>
+  <g id="text_70">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="398.8584" transform="rotate(-0 101.088 398.8584)">Dot: median. Line: range of estimates (coal and gas: 1st to 99th percentile of an IPCC model). Dashed: coal.</text>
+  </g>
+  <g id="text_71">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="813.2904" transform="rotate(-0 73.44 813.2904)">02</text>
+  </g>
+  <g id="text_72">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="813.2904" transform="rotate(-0 101.088 813.2904)">Burning the fuel is most of coal's and gas's footprint</text>
+  </g>
+  <g id="text_73">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="829.1304" transform="rotate(-0 101.088 829.1304)">Typical values for each part from the same table, partly from other studies, so they do not add up to the medians.</text>
+  </g>
+  <g id="text_74">
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1139.06505)">DATA  IPCC AR5 WGIII Annex III, Table A.III.2 (Schlömer et al. 2014); NREL harmonisation reviews, J Ind Ecol 16 (2012):</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1155.70505)">      Warner &amp; Heath (nuclear), Dolan &amp; Heath (wind), Whitaker et al. (coal); IPCC AR6 WGIII ch. 6 (2022). Values from the table.</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1172.01255)">NOTE  Mostly studies up to about 2012. UNECE 2021: nuclear 5.6 g, onshore wind 11 g, coal 970 g; AR6 cites newer solar as low as 18 g.</text>
+  </g>
+  <g id="text_75">
+   <text style="font-weight: 500; font-size: 9px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #17171a" x="807.84" y="1137.4938" transform="rotate(-0 807.84 1137.4938)">PIX · 027</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa0f90fb28d">
+   <rect x="246.24" y="438.4584" width="414.72" height="298.8"/>
+  </clipPath>
+  <clipPath id="p6b9ed02431">
+   <rect x="246.24" y="868.7304" width="414.72" height="167.328"/>
+  </clipPath>
+ </defs>
+</svg>

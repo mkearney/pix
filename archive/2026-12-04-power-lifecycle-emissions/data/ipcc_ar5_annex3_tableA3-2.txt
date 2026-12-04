@@ -1,0 +1,45 @@
+IPCC AR5 WGIII Annex III, Technology-specific cost and performance parameters (Schlömer et al. 2014), p. 1335. Source PDF: https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf (retrieved 2026-12-04). Text extracted with pdftotext -layout:
+
+Table A.III.2 | Emissions of selected electricity supply technologies (gCO2eq / kWh)i
+
+
+                                                                       Infrastructure & supply   Biogenic CO2 emissions                                     Lifecycle emissions
+                                              Direct emissions                                                                  Methane emissions
+                  Options                                                  chain emissions          and albedo effect                                       (incl. albedo effect)
+                                             Min / Median / Max                                       Typical values                                         Min / Median / Max
+  Currently Commercially Available Technologies
+  Coal — PC                                     670 / 760 / 870                   9.6                        0                          47                     740 / 820 / 910
+  Gas — Combined Cycle                          350 / 370 / 490                   1.6                        0                          91                     410 / 490 / 650
+  Biomass — cofiring                                 n. a. ii                      –                         –                           –                    620 / 740 / 890iii
+  Biomass — dedicated                                n. a.   ii
+                                                                                 210                        27                           0                    130 / 230 / 420iv
+  Geothermal                                           0                          45                         0                           0                       6.0 / 38 / 79
+  Hydropower                                           0                          19                         0                          88                     1.0 / 24 / 2200
+  Nuclear                                              0                          18                         0                           0                      3.7 / 12 / 110
+ Concentrated Solar Power                              0                          29                         0                           0                       8.8 / 27 / 63
+ Solar PV — rooftop                                    0                          42                         0                           0                       26 / 41 / 60
+ Solar PV — utility                                    0                          66                         0                           0                      18 / 48 / 180
+ Wind onshore                                          0                          15                         0                           0                       7.0 / 11 / 56
+ Wind offshore                                         0                          17                         0                           0                       8.0 / 12 / 35
+ Pre-commercial Technologies
+ CCS — Coal — Oxyfuel                            14 / 76 / 110                    17                         0                          67                     100 / 160 / 200
+ CCS — Coal — PC                                 95 / 120 / 140                   28                         0                          68                     190 / 220 / 250
+ CCS — Coal — IGCC                              100 / 120 / 150                   9.9                        0                          62                     170 / 200 / 230          AIII
+
+ CCS — Gas — Combined Cycle                       30 / 57 / 98                    8.9                        0                         110                      94 / 170 / 340
+ Ocean                                                 0                          17                         0                           0                       5.6 / 17 / 28
+
+
+Notes:
+i
+    For a comprehensive discussion of methodological issues and underlying literature sources see Annex II, Section A.II.9.3. Note that input data are included in normal font
+    type, output data resulting from data conversions are bolded, and intermediate outputs are italicized.
+ii
+    Direct emissions from biomass combustion at the power plant are positive and significant, but should be seen in connection with the CO2 absorbed by growing plants. They
+    can be derived from the chemical carbon content of biomass and the power plant efficiency. For a comprehensive discussion see Chapter 11, Section 11.13. For co-firing,
+    carbon content of coal and relative fuel shares need to be considered.
+iii
+    Indirect emissions for co-firing are based on relative fuel shares of biomass from dedicated energy crops and residues (5-20%) and coal (80-95%).
+iv
+    Lifecycle emissions from biomass are for dedicated energy crops and crop residues. Lifecycle emissions of electricity based on other types of biomass are given in Chapter 7,
+    Figure 7.6. For a comprehensive discussion see Chapter 11, Section 11.13.4. For a description of methodological issues see Annex II of this report.

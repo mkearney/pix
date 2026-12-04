@@ -45,6 +45,9 @@ Each line: the finding · finding type · where to start · what the chart could
 - **The ozone layer is healing after the Montreal Protocol.** effect · WMO/UNEP Scientific
   Assessment of Ozone Depletion 2022; NASA Ozone Watch data · ozone-depleting substances and
   the Antarctic ozone hole over time.
+  Checked 2026-12-04 and set aside for now: falling ozone-depleting gases are clear (NOAA ODGI), but
+  the ozone hole itself is noisy and recent large holes are argued over (smoke, Hunga Tonga,
+  Kessenich et al. 2023), so the response step is not settled enough to chart as healing.
 
 ## Global health & development
 
