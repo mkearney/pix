@@ -1,0 +1,77 @@
+Montenegro C.E. and Patrinos H.A. Comparable estimates of returns to schooling around the world. World Bank Policy Research Working Paper 7020 (2014). https://documents.worldbank.org/curated/en/830831468147839247/pdf/WPS7020.pdf (retrieved 2026-12-05). Text extracted with pdftotext -layout. Abstract, Results (Table 1), Tables 3a and 3b:
+
+  Abstract
+  Rates of return to investments in schooling have been esti-                        method for all surveys in the sample. The results of this
+  mated since the late 1950s. In the 60-plus year history of                         study show that (1) the returns to schooling are more con-
+  such estimates, there have been several attempts to synthe-                        centrated around their respective means than previously
+  size the empirical results to ascertain patterns. This paper                       thought; (2) the basic Mincerian model used is more stable
+  presents comparable estimates, as well as a database, that use                     than may have been expected; (3) the returns to school-
+  the same specification, estimation procedure, and similar                          ing are higher for women than for men; (4) returns to
+  data for 139 economies and 819 harmonized household                                schooling and labor market experience are strongly and
+  surveys. This effort to compile comparable estimates holds                         positively associated; (5) there is a decreasing pattern over
+  constant the definition of the dependent variable, the set of                      time; and (6) the returns to tertiary education are highest.
+  control variables, the sample definition, and the estimation
+
+
+
+IV.    RESULTS
+
+The basic earnings functions, equations (1) and (2), were applied to three different
+groups: (i) total sample, (ii) males and (iii) females (given the well-known differences in
+behavior for males and females in the labor market). As shown in the first three data
+rows of Table 1, the average rate of return to another year of schooling is 10 percent for
+the total sample. When considering only males, the rate of return to another year of
+schooling is 9.6 percent, and for females the rate of returns is much higher, at 11.7
+percent. All of these estimates are based on 819 observations from 139 economies
+between 1970 and 2013. These results are similar to many other reviews of the literature.
+
+
+               Table 1. Summary statistics of the returns to schooling
+           Variable                                   Mean             N
+           Years of schooling total                    10.1     (3.3) 819
+           Years of schooling male                      9.6     (3.2) 819
+           Years of schooling female                   11.7     (3.3) 819
+           Primary schooling total                     10.6     (6.4) 547
+           Secondary schooling total                    7.2     (3.6) 619
+           Tertiary schooling total                    15.2     (5.8) 762
+           Primary schooling male                      10.0     (6.6) 543
+           Secondary schooling male                     7.1     (3.8) 614
+           Tertiary schooling male                     15.2     (5.8) 745
+           Primary schooling female                    10.9     (7.6) 519
+           Secondary schooling female                   8.7     (4.6) 607
+           Tertiary schooling female                   16.8     (6.1) 738
+           Note: Standard deviations in parentheses
+
+
+
+              Table 3a. Average Returns to Schooling (latest period for each country)
+                                     Average returns to          Average years of schooling
+                                         schooling
+     Region                       total    male     female      total   male   female    N
+     High Income economies         10.0      9.5       11.1     12.9    12.7    13.1    33
+     East Asia & Pacific           9.4       9.2       10.1     10.4    10.2    10.7    13
+     Europe & Central Asia         7.4       6.9        9.4     12.4    12.2    12.7    20
+     Latin America &               9.2       8.8       10.7     10.1    9.5     10.9    23
+     Caribbean
+     Middle East & North           7.3       6.5       11.1     9.4     9.2     11.0    10
+     Africa
+     South Asia                    7.7       6.9       10.2     6.5     6.5      6.4     7
+     Sub-Saharan Africa            12.4      11.3      14.5     8.0     8.1      8.1    33
+     All economies                 9.7       9.1       11.4     10.4    10.2    10.8    139
+
+
+
+                                                11
+                                   Table 3b. Average returns to schooling by levels
+                                  Total                             Male                            Female
+Region                Primary   Secondary   Tertiary   Primary   Secondary    Tertiary   Primary   Secondary   Tertiary
+High Income             4.9        6.6        11.1       3.3         7.5        10.7       7.2        5.2        12.3
+East Asia              13.6        5.3        14.8      12.6         5.8        15.0       9.5        6.4        15.8
+Europe/Central Asia    13.9        4.7        10.3      12.1         4.2         9.8      11.9        6.4        12.2
+Latin America           7.8        5.4        15.9       7.9         5.3        15.7       8.7        6.5        17.4
+Middle East/N.         16.0        4.5        10.5      12.7         4.3        10.2      21.4        7.4        13.5
+Africa
+South Asia              6.0        5.0        17.3       4.7         3.9        16.6       4.8        6.2        23.3
+Sub-Saharan Africa     14.4       10.6        21.0      12.5        10.1        21.0      17.5       12.7        21.3
+All economies          11.5        6.8        14.6      10.1         6.7        14.4      13.2        8.2        16.1
+

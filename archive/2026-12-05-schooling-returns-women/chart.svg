@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="1180.8pt" viewBox="0 0 864 1180.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-05T13:11:11.965072</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1180.8 
+L 864 1180.8 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f3eee4"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 15.12 1161.792 
+L 34.56 1161.792 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 19.008 1165.68 
+L 19.008 1146.24 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 15.12 19.008 
+L 34.56 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 19.008 15.12 
+L 19.008 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_5">
+   <path d="M 848.88 1161.792 
+L 829.44 1161.792 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_6">
+   <path d="M 844.992 1165.68 
+L 844.992 1146.24 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_7">
+   <path d="M 848.88 19.008 
+L 829.44 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_8">
+   <path d="M 844.992 15.12 
+L 844.992 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 280.8 731.2536 
+L 695.52 731.2536 
+L 695.52 436.0536 
+L 280.8 436.0536 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_9">
+      <path d="M 318.501818 731.2536 
+L 318.501818 436.0536 
+" clip-path="url(#p345248f050)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_10">
+      <defs>
+       <path id="mb3b7d29aef" d="M 0 0 
+L 0 3 
+" style="stroke: #8c877d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="318.501818" y="731.2536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="318.501818" y="749.9911" transform="rotate(-0 318.501818 749.9911)">6</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_11">
+      <path d="M 393.905455 731.2536 
+L 393.905455 436.0536 
+" clip-path="url(#p345248f050)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="393.905455" y="731.2536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="393.905455" y="749.9911" transform="rotate(-0 393.905455 749.9911)">8</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_13">
+      <path d="M 469.309091 731.2536 
+L 469.309091 436.0536 
+" clip-path="url(#p345248f050)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="469.309091" y="731.2536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="469.309091" y="749.9911" transform="rotate(-0 469.309091 749.9911)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_15">
+      <path d="M 544.712727 731.2536 
+L 544.712727 436.0536 
+" clip-path="url(#p345248f050)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="544.712727" y="731.2536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="544.712727" y="749.9911" transform="rotate(-0 544.712727 749.9911)">12</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_17">
+      <path d="M 620.116364 731.2536 
+L 620.116364 436.0536 
+" clip-path="url(#p345248f050)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="620.116364" y="731.2536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="620.116364" y="749.9911" transform="rotate(-0 620.116364 749.9911)">14</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_19">
+      <path d="M 695.52 731.2536 
+L 695.52 436.0536 
+" clip-path="url(#p345248f050)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="695.52" y="731.2536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="695.52" y="749.9911" transform="rotate(-0 695.52 749.9911)">16</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="488.16" y="765.806725" transform="rotate(-0 488.16 765.806725)">% higher earnings per extra year of schooling</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_21">
+    <path d="M 352.433455 464.019916 
+L 446.688 464.019916 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #bdb4a4; stroke-width: 3"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 439.147636 495.0936 
+L 473.079273 495.0936 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #bdb4a4; stroke-width: 3"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 352.433455 526.167284 
+L 476.849455 526.167284 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #bdb4a4; stroke-width: 3"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 424.066909 557.240968 
+L 495.700364 557.240968 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #bdb4a4; stroke-width: 3"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 450.458182 588.314653 
+L 510.781091 588.314653 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #bdb4a4; stroke-width: 3"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 337.352727 619.388337 
+L 510.781091 619.388337 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #bdb4a4; stroke-width: 3"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 518.321455 650.462021 
+L 638.967273 650.462021 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #bdb4a4; stroke-width: 3"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 435.377455 712.609389 
+L 522.091636 712.609389 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #bdb4a4; stroke-width: 3"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 280.8 681.535705 
+L 695.52 681.535705 
+" clip-path="url(#p345248f050)" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 280.8 731.2536 
+L 695.52 731.2536 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m0da75f7b1a" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m0da75f7b1a" x="352.433455" y="464.019916" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m2565ebb8b0" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m2565ebb8b0" x="446.688" y="464.019916" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #2b4592" x="344.893091" y="467.769916" transform="rotate(-0 344.893091 467.769916)">6.9</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="454.228364" y="467.769916" transform="rotate(-0 454.228364 467.769916)">9.4</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="467.839496" transform="rotate(-0 272.5056 467.839496)">Europe &amp; Central Asia  (20)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="703.8144" y="467.769916" transform="rotate(-0 703.8144 467.769916)">+2.5</text>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m0da75f7b1a" x="439.147636" y="495.0936" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m2565ebb8b0" x="473.079273" y="495.0936" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #2b4592" x="431.607273" y="498.8436" transform="rotate(-0 431.607273 498.8436)">9.2</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="480.619636" y="498.8436" transform="rotate(-0 480.619636 498.8436)">10.1</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="498.91318" transform="rotate(-0 272.5056 498.91318)">East Asia &amp; Pacific  (13)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="703.8144" y="498.8436" transform="rotate(-0 703.8144 498.8436)">+0.9</text>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m0da75f7b1a" x="352.433455" y="526.167284" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m2565ebb8b0" x="476.849455" y="526.167284" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #2b4592" x="344.893091" y="529.917284" transform="rotate(-0 344.893091 529.917284)">6.9</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="484.389818" y="529.917284" transform="rotate(-0 484.389818 529.917284)">10.2</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="529.986864" transform="rotate(-0 272.5056 529.986864)">South Asia  (7)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="703.8144" y="529.917284" transform="rotate(-0 703.8144 529.917284)">+3.3</text>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m0da75f7b1a" x="424.066909" y="557.240968" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m2565ebb8b0" x="495.700364" y="557.240968" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #2b4592" x="416.526545" y="560.990968" transform="rotate(-0 416.526545 560.990968)">8.8</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="503.240727" y="560.990968" transform="rotate(-0 503.240727 560.990968)">10.7</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="561.060548" transform="rotate(-0 272.5056 561.060548)">Latin America &amp; Caribbean  (23)</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="703.8144" y="560.990968" transform="rotate(-0 703.8144 560.990968)">+1.9</text>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m0da75f7b1a" x="450.458182" y="588.314653" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_10">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m2565ebb8b0" x="510.781091" y="588.314653" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #2b4592" x="442.917818" y="592.064653" transform="rotate(-0 442.917818 592.064653)">9.5</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="518.321455" y="592.064653" transform="rotate(-0 518.321455 592.064653)">11.1</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="592.134233" transform="rotate(-0 272.5056 592.134233)">High income  (33)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="703.8144" y="592.064653" transform="rotate(-0 703.8144 592.064653)">+1.6</text>
+   </g>
+   <g id="PathCollection_11">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m0da75f7b1a" x="337.352727" y="619.388337" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_12">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m2565ebb8b0" x="510.781091" y="619.388337" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #2b4592" x="329.812364" y="623.138337" transform="rotate(-0 329.812364 623.138337)">6.5</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="518.321455" y="623.138337" transform="rotate(-0 518.321455 623.138337)">11.1</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="623.207917" transform="rotate(-0 272.5056 623.207917)">Middle East &amp; North Africa  (10)</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="703.8144" y="623.138337" transform="rotate(-0 703.8144 623.138337)">+4.6</text>
+   </g>
+   <g id="PathCollection_13">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m0da75f7b1a" x="518.321455" y="650.462021" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_14">
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m2565ebb8b0" x="638.967273" y="650.462021" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #2b4592" x="510.781091" y="654.212021" transform="rotate(-0 510.781091 654.212021)">11.3</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="646.507636" y="654.212021" transform="rotate(-0 646.507636 654.212021)">14.5</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="654.281601" transform="rotate(-0 272.5056 654.281601)">Sub-Saharan Africa  (33)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="703.8144" y="654.212021" transform="rotate(-0 703.8144 654.212021)">+3.2</text>
+   </g>
+   <g id="PathCollection_15">
+    <defs>
+     <path id="m3be47cbd28" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m3be47cbd28" x="435.377455" y="712.609389" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_16">
+    <defs>
+     <path id="m9fd5b13cde" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p345248f050)">
+     <use xlink:href="#m9fd5b13cde" x="522.091636" y="712.609389" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #2b4592" x="427.837091" y="716.359389" transform="rotate(-0 427.837091 716.359389)">9.1</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="529.632" y="716.359389" transform="rotate(-0 529.632 716.359389)">11.4</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="716.42897" transform="rotate(-0 272.5056 716.42897)">All 139 economies</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="703.8144" y="716.359389" transform="rotate(-0 703.8144 716.359389)">+2.3</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="703.8144" y="440.714653" transform="rotate(-0 703.8144 440.714653)">Gap</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #2b4592" x="352.433455" y="444.51728" transform="rotate(-0 352.433455 444.51728)">Men</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #e4572e" x="446.688" y="444.51728" transform="rotate(-0 446.688 444.51728)">Women</text>
+   </g>
+  </g>
+  <g id="axes_2"/>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 280.8 1026.4536 
+L 695.52 1026.4536 
+L 695.52 872.9496 
+L 280.8 872.9496 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_30">
+      <path d="M 280.8 1026.4536 
+L 280.8 872.9496 
+" clip-path="url(#p1e03c15ef4)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="280.8" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="280.8" y="1045.1911" transform="rotate(-0 280.8 1045.1911)">0</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_32">
+      <path d="M 372.96 1026.4536 
+L 372.96 872.9496 
+" clip-path="url(#p1e03c15ef4)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="372.96" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="372.96" y="1045.1911" transform="rotate(-0 372.96 1045.1911)">4</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_34">
+      <path d="M 465.12 1026.4536 
+L 465.12 872.9496 
+" clip-path="url(#p1e03c15ef4)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="465.12" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_45">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="465.12" y="1045.1911" transform="rotate(-0 465.12 1045.1911)">8</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_36">
+      <path d="M 557.28 1026.4536 
+L 557.28 872.9496 
+" clip-path="url(#p1e03c15ef4)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="557.28" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_46">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="557.28" y="1045.1911" transform="rotate(-0 557.28 1045.1911)">12</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_38">
+      <path d="M 649.44 1026.4536 
+L 649.44 872.9496 
+" clip-path="url(#p1e03c15ef4)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#mb3b7d29aef" x="649.44" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_47">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="649.44" y="1045.1911" transform="rotate(-0 649.44 1045.1911)">16</text>
+     </g>
+    </g>
+    <g id="text_48">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="488.16" y="1061.006725" transform="rotate(-0 488.16 1061.006725)">% higher earnings per extra year at that level (all economies)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_5">
+    <path d="M 280.8 901.2519 
+L 513.504 901.2519 
+L 513.504 885.9015 
+L 280.8 885.9015 
+z
+" clip-path="url(#p1e03c15ef4)" style="fill: #2b4592"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 280.8 917.5617 
+L 584.928 917.5617 
+L 584.928 902.2113 
+L 280.8 902.2113 
+z
+" clip-path="url(#p1e03c15ef4)" style="fill: #e4572e"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 280.8 949.2219 
+L 435.168 949.2219 
+L 435.168 933.8715 
+L 280.8 933.8715 
+z
+" clip-path="url(#p1e03c15ef4)" style="fill: #2b4592"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 280.8 965.5317 
+L 469.728 965.5317 
+L 469.728 950.1813 
+L 280.8 950.1813 
+z
+" clip-path="url(#p1e03c15ef4)" style="fill: #e4572e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 280.8 997.1919 
+L 612.576 997.1919 
+L 612.576 981.8415 
+L 280.8 981.8415 
+z
+" clip-path="url(#p1e03c15ef4)" style="fill: #2b4592"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 280.8 1013.5017 
+L 651.744 1013.5017 
+L 651.744 998.1513 
+L 280.8 998.1513 
+z
+" clip-path="url(#p1e03c15ef4)" style="fill: #e4572e"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 280.8 1026.4536 
+L 695.52 1026.4536 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #2b4592" x="518.112" y="897.3267" transform="rotate(-0 518.112 897.3267)">10.1</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="589.536" y="913.6365" transform="rotate(-0 589.536 913.6365)">13.2</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="905.55118" transform="rotate(-0 272.5056 905.55118)">Primary school</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #2b4592" x="439.776" y="945.2967" transform="rotate(-0 439.776 945.2967)">6.7</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="474.336" y="961.6065" transform="rotate(-0 474.336 961.6065)">8.2</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="953.52118" transform="rotate(-0 272.5056 953.52118)">Secondary school</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #2b4592" x="617.184" y="993.2667" transform="rotate(-0 617.184 993.2667)">14.4</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="656.352" y="1009.5765" transform="rotate(-0 656.352 1009.5765)">16.1</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #17171a" x="272.5056" y="1001.49118" transform="rotate(-0 272.5056 1001.49118)">University</text>
+   </g>
+  </g>
+  <g id="axes_4"/>
+  <g id="line2d_40">
+   <path d="M 56.16 55.4976 
+L 807.84 55.4976 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_41">
+   <path d="M 56.16 285.8376 
+L 807.84 285.8376 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_42">
+   <path d="M 56.16 353.3976 
+L 807.84 353.3976 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_43">
+   <path d="M 56.16 1105.2288 
+L 807.84 1105.2288 
+" style="fill: none; stroke: #17171a; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="text_58">
+   <text style="font-weight: 500; font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="56.16" y="44.8704" transform="rotate(-0 56.16 44.8704)">PIX</text>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #8c877d" x="90.72" y="44.8704" transform="rotate(-0 90.72 44.8704)">No. 028</text>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="807.84" y="44.8704" transform="rotate(-0 807.84 44.8704)">SAT 05 DEC 2026</text>
+  </g>
+  <g id="text_61">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="99.3225" transform="rotate(-0 56.16 99.3225)">ECONOMICS &amp; WORK · SCHOOLING AND PAY</text>
+  </g>
+  <g id="text_62">
+   <text style="font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #17171a" x="53.568" y="155.34" transform="rotate(-0 53.568 155.34)">Extra schooling goes with bigger</text>
+  </g>
+  <g id="text_63">
+   <text style="font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #17171a" x="53.568" y="206.34" transform="rotate(-0 53.568 206.34)">pay gains </text>
+  </g>
+  <g id="text_64">
+   <text style="font-style: italic; font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #e4572e" x="221.4405" y="206.34" transform="rotate(-0 221.4405 206.34)">for women</text>
+  </g>
+  <g id="text_65">
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 235.295933)">In the latest wage survey from 139 economies, each extra year of schooling went with 9.1% higher earnings for men</text>
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 259.797642)">and 11.4% for women. Women's premium was higher in every region, and at every level of schooling on average.</text>
+  </g>
+  <g id="text_66">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="306.7901" transform="rotate(-0 56.16 306.7901)">STUDY</text>
+  </g>
+  <g id="text_67">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 325.676985)">Same earnings model fitted to</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 343.450286)">harmonised household surveys</text>
+  </g>
+  <g id="text_68">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="259.1136" y="306.7901" transform="rotate(-0 259.1136 306.7901)">SAMPLE</text>
+  </g>
+  <g id="text_69">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(259.1136 325.66386)">819 surveys, 139 economies,</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(259.1136 343.347746)">1970 to 2013; wage earners</text>
+  </g>
+  <g id="text_70">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="454.5504" y="306.7901" transform="rotate(-0 454.5504 306.7901)">SOURCE</text>
+  </g>
+  <g id="text_71">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(454.5504 325.622844)">Montenegro &amp; Patrinos</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(454.5504 343.547903)">World Bank, 2014</text>
+  </g>
+  <g id="text_72">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="589.8528" y="306.7901" transform="rotate(-0 589.8528 306.7901)">CONSISTENT WITH</text>
+  </g>
+  <g id="text_73">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(589.8528 325.684368)">Psacharopoulos &amp; Patrinos 2018</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(589.8528 343.347746)">Schultz 1993 · Dougherty 2005</text>
+  </g>
+  <g id="text_74">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="380.6136" transform="rotate(-0 73.44 380.6136)">01</text>
+  </g>
+  <g id="text_75">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="380.6136" transform="rotate(-0 101.088 380.6136)">Earnings premium per year of schooling, men and women, by region</text>
+  </g>
+  <g id="text_76">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="396.4536" transform="rotate(-0 101.088 396.4536)">Average across each region's economies, latest survey each (number of economies). No intervals reported.</text>
+  </g>
+  <g id="text_77">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="817.5096" transform="rotate(-0 73.44 817.5096)">02</text>
+  </g>
+  <g id="text_78">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="817.5096" transform="rotate(-0 101.088 817.5096)">On average, the gap holds at every level of schooling</text>
+  </g>
+  <g id="text_79">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="833.3496" transform="rotate(-0 101.088 833.3496)">Blue: men. Red: women. Average across economies; within some regions men's premium is higher at one level.</text>
+  </g>
+  <g id="text_80">
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1125.187075)">DATA  Montenegro &amp; Patrinos, World Bank Policy Research WP 7020 (2014), Tables 3a and 3b; Psacharopoulos &amp; Patrinos,</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1141.827075)">      Education Economics 26:445 (2018). Gaps computed here. Earnings models control for experience; wage earners only.</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1158.41895)">NOTE  Associations, not causal effects; how much of the premium schooling itself causes is still debated.</text>
+  </g>
+  <g id="text_81">
+   <text style="font-weight: 500; font-size: 9px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #17171a" x="807.84" y="1123.9002" transform="rotate(-0 807.84 1123.9002)">PIX · 028</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p345248f050">
+   <rect x="280.8" y="436.0536" width="414.72" height="295.2"/>
+  </clipPath>
+  <clipPath id="p1e03c15ef4">
+   <rect x="280.8" y="872.9496" width="414.72" height="153.504"/>
+  </clipPath>
+ </defs>
+</svg>
