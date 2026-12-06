@@ -1,0 +1,293 @@
+1. Lancet Public Health. 2022 Mar;7(3):e219-e228. doi: 
+10.1016/S2468-2667(21)00302-9.
+
+Daily steps and all-cause mortality: a meta-analysis of 15 international 
+cohorts.
+
+Paluch AE(1), Bajpai S(2), Bassett DR(3), Carnethon MR(4), Ekelund U(5), Evenson 
+KR(6), Galuska DA(7), Jefferis BJ(8), Kraus WE(9), Lee IM(10), Matthews CE(11), 
+Omura JD(7), Patel AV(12), Pieper CF(13), Rees-Punia E(12), Dallmeier D(14), 
+Klenk J(15), Whincup PH(16), Dooley EE(17), Pettee Gabriel K(17), Palta P(18), 
+Pompeii LA(19), Chernofsky A(20), Larson MG(20), Vasan RS(21), Spartano N(22), 
+Ballin M(23), Nordström P(24), Nordström A(25), Anderssen SA(26), Hansen BH(27), 
+Cochrane JA(28), Dwyer T(29), Wang J(30), Ferrucci L(31), Liu F(32), Schrack 
+J(33), Urbanek J(34), Saint-Maurice PF(11), Yamamoto N(35), Yoshitake Y(36), 
+Newton RL Jr(37), Yang S(37), Shiroma EJ(38), Fulton JE(7); Steps for Health 
+Collaborative.
+
+Author information:
+(1)Department of Kinesiology and Institute for Applied Life Sciences, University 
+of Massachusetts Amherst, Amherst, MA, USA. Electronic address: 
+apaluch@umass.edu.
+(2)Department of Kinesiology and Institute for Applied Life Sciences, University 
+of Massachusetts Amherst, Amherst, MA, USA.
+(3)Department Kinesiology, Recreation, and Sport Studies, University of 
+Tennessee, Knoxville, TN, USA.
+(4)Department of Preventive Medicine, Northwestern University Feinberg School of 
+Medicine, Chicago, IL, USA.
+(5)Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian 
+Institute of Public Health, Oslo, Norway; Department of Chronic Diseases and 
+Ageing, Norwegian Institute of Public Health, Oslo, Norway.
+(6)Department of Epidemiology, Gillings School of Global Public Health, 
+University of North Carolina Chapel Hill, Chapel Hill, NC, USA.
+(7)Division of Nutrition, Physical Activity, and Obesity, National Center for 
+Chronic Disease Prevention and Health Promotion, Centers for Disease Control and 
+Prevention, Atlanta, GA, USA.
+(8)Department of Primary Care and Population Health, UCL Medical School, London, 
+UK.
+(9)Duke Molecular Physiology Institute and Division of Cardiology, Department of 
+Medicine, Duke University, Durham, NC, USA.
+(10)Brigham and Women's Hospital, Harvard Medical School, Boston MA, USA; 
+Department of Epidemiology, Harvard T H Chan School of Public Health, Boston, 
+MA, USA.
+(11)Division of Cancer Epidemiology and Genetics, National Cancer Institute, 
+Rockville, MD, USA.
+(12)Department of Population Science, American Cancer Society, Atlanta, GA, USA.
+(13)Department of Biostatistics and Bioinformatics, Duke University Medical 
+Center, Durham, NC.
+(14)Agaplesion Bethesda Clinic, Research Unit on Ageing, Ulm, Germany; 
+Department of Epidemiology, Boston University School of Public Health, Boston, 
+MA, USA.
+(15)Institute of Epidemiology and Medical Biometry, Ulm University, Ulm, 
+Germany; Department of Clinical Gerontology, Robert Bosch Hospital, Stuttgart, 
+Germany; IB University of Applied Health and Social Sciences, Stuttgart, 
+Germany.
+(16)Population Health Research Institute, St George's, University of London, 
+London, UK.
+(17)Department of Epidemiology, University of Alabama at Birmingham, Birmingham, 
+AL, USA.
+(18)Departments of Medicine and Epidemiology, Columbia University Irving Medical 
+Center, New York, NY, USA.
+(19)Department of Pediatrics, Center for Epidemiology and Population Health, 
+Baylor College of Medicine, Houston, TX, USA.
+(20)Department of Biostatistics, Boston University School of Public Health, 
+Boston, MA, USA.
+(21)Department of Epidemiology, Boston University School of Public Health, 
+Boston, MA, USA; Department of Medicine, Boston University School of Medicine, 
+Boston, MA, USA.
+(22)Department of Endocrinology, Diabetes, Nutrition and Weight Management, 
+Boston University School of Medicine, Boston, MA, USA.
+(23)Department of Community Medicine and Rehabilitation, Unit of Geriatric 
+Medicine, Umeå University, Umeå, Sweden; Department of Public Health and 
+Clinical Medicine, Section of Sustainable Health, Umeå University, Umeå, Sweden.
+(24)Department of Community Medicine and Rehabilitation, Unit of Geriatric 
+Medicine, Umeå University, Umeå, Sweden.
+(25)Department of Public Health and Clinical Medicine, Section of Sustainable 
+Health, Umeå University, Umeå, Sweden; School of Sport Sciences, UiT The Arctic 
+University of Norway, Tromsø, Norway.
+(26)Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian 
+Institute of Public Health, Oslo, Norway.
+(27)Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian 
+Institute of Public Health, Oslo, Norway; Department of Sport Science and 
+Physical Education, University of Agder, Norway.
+(28)Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS, 
+Australia.
+(29)Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS, 
+Australia; Nuffield Department of Women's and Reproductive Health, University of 
+Oxford, Oxford, UK; Murdoch Children's Research Institute, Melbourne, VIC, 
+Australia.
+(30)Murdoch Children's Research Institute, Melbourne, VIC, Australia.
+(31)Intramural Research Program, National Institute on Aging, Baltimore, MD, 
+USA.
+(32)Department of Epidemiology, Johns Hopkins School of Medicine, Baltimore, MD, 
+USA.
+(33)Department of Epidemiology, Johns Hopkins School of Medicine, Baltimore, MD, 
+USA; Center on Aging and Health, Johns Hopkins School of Medicine, Baltimore, 
+MD, USA.
+(34)Center on Aging and Health, Johns Hopkins School of Medicine, Baltimore, MD, 
+USA; Division of Geriatric Medicine and Gerontology, Department of Medicine, 
+Johns Hopkins School of Medicine, Baltimore, MD, USA.
+(35)Faculty of Collaborative Regional Innovation, Ehime University, Matsuyama, 
+Ehime, Japan.
+(36)Institute for Pacific Rim Studies, Meio University, Nago, Okinawa, Japan.
+(37)Pennington Biomedical Research Center, Baton Rouge, LA, USA.
+(38)Laboratory of Epidemiology and Population Sciences, National Institute on 
+Aging, Baltimore, MD, USA.
+
+Comment in
+    Lancet Public Health. 2022 Mar;7(3):e200-e201. doi: 
+10.1016/S2468-2667(22)00012-3.
+    MMW Fortschr Med. 2022 Oct;164(17):27-28. doi: 10.1007/s15006-022-1843-6.
+
+BACKGROUND: Although 10 000 steps per day is widely promoted to have health 
+benefits, there is little evidence to support this recommendation. We aimed to 
+determine the association between number of steps per day and stepping rate with 
+all-cause mortality.
+METHODS: In this meta-analysis, we identified studies investigating the effect 
+of daily step count on all-cause mortality in adults (aged ≥18 years), via a 
+previously published systematic review and expert knowledge of the field. We 
+asked participating study investigators to process their participant-level data 
+following a standardised protocol. The primary outcome was all-cause mortality 
+collected from death certificates and country registries. We analysed the 
+dose-response association of steps per day and stepping rate with all-cause 
+mortality. We did Cox proportional hazards regression analyses using 
+study-specific quartiles of steps per day and calculated hazard ratios (HRs) 
+with inverse-variance weighted random effects models.
+FINDINGS: We identified 15 studies, of which seven were published and eight were 
+unpublished, with study start dates between 1999 and 2018. The total sample 
+included 47 471 adults, among whom there were 3013 deaths (10·1 per 1000 
+participant-years) over a median follow-up of 7·1 years ([IQR 4·3-9·9]; total 
+sum of follow-up across studies was 297 837 person-years). Quartile median steps 
+per day were 3553 for quartile 1, 5801 for quartile 2, 7842 for quartile 3, and 
+10 901 for quartile 4. Compared with the lowest quartile, the adjusted HR for 
+all-cause mortality was 0·60 (95% CI 0·51-0·71) for quartile 2, 0·55 (0·49-0·62) 
+for quartile 3, and 0·47 (0·39-0·57) for quartile 4. Restricted cubic splines 
+showed progressively decreasing risk of mortality among adults aged 60 years and 
+older with increasing number of steps per day until 6000-8000 steps per day and 
+among adults younger than 60 years until 8000-10 000 steps per day. Adjusting 
+for number of steps per day, comparing quartile 1 with quartile 4, the 
+association between higher stepping rates and mortality was attenuated but 
+remained significant for a peak of 30 min (HR 0·67 [95% CI 0·56-0·83]) and a 
+peak of 60 min (0·67 [0·50-0·90]), but not significant for time (min per day) 
+spent walking at 40 steps per min or faster (1·12 [0·96-1·32]) and 100 steps per 
+min or faster (0·86 [0·58-1·28]).
+INTERPRETATION: Taking more steps per day was associated with a progressively 
+lower risk of all-cause mortality, up to a level that varied by age. The 
+findings from this meta-analysis can be used to inform step guidelines for 
+public health promotion of physical activity.
+FUNDING: US Centers for Disease Control and Prevention.
+
+Copyright © 2022 The Author(s). Published by Elsevier Ltd. This is an Open 
+Access article under the CC BY-NC-ND 4.0 license. Published by Elsevier Ltd.. 
+All rights reserved.
+
+DOI: 10.1016/S2468-2667(21)00302-9
+PMCID: PMC9289978
+PMID: 35247352 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of interests AEP and CFP received 
+funding for this project from US Centers for Disease Control and Prevention 
+(CDC) Intergovernmental Personnel Act Agreement. BJJ receives grant funding 
+through the British Heart Foundation. MRC and RSV have received grant funding 
+through National Heart Lung and Blood Institute, National Institutes of Health 
+(NIH). I-ML, KPG, and PP receive grant funding through NIH. KRE receives grant 
+funding through NIH, Robert Wood Johnson Foundation, US Department of 
+Transportation, and North Carolina Department of Transportation; receives 
+consulting fees from NIH; and is on the Board of Trustees with the American 
+College of Sports Medicine. DD has received grant funding through German 
+Research Foundation, travel expenses for 10th International Meeting on Ageing, 
+honoraria for being an instructor at Boston University School of Public Health, 
+been an unpaid speaker for German Society of Epidemiology, and been an unpaid 
+member of the Alumni Leadership Council of Boston University School of Public 
+Health. JS receives grant funding through National Institutes on Aging, NIH. All 
+other authors declare no competing interests.
+
+
+2. Eur J Prev Cardiol. 2023 Dec 21;30(18):1975-1985. doi: 10.1093/eurjpc/zwad229.
+
+The association between daily step count and all-cause and cardiovascular 
+mortality: a meta-analysis.
+
+Banach M(1)(2)(3)(4), Lewek J(1)(2), Surma S(5), Penson PE(6)(7)(8), Sahebkar 
+A(9)(10)(11), Martin SS(4), Bajraktari G(12)(13), Henein MY(13), Reiner Ž(14), 
+Bielecka-Dąbrowa A(1)(2), Bytyçi I(12)(13).
+
+Author information:
+(1)Department of Preventive Cardiology and Lipidology, Medical University of 
+Lodz (MUL), Rzgowska 281/289, Lodz 93-338, Poland.
+(2)Department of Cardiology and Adult Congenital Heart Diseases, Polish Mother's 
+Memorial Hospital Research Institute (PMMHRI), Rzgowska 281/289; 93-338 Lodz, 
+Poland.
+(3)Cardiovascular Research Centre, University of Zielona Gora, Zyty 28, 65-046 
+Zielona Gora, Poland.
+(4)Ciccarone Center for the Prevention of Cardiovascular Disease, Division of 
+Cardiology, Department of Medicine, Johns Hopkins University School of Medicine, 
+600 N. Wolfe St, Carnegie 591, Baltimore, MD 21287, USA.
+(5)Faculty of Medical Sciences in Katowice, Medical University of Silesia, 
+Medyków 18, 40-752 Katowice, Poland.
+(6)Liverpool Centre for Cardiovascular Science, University of Liverpool, William 
+Henry Duncan Building, 6 West Derby Street, Liverpool L7 8TX, UK.
+(7)Department of Cardiovascular and Metabolic Medicine, Institute of Life Course 
+and Medical Sciences, University of Liverpool, William Henry Duncan Building, 6 
+West Derby Street, Liverpool, L7 8TX, UK.
+(8)School of Pharmacy and Biomolecular Sciences, Liverpool John Moores 
+University, Byrom Street, Liverpool L3 3AF, UK.
+(9)Biotechnology Research Center, Pharmaceutical Technology Institute, Mashhad 
+University of Medical Sciences, Mashhad, Iran.
+(10)Applied Biomedical Research Center, Mashhad University of Medical Sciences, 
+Mashhad, Iran.
+(11)Department of Biotechnology, School of Pharmacy, Mashhad University of 
+Western Australia, Mashhad, Vakilabad Blvd., 9177948954, Iran.
+(12)Clinic of Cardiology, University Clinical Centre of Kosova, Medical Faculty, 
+University of Prishtina, 10000 Prishtina, Kosovo.
+(13)Department of Public Health and Clinical Medicine, Umeå University, SE 901 
+87 UmeåSweden.
+(14)Department of Internal Medicine, University Hospital Center Zagreb, Mije 
+Kišpatića 12, 10000, Zagreb, Croatia.
+
+Erratum in
+    Eur J Prev Cardiol. 2023 Dec 21;30(18):2045. doi: 10.1093/eurjpc/zwad263.
+
+Comment in
+    J Am Coll Cardiol. 2023 Oct 10;82(15):1495-1498. doi: 
+10.1016/j.jacc.2023.08.007.
+    Eur J Prev Cardiol. 2023 Dec 21;30(18):e88. doi: 10.1093/eurjpc/zwad293.
+
+AIMS: There is good evidence showing that inactivity and walking minimal 
+steps/day increase the risk of cardiovascular (CV) disease and general 
+ill-health. The optimal number of steps and their role in health is, however, 
+still unclear. Therefore, in this meta-analysis, we aimed to evaluate the 
+relationship between step count and all-cause mortality and CV mortality.
+METHODS AND RESULTS: We systematically searched relevant electronic databases 
+from inception until 12 June 2022. The main endpoints were all-cause mortality 
+and CV mortality. An inverse-variance weighted random-effects model was used to 
+calculate the number of steps/day and mortality. Seventeen cohort studies with a 
+total of 226 889 participants (generally healthy or patients at CV risk) with a 
+median follow-up 7.1 years were included in the meta-analysis. A 1000-step 
+increment was associated with a 15% decreased risk of all-cause mortality 
+[hazard ratio (HR) 0.85; 95% confidence interval (CI) 0.81-0.91; P < 0.001], 
+while a 500-step increment was associated with a 7% decrease in CV mortality (HR 
+0.93; 95% CI 0.91-0.95; P < 0.001). Compared with the reference quartile with 
+median steps/day 3867 (2500-6675), the Quartile 1 (Q1, median steps: 5537), 
+Quartile 2 (Q2, median steps 7370), and Quartile 3 (Q3, median steps 11 529) 
+were associated with lower risk for all-cause mortality (48, 55, and 67%, 
+respectively; P < 0.05, for all). Similarly, compared with the lowest quartile 
+of steps/day used as reference [median steps 2337, interquartile range 
+1596-4000), higher quartiles of steps/day (Q1 = 3982, Q2 = 6661, and Q3 = 10 
+413) were linearly associated with a reduced risk of CV mortality (16, 49, and 
+77%; P < 0.05, for all). Using a restricted cubic splines model, we observed a 
+nonlinear dose-response association between step count and all-cause and CV 
+mortality (Pnonlineraly < 0.001, for both) with a progressively lower risk of 
+mortality with an increased step count.
+CONCLUSION: This meta-analysis demonstrates a significant inverse association 
+between daily step count and all-cause mortality and CV mortality with more the 
+better over the cut-off point of 3867 steps/day for all-cause mortality and only 
+2337 steps for CV mortality.
+
+Plain Language Summary: There is strong evidence showing that sedentary life may 
+significantly increase the risk of cardiovascular (CV) disease and shorten the 
+lifespan. However, the optimal number of steps, both the cut-off points over 
+which we can see health benefits, and the upper limit (if any), and their role 
+in health are still unclear. In this meta-analysis of 17 studies with almost 227 
+000 participants that assessed the health effects of physical activity expressed 
+by walking measured in the number of steps, we showed that a 1000-step increment 
+correlated with a significant reduction of all-cause mortality of 15%, and 
+similarly, a 500-step increment correlated with a reduced risk of CV mortality 
+of 7%. In addition, using the dose–response model, we observed a strong inverse 
+nonlinear association between step count and all-cause mortality with 
+significant differences between younger and older groups. It is the first 
+analysis that not only looked at age and sex but also regional differences based 
+on the weather zones, and for the first time, it assesses the effect of up to 20 
+000 steps/day on outcomes (confirming the more the better), which was missed in 
+previous analyses. The analysis also revealed that depending on the outcomes, we 
+do not need so many steps to have health benefits starting with even 2500/4000 
+steps/day, which, in fact, undermines the hitherto definition of a sedentary 
+life.
+
+© The Author(s) 2023. Published by Oxford University Press on behalf of the 
+European Society of Cardiology.
+
+DOI: 10.1093/eurjpc/zwad229
+PMID: 37555441 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflict of interest: M.B.: speakers bureau: 
+Amgen, Daiichi Sankyo, Kogen, KRKA, Polpharma, Novartis, Novo-Nordisk, 
+Sanofi-Aventis, Teva, Viatris, Zentiva; consultant to Amgen, Daiichi Sankyo, 
+Esperion, Freia Pharmaceuticals, NewAmsterdam, Novartis, Novo-Nordisk, 
+Polfarmex, Sanofi-Aventis; Grants from Amgen, Daiichi Sankyo, Sanofi, Valeant, 
+and Viatris, CMDO at Longevity Group; CMO at Nomi Biotech Corporation; P.E.P. 
+owns four shares in AstraZeneca PLC and has received honoraria and/or travel 
+reimbursement for events sponsored by AKCEA, Amgen, AMRYT, Link Medical, Mylan, 
+Napp, Sanofi. S.S.M. has received research support from Apple, Google, and 
+iHealth, all companies that sell devices that measure step counts. All other 
+authors report no competing interests.

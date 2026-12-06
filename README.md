@@ -1,16 +1,16 @@
-<sub>**pix** · one settled finding, drawn clearly, every day · No. 28 · 2026-12-05 · Economics & work · [archive →](archive/)</sub>
+<sub>**pix** · one settled finding, drawn clearly, every day · No. 29 · 2026-12-06 · Health · [archive →](archive/)</sub>
 
-# Extra schooling goes with bigger pay gains for women
+# About 6,000 daily steps goes with 40% lower mortality
 
-![Dot plot of the earnings premium per extra year of schooling for men and women in seven world regions. Women's premium is higher in every region, from 0.9 points higher in East Asia and Pacific to 4.6 points in the Middle East and North Africa; across all 139 economies it is 9.1% for men and 11.4% for women. Below, bars by level: primary 10.1% for men and 13.2% for women, secondary 6.7% and 8.2%, university 14.4% and 16.1%.](archive/2026-12-05-schooling-returns-women/chart.png)
+![Line chart of hazard ratios for death against daily steps in 47,471 adults: 1.00 at a median 3,553 steps, 0.60 (95% CI 0.51 to 0.71) at 5,801, 0.55 (0.49 to 0.62) at 7,842 and 0.47 (0.39 to 0.57) at 10,901. Below, a forest plot: the top against the bottom quarter gives 0.32 in studies followed under 6 years and 0.57 in those followed 6 years or more; a 2025 meta-analysis gives 0.53 for 7,000 against 2,000 steps.](archive/2026-12-06-daily-steps-mortality/chart.png)
 
-In the latest wage survey from each of 139 economies, analysed with the same earnings model, each extra year of schooling went with 9.1% higher earnings for men and 11.4% for women. Women's premium was higher in every region, by 0.9 points in East Asia and the Pacific up to 4.6 points in the Middle East and North Africa. On average across economies, it was also higher for primary, secondary and university years. Women still earn less than men on average; the premium compares each sex with less-schooled people of the same sex.
+In 15 cohorts of 47,471 adults whose steps were counted by a device, those taking a median 5,801 steps a day had a 40% lower death rate than those taking 3,553. More steps went with smaller further drops: 45% lower at 7,842 and 53% at 10,901. In adults over 60 the curve flattened at about 6,000 to 8,000 steps. The link was weaker in studies with longer follow-up, a sign that some of it reflects ill people walking less.
 
-**Source:** Montenegro CE, Patrinos HA. Comparable estimates of returns to schooling around the world. *World Bank Policy Research Working Paper* 7020 (2014). [doi:10.1596/1813-9450-7020](https://doi.org/10.1596/1813-9450-7020)<br>
-**Evidence:** A pooled analysis of 819 harmonised surveys of wage earners, 1970 to 2013, with one model for all. A review of 1,120 estimates found women's returns about 2 points higher (Psacharopoulos & Patrinos, *Education Economics* 2018), as did separate studies (Schultz, *Journal of Human Resources* 1993; Dougherty, *Journal of Human Resources* 2005). Associations; the causal size of the return is still debated.
+**Source:** Paluch AE, Bajpai S, Bassett DR, et al. Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. *Lancet Public Health* 7, e219–e228 (2022). [doi:10.1016/S2468-2667(21)00302-9](https://doi.org/10.1016/S2468-2667(21)00302-9)<br>
+**Evidence:** A meta-analysis of individual cohorts with 3,013 deaths over about 7 years, adjusted hazard ratios. Consistent with meta-analyses by Ding et al. (*Lancet Public Health* 2025, 7,000 vs 2,000 steps, 47% lower) and Banach et al. (*European Journal of Preventive Cardiology* 2023, 15% lower per 1,000 steps). Observational; not proof of cause.
 
-[Data](archive/2026-12-05-schooling-returns-women/data/) · [Code](archive/2026-12-05-schooling-returns-women/analysis.py) · [Evidence notes](archive/2026-12-05-schooling-returns-women/evidence.md) · [SVG](archive/2026-12-05-schooling-returns-women/chart.svg)
+[Data](archive/2026-12-06-daily-steps-mortality/data/) · [Code](archive/2026-12-06-daily-steps-mortality/analysis.py) · [Evidence notes](archive/2026-12-06-daily-steps-mortality/evidence.md) · [SVG](archive/2026-12-06-daily-steps-mortality/chart.svg)
 
 ---
 
-<sub>Previously: [Wind and nuclear emit under 2% of coal's CO2](archive/2026-12-04-power-lifecycle-emissions/post.md) · [Breast cancer risk rises about 7% per daily drink](archive/2026-12-03-alcohol-breast-cancer/post.md) · [US folic acid fortification cut neural tube defects 35%](archive/2026-12-02-folic-acid-fortification/post.md) · [full archive](archive/) · [how this works](CLAUDE.md)</sub>
+<sub>Previously: [Extra schooling goes with bigger pay gains for women](archive/2026-12-05-schooling-returns-women/post.md) · [Wind and nuclear emit under 2% of coal's CO2](archive/2026-12-04-power-lifecycle-emissions/post.md) · [Breast cancer risk rises about 7% per daily drink](archive/2026-12-03-alcohol-breast-cancer/post.md) · [full archive](archive/) · [how this works](CLAUDE.md)</sub>

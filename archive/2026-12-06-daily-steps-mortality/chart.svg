@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="1180.8pt" viewBox="0 0 864 1180.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T13:13:43.089054</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1180.8 
+L 864 1180.8 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f3eee4"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 15.12 1161.792 
+L 34.56 1161.792 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 19.008 1165.68 
+L 19.008 1146.24 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 15.12 19.008 
+L 34.56 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 19.008 15.12 
+L 19.008 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_5">
+   <path d="M 848.88 1161.792 
+L 829.44 1161.792 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_6">
+   <path d="M 844.992 1165.68 
+L 844.992 1146.24 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_7">
+   <path d="M 848.88 19.008 
+L 829.44 19.008 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_8">
+   <path d="M 844.992 15.12 
+L 844.992 34.56 
+" style="fill: none; stroke: #8c877d; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 73.44 719.4456 
+L 704.16 719.4456 
+L 704.16 436.0536 
+L 73.44 436.0536 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="m9984046f39" d="M 0 0 
+L 0 3 
+" style="stroke: #8c877d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9984046f39" x="104.976" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="104.976" y="738.1831" transform="rotate(-0 104.976 738.1831)">3,000</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m9984046f39" x="168.048" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="168.048" y="738.1831" transform="rotate(-0 168.048 738.1831)">4,000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m9984046f39" x="231.12" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="231.12" y="738.1831" transform="rotate(-0 231.12 738.1831)">5,000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m9984046f39" x="294.192" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="294.192" y="738.1831" transform="rotate(-0 294.192 738.1831)">6,000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m9984046f39" x="357.264" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="357.264" y="738.1831" transform="rotate(-0 357.264 738.1831)">7,000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m9984046f39" x="420.336" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="420.336" y="738.1831" transform="rotate(-0 420.336 738.1831)">8,000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m9984046f39" x="483.408" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="483.408" y="738.1831" transform="rotate(-0 483.408 738.1831)">9,000</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m9984046f39" x="546.48" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="546.48" y="738.1831" transform="rotate(-0 546.48 738.1831)">10,000</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m9984046f39" x="609.552" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="609.552" y="738.1831" transform="rotate(-0 609.552 738.1831)">11,000</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m9984046f39" x="672.624" y="719.4456" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="672.624" y="738.1831" transform="rotate(-0 672.624 738.1831)">12,000</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="388.8" y="753.998725" transform="rotate(-0 388.8 753.998725)">Steps a day (median of each quarter of participants)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_19"/>
+     <g id="text_12">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="689.75435" transform="rotate(-0 67.44 689.75435)">0.4</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_20"/>
+     <g id="text_13">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="620.63435" transform="rotate(-0 67.44 620.63435)">0.6</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_21"/>
+     <g id="text_14">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="551.51435" transform="rotate(-0 67.44 551.51435)">0.8</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_22"/>
+     <g id="text_15">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="67.44" y="482.39435" transform="rotate(-0 67.44 482.39435)">1.0</text>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9.5px; font-family: 'Inter'; fill: #8c877d" transform="translate(32.553867 626.88167) rotate(-90)">Hazard ratio for death</text>
+     <text style="font-size: 9.5px; font-family: 'Inter'; fill: #8c877d" transform="translate(44.048496 621.152725) rotate(-90)">(lowest quarter = 1)</text>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 281.640672 646.8696 
+L 281.640672 577.7496 
+" clip-path="url(#pf2f0b84e82)" style="fill: none; stroke: #e4572e; stroke-opacity: 0.5; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 410.370624 653.7816 
+L 410.370624 608.8536 
+" clip-path="url(#pf2f0b84e82)" style="fill: none; stroke: #e4572e; stroke-opacity: 0.5; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 603.307872 688.3416 
+L 603.307872 626.1336 
+" clip-path="url(#pf2f0b84e82)" style="fill: none; stroke: #e4572e; stroke-opacity: 0.5; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 139.854816 477.5256 
+L 281.640672 615.7656 
+L 410.370624 633.0456 
+L 603.307872 660.6936 
+" clip-path="url(#pf2f0b84e82)" style="fill: none; stroke: #e4572e; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 73.44 477.5256 
+L 704.16 477.5256 
+" clip-path="url(#pf2f0b84e82)" style="fill: none; stroke-dasharray: 2.1,1.4; stroke-dashoffset: 0; stroke: #8c877d; stroke-width: 0.7"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 73.44 719.4456 
+L 704.16 719.4456 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mc16a1aed10" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#pf2f0b84e82)">
+     <use xlink:href="#mc16a1aed10" x="139.854816" y="477.5256" style="fill: #17171a; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; fill: #17171a" transform="translate(153.730656 454.255444)">1.00</text>
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; fill: #17171a" transform="translate(153.730656 470.005444)">reference</text>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="mc73d9bd3b5" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#pf2f0b84e82)">
+     <use xlink:href="#mc73d9bd3b5" x="281.640672" y="615.7656" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; fill: #e4572e" transform="translate(291.732192 644.335444)">0.60</text>
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; fill: #e4572e" transform="translate(291.732192 660.085444)">40% lower</text>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#pf2f0b84e82)">
+     <use xlink:href="#mc73d9bd3b5" x="410.370624" y="633.0456" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; fill: #e4572e" transform="translate(420.462144 661.615444)">0.55</text>
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; fill: #e4572e" transform="translate(420.462144 677.365444)">45% lower</text>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#pf2f0b84e82)">
+     <use xlink:href="#mc73d9bd3b5" x="603.307872" y="660.6936" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; fill: #e4572e" transform="translate(613.399392 689.263444)">0.47</text>
+    <text style="font-size: 10px; font-family: 'IBM Plex Mono'; fill: #e4572e" transform="translate(613.399392 705.013444)">53% lower</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 349.92 1026.4536 
+L 635.04 1026.4536 
+L 635.04 861.1416 
+L 349.92 861.1416 
+z
+" style="fill: #f3eee4"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_11">
+     <g id="line2d_28">
+      <path d="M 349.92 1026.4536 
+L 349.92 861.1416 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m9984046f39" x="349.92" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="349.92" y="1045.1911" transform="rotate(-0 349.92 1045.1911)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_30">
+      <path d="M 417.007059 1026.4536 
+L 417.007059 861.1416 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m9984046f39" x="417.007059" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="417.007059" y="1045.1911" transform="rotate(-0 417.007059 1045.1911)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_32">
+      <path d="M 484.094118 1026.4536 
+L 484.094118 861.1416 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m9984046f39" x="484.094118" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="484.094118" y="1045.1911" transform="rotate(-0 484.094118 1045.1911)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_34">
+      <path d="M 551.181176 1026.4536 
+L 551.181176 861.1416 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m9984046f39" x="551.181176" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="551.181176" y="1045.1911" transform="rotate(-0 551.181176 1045.1911)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_36">
+      <path d="M 618.268235 1026.4536 
+L 618.268235 861.1416 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke-dasharray: 0.8,2; stroke-dashoffset: 0; stroke: #d6cebf; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#m9984046f39" x="618.268235" y="1026.4536" style="fill: #8c877d; stroke: #8c877d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #8c877d" x="618.268235" y="1045.1911" transform="rotate(-0 618.268235 1045.1911)">1.0</text>
+     </g>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #8c877d" x="492.48" y="1061.006725" transform="rotate(-0 492.48 1061.006725)">Hazard ratio for death (95% CI); below 1 = lower death rate</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_38">
+    <path d="M 413.652706 884.7576 
+L 474.031059 884.7576 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke: #e4572e; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 366.691765 924.1176 
+L 420.361412 924.1176 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke: #4a4741; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 447.196235 963.4776 
+L 504.220235 963.4776 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke: #4a4741; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 437.133176 1002.8376 
+L 484.094118 1002.8376 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke: #2b4592; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 618.268235 1026.4536 
+L 618.268235 861.1416 
+" clip-path="url(#p4e92ea9163)" style="fill: none; stroke: #17171a; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 349.92 1026.4536 
+L 635.04 1026.4536 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="m44f22c8669" d="M -4.1833 4.1833 
+L 4.1833 4.1833 
+L 4.1833 -4.1833 
+L -4.1833 -4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p4e92ea9163)">
+     <use xlink:href="#m44f22c8669" x="440.487529" y="884.7576" style="fill: #e4572e; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="640.7424" y="888.6951" transform="rotate(-0 640.7424 888.6951)">0.47  (0.39–0.57)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #17171a" transform="translate(177.0926 880.164241)">Paluch 2022: top vs bottom quarter</text>
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #17171a" transform="translate(281.994163 895.591584)">all 15 cohorts</text>
+   </g>
+   <g id="PathCollection_6">
+    <defs>
+     <path id="m5c32c16f81" d="M -4.1833 4.1833 
+L 4.1833 4.1833 
+L 4.1833 -4.1833 
+L -4.1833 -4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p4e92ea9163)">
+     <use xlink:href="#m5c32c16f81" x="390.172235" y="924.1176" style="fill: #bdb4a4; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="640.7424" y="928.0551" transform="rotate(-0 640.7424 928.0551)">0.32  (0.25–0.41)</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #17171a" transform="translate(225.939475 919.789866)">Same, 6 studies followed</text>
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #17171a" transform="translate(278.8426 934.024241)">under 6 years</text>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p4e92ea9163)">
+     <use xlink:href="#m5c32c16f81" x="474.031059" y="963.4776" style="fill: #bdb4a4; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #4a4741" x="640.7424" y="967.4151" transform="rotate(-0 640.7424 967.4151)">0.57  (0.49–0.66)</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #17171a" transform="translate(225.939475 959.149866)">Same, 9 studies followed</text>
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #17171a" transform="translate(269.622287 973.384241)">6 years or more</text>
+   </g>
+   <g id="PathCollection_8">
+    <defs>
+     <path id="m398c4eb06a" d="M -4.1833 4.1833 
+L 4.1833 4.1833 
+L 4.1833 -4.1833 
+L -4.1833 -4.1833 
+z
+" style="stroke: #f3eee4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p4e92ea9163)">
+     <use xlink:href="#m398c4eb06a" x="460.613647" y="1002.8376" style="fill: #2b4592; stroke: #f3eee4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #2b4592" x="640.7424" y="1006.7751" transform="rotate(-0 640.7424 1006.7751)">0.53  (0.46–0.60)</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #17171a" transform="translate(190.8051 998.255959)">Ding 2025: 7,000 vs 2,000 steps</text>
+    <text style="font-size: 10px; font-family: 'Inter'; fill: #17171a" transform="translate(296.762912 1013.795803)">14 studies</text>
+   </g>
+  </g>
+  <g id="axes_3"/>
+  <g id="line2d_43">
+   <path d="M 56.16 55.4976 
+L 807.84 55.4976 
+" style="fill: none; stroke: #17171a; stroke-width: 0.9; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_44">
+   <path d="M 56.16 285.8376 
+L 807.84 285.8376 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_45">
+   <path d="M 56.16 353.3976 
+L 807.84 353.3976 
+" style="fill: none; stroke: #17171a; stroke-width: 0.7; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_46">
+   <path d="M 56.16 1105.2288 
+L 807.84 1105.2288 
+" style="fill: none; stroke: #17171a; stroke-width: 0.6; stroke-linecap: round"/>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 500; font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #17171a" x="56.16" y="44.8704" transform="rotate(-0 56.16 44.8704)">PIX</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #8c877d" x="90.72" y="44.8704" transform="rotate(-0 90.72 44.8704)">No. 029</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 10px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #8c877d" x="807.84" y="44.8704" transform="rotate(-0 807.84 44.8704)">SUN 06 DEC 2026</text>
+  </g>
+  <g id="text_38">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="99.3225" transform="rotate(-0 56.16 99.3225)">HEALTH · WALKING</text>
+  </g>
+  <g id="text_39">
+   <text style="font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #17171a" x="53.568" y="155.34" transform="rotate(-0 53.568 155.34)">Death rates fall steeply up to</text>
+  </g>
+  <g id="text_40">
+   <text style="font-style: italic; font-size: 50px; font-family: 'Instrument Serif'; text-anchor: start; fill: #e4572e" x="53.568" y="206.34" transform="rotate(-0 53.568 206.34)">about 6,000 daily steps</text>
+  </g>
+  <g id="text_41">
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 235.226323)">In 15 cohorts, adults taking a median 5,801 steps a day had a 40% lower death rate than those taking</text>
+   <text style="font-size: 13.5px; font-family: 'Inter'; fill: #4a4741" transform="translate(56.16 259.876743)">3,553. More steps went with smaller further drops: 45% lower at 7,842 and 53% at 10,901.</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="56.16" y="306.7901" transform="rotate(-0 56.16 306.7901)">STUDY</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 325.718)">Meta-analysis of cohorts with</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(56.16 343.450286)">step counts measured by device</text>
+  </g>
+  <g id="text_44">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="259.1136" y="306.7901" transform="rotate(-0 259.1136 306.7901)">SAMPLE</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(259.1136 325.761477)">47,471 adults, 3,013 deaths,</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(259.1136 343.324778)">15 cohorts, about 7 years</text>
+  </g>
+  <g id="text_46">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="439.5168" y="306.7901" transform="rotate(-0 439.5168 306.7901)">SOURCE</text>
+  </g>
+  <g id="text_47">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(439.5168 326.563743)">Paluch et al.</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(439.5168 343.621731)">Lancet Public Health, 2022</text>
+  </g>
+  <g id="text_48">
+   <text style="font-weight: 500; font-size: 8.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="597.3696" y="306.7901" transform="rotate(-0 597.3696 306.7901)">CONSISTENT WITH</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(597.3696 325.971477)">Ding et al. 2025 (31 studies)</text>
+   <text style="font-size: 10.5px; font-family: 'Inter'; fill: #17171a" transform="translate(597.3696 344.175442)">Banach et al. 2023 (17 cohorts)</text>
+  </g>
+  <g id="text_50">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="380.6136" transform="rotate(-0 73.44 380.6136)">01</text>
+  </g>
+  <g id="text_51">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="380.6136" transform="rotate(-0 101.088 380.6136)">Death rate by daily steps, four quarters of 47,471 adults</text>
+  </g>
+  <g id="text_52">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="396.4536" transform="rotate(-0 101.088 396.4536)">Adjusted hazard ratios with 95% CIs. In the paper's spline model, risk levels off at 6,000 to 8,000 steps at 60+.</text>
+  </g>
+  <g id="text_53">
+   <text style="font-weight: 500; font-size: 10.5px; font-family: 'IBM Plex Mono'; text-anchor: start; fill: #e4572e" x="73.44" y="805.7016" transform="rotate(-0 73.44 805.7016)">02</text>
+  </g>
+  <g id="text_54">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'Inter'; text-anchor: start; fill: #17171a" x="101.088" y="805.7016" transform="rotate(-0 101.088 805.7016)">The link is weaker with longer follow-up</text>
+  </g>
+  <g id="text_55">
+   <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #4a4741" x="101.088" y="821.5416" transform="rotate(-0 101.088 821.5416)">Possibly because some people walk less because they are already ill. Groups of studies also differ in other ways.</text>
+  </g>
+  <g id="text_56">
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1125.187075)">DATA  Paluch et al., Lancet Public Health 7:e219 (2022); Ding et al., Lancet Public Health 10:e668 (2025);</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1142.11145)">      Banach et al., Eur J Prev Cardiol 30:1975 (2023). Hazard ratios transcribed from the text; % lower = 1 − HR.</text>
+   <text style="font-size: 8px; font-family: 'IBM Plex Mono'; fill: #8c877d" transform="translate(56.16 1158.41895)">NOTE  Observational cohorts; hazard ratios adjusted for other risk factors. Not proof that walking more causes the drop.</text>
+  </g>
+  <g id="text_57">
+   <text style="font-weight: 500; font-size: 9px; font-family: 'IBM Plex Mono'; text-anchor: end; fill: #17171a" x="807.84" y="1123.9002" transform="rotate(-0 807.84 1123.9002)">PIX · 029</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf2f0b84e82">
+   <rect x="73.44" y="436.0536" width="630.72" height="283.392"/>
+  </clipPath>
+  <clipPath id="p4e92ea9163">
+   <rect x="349.92" y="861.1416" width="285.12" height="165.312"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -9,9 +9,6 @@ Each line: the finding · finding type · where to start · what the chart could
 
 ## Health & medicine
 
-- **Mortality risk levels off below 10,000 daily steps, earlier in older adults.** dose-response,
-  association wording · Paluch et al., Lancet Public Health 2022; Ding et al., Lancet Public
-  Health 2025 · hazard ratio against daily steps with a band, split by age if the data allow.
 - **Lowering blood pressure helps whatever the starting level.** moderator (absence of one) ·
   Blood Pressure Lowering Treatment Trialists' Collaboration, Lancet 2021; Ettehad et al.,
   Lancet 2016 · effect per 5 mmHg by baseline blood pressure band, a forest plot.

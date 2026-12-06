@@ -1,9 +1,10 @@
 # pix archive
 
-18 settled findings, newest first. Each folder holds the post, the chart, the evidence notes, the code and the data.
+19 settled findings, newest first. Each folder holds the post, the chart, the evidence notes, the code and the data.
 
 | Date | | Finding |
 |---|---|---|
+| 2026-12-06 | <a href="2026-12-06-daily-steps-mortality/post.md"><img src="2026-12-06-daily-steps-mortality/chart.png" width="180"></a> | **[About 6,000 daily steps goes with 40% lower mortality](2026-12-06-daily-steps-mortality/post.md)**<br><sub>Health · Paluch et al., Lancet Public Health, 2022</sub><br>In 15 cohorts, adults taking a median 5,801 steps a day had a 40% lower death rate than those taking 3,553. At 10,901 steps it was 53% lower. |
 | 2026-12-05 | <a href="2026-12-05-schooling-returns-women/post.md"><img src="2026-12-05-schooling-returns-women/chart.png" width="180"></a> | **[Extra schooling goes with bigger pay gains for women](2026-12-05-schooling-returns-women/post.md)**<br><sub>Economics & work · Montenegro & Patrinos, World Bank Policy Research Working Paper 7020, 2014</sub><br>In wage surveys from 139 economies, each extra year of schooling went with 9.1% higher earnings for men and 11.4% for women. The gap held in every region. |
 | 2026-12-04 | <a href="2026-12-04-power-lifecycle-emissions/post.md"><img src="2026-12-04-power-lifecycle-emissions/chart.png" width="180"></a> | **[Wind and nuclear emit under 2% of coal's CO2](2026-12-04-power-lifecycle-emissions/post.md)**<br><sub>Climate & energy · IPCC, AR5 Working Group III, Annex III, 2014</sub><br>Over the whole life cycle, a kilowatt-hour from coal emits a median 820 g of CO2-equivalent, gas 490 g, solar 41 to 48 g, nuclear 12 g and onshore wind 11 g. |
 | 2026-12-03 | <a href="2026-12-03-alcohol-breast-cancer/post.md"><img src="2026-12-03-alcohol-breast-cancer/chart.png" width="180"></a> | **[Breast cancer risk rises about 7% per daily drink](2026-12-03-alcohol-breast-cancer/post.md)**<br><sub>Health · Collaborative Group on Hormonal Factors in Breast Cancer, British Journal of Cancer, 2002</sub><br>Each 10 g of alcohol a day went with a 7.1% higher risk of breast cancer. The estimated chance of it by age 80 rose from 8.8 in 100 non-drinkers to 11.6 at four drinks a day. |
