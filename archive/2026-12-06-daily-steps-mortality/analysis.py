@@ -1,4 +1,4 @@
-"""2026-12-06: Death rates fall steeply up to about 6,000 daily steps.
+"""2026-12-06: Death rates fall steeply up to about 6,000 steps.
 
 Finding (dose-response): in 15 cohorts (47,471 adults, 3,013 deaths), people in
 the second quartile of daily steps (median 5,801) had a 40% lower death rate
@@ -72,7 +72,7 @@ fig = px.plate(12, 16.4)
 px.masthead(fig, DATE, NO)
 y = px.headline(
     fig, "Health · Walking",
-    "Death rates fall steeply up to\n*about 6,000 daily steps*",
+    "Death rates fall steeply up to\n*about 6,000 steps*",
     f"In 15 cohorts, adults taking a median {q.steps[1]:,.0f} steps a day had a {q.red[1]:.0f}% lower death rate than those taking\n"
     f"{q.steps[0]:,.0f}. More steps went with smaller further drops: {q.red[2]:.0f}% lower at {q.steps[2]:,.0f} and {q.red[3]:.0f}% at {q.steps[3]:,.0f}.",
     size=50,

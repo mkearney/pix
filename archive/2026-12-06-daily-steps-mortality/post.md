@@ -1,6 +1,6 @@
 ---
 date: 2026-12-06
-title: Death rates fall steeply up to about 6,000 daily steps
+title: Death rates fall steeply up to about 6,000 steps
 slug: daily-steps-mortality
 topic: Health
 finding: dose-response
@@ -10,7 +10,7 @@ chart: chart.png
 summary: In 15 cohorts, adults taking a median 5,801 steps a day had a 40% lower death rate than those taking 3,553. At 10,901 steps it was 53% lower.
 ---
 
-# Death rates fall steeply up to about 6,000 daily steps
+# Death rates fall steeply up to about 6,000 steps
 
 ![Line chart of hazard ratios for death against daily steps in 47,471 adults: 1.00 at a median 3,553 steps, 0.60 (95% CI 0.51 to 0.71) at 5,801, 0.55 (0.49 to 0.62) at 7,842 and 0.47 (0.39 to 0.57) at 10,901. Below, a forest plot: the top against the bottom quarter gives 0.32 in studies followed under 6 years and 0.57 in those followed 6 years or more; a 2025 meta-analysis gives 0.53 for 7,000 against 2,000 steps.](chart.png)
 
